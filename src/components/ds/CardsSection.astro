@@ -1,0 +1,49 @@
+---
+// Icon card section. "grid" is the plain 3-up grid (related pages); "bento" is the condition layout: one large lead
+// card with an illustration, two wide cards and three small ones. Hover: spotlight follows the pointer (Magic UI magic
+// card pattern), the icon shrinks and the arrow slides in (Magic UI bento card pattern). All rebuilt in CSS.
+import DsIcon from './DsIcon.astro';
+import CardArt from './CardArt.astro';
+import type { CardsSection, RelatedSection } from '../../lib/sections';
+
+interface Props {
+	section: CardsSection | RelatedSection;
+}
+
+const { section } = Astro.props;
+const tone = 'tone' in section ? section.tone : undefined;
+const dark = tone === 'dark';
+const intro = 'intro' in section ? section.intro : undefined;
+const bento = 'layout' in section && section.layout === 'bento' && section.cards.length === 6;
+const toneClass = dark ? ' hmp-section--dark ds-on-dark' : tone === 'soft' ? ' hmp-section--soft' : '';
+---
+
+<section class={`hmp-section${toneClass}`} id={section.id}>
+	<div class="ds-container ds-container--20">
+		<div class="hmp-head" data-reveal>
+			<p class={`ds-eyebrow${dark ? ' ds-eyebrow--light' : ''}`}>{section.eyebrow}</p>
+			<h2 class="ds-display-2">{section.h2}</h2>
+			{intro && <p class="ds-body">{intro}</p>}
+		</div>
+		<ul class={bento ? 'hmp-bento' : 'hmp-cards'}>
+			{section.cards.map((card, index) => {
+				const lead = bento && index === 0;
+				const inner = (
+					<>
+						{lead && card.art && <CardArt name={card.art} />}
+						<span class="hmp-icon"><DsIcon name={card.icon} /></span>
+						<h3 class="hmp-card__title">{card.title}</h3>
+						<p class="hmp-card__text">{card.text}</p>
+						{card.href && <span class="hmp-card__link">Read more<DsIcon name="arrow" class="ds-icon" /></span>}
+					</>
+				);
+				const cls = `hmp-card hmp-spot${lead ? ' hmp-card--lead' : ''}`;
+				return (
+					<li class={bento ? `hmp-bento__item hmp-bento__item--${index + 1}` : undefined} data-reveal style={`--i:${index}`}>
+						{card.href ? <a class={cls} href={card.href}>{inner}</a> : <div class={cls}>{inner}</div>}
+					</li>
+				);
+			})}
+		</ul>
+	</div>
+</section>

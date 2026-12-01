@@ -1,0 +1,51 @@
+/* Type roles. Sizes come from tokens and step down at 1199px and 809px (see tokens.css). */
+.ds-display-1, .ds-display-2, .ds-display-3, .ds-display-4, .ds-heading-38, .ds-heading-24, .ds-heading-22, .ds-heading-20 {
+  font-weight: 700;
+  color: var(--ds-heading);
+}
+.ds-display-1 { font-size: var(--ds-display-1-size); line-height: var(--ds-display-1-lh); }
+.ds-display-2 { font-size: var(--ds-display-2-size); line-height: var(--ds-display-2-lh); }
+.ds-display-3 { font-size: var(--ds-display-3-size); line-height: var(--ds-display-3-lh); }
+.ds-display-4 { font-size: var(--ds-display-4-size); line-height: var(--ds-display-4-lh); }
+.ds-heading-38 { font-size: var(--ds-heading-38-size); line-height: var(--ds-heading-38-lh); }
+.ds-heading-24 { font-size: var(--ds-heading-24-size); line-height: var(--ds-heading-24-lh); }
+.ds-heading-22 { font-size: var(--ds-heading-22-size); line-height: var(--ds-heading-22-lh); }
+.ds-heading-20 { font-size: var(--ds-heading-20-size); line-height: var(--ds-heading-20-lh); }
+
+.ds-body-lg { font-size: var(--ds-body-lg-size); line-height: var(--ds-body-lg-lh); font-weight: 400; color: var(--ds-text-muted); }
+.ds-body { font-size: var(--ds-body-size); line-height: var(--ds-body-lh); font-weight: 400; color: var(--ds-text-muted); }
+.ds-body-sm { font-size: var(--ds-body-sm-size); line-height: var(--ds-body-sm-lh); font-weight: 400; color: var(--ds-text-muted); }
+
+.ds-label { font-size: var(--ds-label-size); line-height: var(--ds-label-lh); font-weight: 500; color: var(--ds-text); }
+.ds-label--muted { color: var(--ds-text-muted); }
+.ds-label-bold { font-size: var(--ds-label-bold-size); line-height: var(--ds-label-bold-lh); font-weight: 700; color: var(--ds-text); }
+
+.ds-eyebrow {
+  font-size: var(--ds-eyebrow-size);
+  line-height: var(--ds-eyebrow-lh);
+  font-weight: 700;
+  letter-spacing: var(--ds-eyebrow-ls);
+  text-transform: uppercase;
+  color: #3557F0; /* accent is 4.37:1 on the soft section background; this is 5.1:1 */
+}
+.ds-eyebrow--light { color: var(--ds-color-n100); }
+
+/* accent-coloured fragment inside a display number or heading, e.g. the "K" in 10K */
+.ds-accent { color: var(--ds-color-accent); }
+
+/* on dark / accent surfaces */
+.ds-on-dark .ds-display-1, .ds-on-dark .ds-display-2, .ds-on-dark .ds-display-3, .ds-on-dark .ds-display-4,
+.ds-on-dark .ds-heading-38, .ds-on-dark .ds-heading-24, .ds-on-dark .ds-heading-22 { color: var(--ds-heading-on-dark); }
+.ds-on-dark .ds-body, .ds-on-dark .ds-body-lg, .ds-on-dark .ds-body-sm { color: var(--ds-text-muted-on-dark); }
+.ds-on-dark .ds-label, .ds-on-dark .ds-label-bold { color: var(--ds-text-on-dark); }
+.ds-on-dark .ds-label--muted { color: var(--ds-text-muted-on-dark); }
+
+/* article / rich text (blog + service single pages) */
+.ds-rich > * + * { margin-top: 24px; }
+.ds-rich h2 { font-size: var(--ds-heading-38-size); line-height: var(--ds-heading-38-lh); font-weight: 700; color: var(--ds-heading); margin-top: 40px; }
+.ds-rich h3 { font-size: var(--ds-heading-24-size); line-height: var(--ds-heading-24-lh); font-weight: 700; color: var(--ds-heading); margin-top: 32px; }
+.ds-rich p, .ds-rich li { font-size: var(--ds-body-size); line-height: var(--ds-body-lh); color: var(--ds-text-muted); }
+.ds-rich ul { list-style: disc; padding-left: 26px; }
+.ds-rich ol { list-style: decimal; padding-left: 26px; }
+.ds-rich a { color: var(--ds-color-accent); font-weight: 400; }
+.ds-rich strong { font-weight: 700; }

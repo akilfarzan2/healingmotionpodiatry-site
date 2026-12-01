@@ -1,0 +1,79 @@
+---
+// Practitioner block. No stock photo and no testimonials (AHPRA): the practitioner's own photo when one is supplied,
+// otherwise a monogram card. The AHPRA registration number is shown only once it has been verified and entered in the
+// site config.
+import CtaButtons from './CtaButtons.astro';
+import DsIcon from './DsIcon.astro';
+import { HOST_NOTE, PRACTITIONER_PHOTO } from '../../lib/clinic';
+import type { ProfileSection } from '../../lib/sections';
+
+interface Props {
+	section: ProfileSection;
+	name: string;
+	role: string;
+	ahpra?: string;
+	bookUrl: string;
+	popup?: boolean;
+	phone: string;
+	phoneHref: string;
+}
+
+const { section, name, role, ahpra, bookUrl, popup = true, phone, phoneHref } = Astro.props;
+const photo = section.photo ?? { src: PRACTITIONER_PHOTO, alt: `${name}, podiatrist at Healing Motion Podiatry in Craigieburn` };
+const initials = name.split(/\s+/).map((part) => part[0]).slice(0, 2).join('');
+---
+
+<section class="hmp-section" id={section.id}>
+	<div class="ds-container ds-container--20">
+		<div class="hmp-profile">
+			{photo ? (
+				<div class="hmp-profile__card hmp-profile__card--cutout" data-reveal>
+					<svg class="hmp-profile__scene" viewBox="0 0 480 500" role="img" aria-label={photo.alt}>
+						<defs>
+							<clipPath id="hmp-disc"><circle cx="240" cy="290" r="200" /></clipPath>
+							<clipPath id="hmp-person"><circle cx="240" cy="290" r="200" /><rect x="0" y="0" width="480" height="290" /></clipPath>
+						</defs>
+						<g clip-path="url(#hmp-disc)">
+							<circle cx="240" cy="290" r="200" fill="#3D65FF" />
+							<path d="M300 90 L440 90 L440 490 L250 490 Z" fill="#A8E6FF" />
+							<path d="M40 330 L240 330 L240 490 L40 490 Z" fill="#0CB9F1" />
+						</g>
+						<image href={photo.src.replace('.jpeg', '-cutout.webp')} x="-10" y="15" width="500" height="475" preserveAspectRatio="xMidYMax meet" clip-path="url(#hmp-person)" />
+					</svg>
+					<div class="hmp-profile__tag">
+						<strong>{name}</strong>
+						<span>{role}{ahpra ? `, AHPRA ${ahpra}` : ''}</span>
+					</div>
+				</div>
+			) : (
+				<div class="hmp-profile__card" data-reveal>
+					<svg class="hmp-profile__bg" viewBox="0 0 400 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+						<circle cx="340" cy="60" r="150" fill="#0CB9F1" opacity=".35" />
+						<circle cx="40" cy="400" r="170" fill="#AAEAFF" opacity=".25" />
+					</svg>
+					<div class="hmp-profile__mono" aria-hidden="true">{initials}</div>
+					<div class="hmp-profile__tag">
+						<strong>{name}</strong>
+						<span>{role}{ahpra ? `, AHPRA ${ahpra}` : ''}</span>
+					</div>
+				</div>
+			)}
+			<div class="hmp-profile__copy" data-reveal style="--i:2">
+				<div class="ds-heading-block">
+					<p class="ds-eyebrow">{section.eyebrow}</p>
+					<div class="ds-heading-block__text">
+						<h2 class="ds-display-2">{section.h2}</h2>
+						<p class="ds-body">{section.text}</p>
+					</div>
+				</div>
+				<ul class="hmp-profile__list">
+					{section.bullets.map((item) => <li class="ds-check"><svg><use href="#check"></use></svg>{item}</li>)}
+				</ul>
+				<div class="ds-hero__actions">
+					<CtaButtons ctas={[section.cta]} bookUrl={bookUrl} popup={popup} phone={phone} phoneHref={phoneHref} />
+				</div>
+				<p class="hh__note hh__note--dark"><DsIcon name="pin" class="ds-icon ds-icon--16" /><span>{HOST_NOTE}</span></p>
+			</div>
+		</div>
+	</div>
+</section>

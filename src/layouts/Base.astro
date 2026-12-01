@@ -1,0 +1,131 @@
+---
+import '../styles/global.css';
+import TinaIsland from '@tinacms/astro/TinaIsland.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { getConfig } from '../lib/data';
+import { islands } from '../lib/islands';
+import { canonicalUrl, isIndexingAllowed } from '../lib/seo';
+import { serializeJsonLd, type JsonLd } from '../lib/jsonld';
+
+interface Props {
+	title: string;
+	description: string;
+	/** One schema.org @graph for the page (see lib/jsonld.ts). */
+	jsonLd: JsonLd;
+	/** Force noindex for a page even after launch (stubs, thank-you page). */
+	noindex?: boolean;
+	ogImage?: string;
+}
+
+const { title, description, jsonLd, noindex = false, ogImage = '/images/logo.png' } = Astro.props;
+
+const config = (await getConfig()).data?.config ?? null;
+const siteUrl = (Astro.site ?? new URL('https://www.healingmotionpodiatry.com')).toString().replace(/\/$/, '');
+const canonical = canonicalUrl(Astro.url.pathname, siteUrl);
+const indexable = isIndexingAllowed(import.meta.env.PUBLIC_ALLOW_INDEXING) && !noindex;
+const image = new URL(ogImage, siteUrl).toString();
+const ga4 = import.meta.env.PUBLIC_GA4_ID as string | undefined;
+---
+
+<!doctype html>
+<html lang="en-AU">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>{title}</title>
+		<meta name="description" content={description} />
+		<link rel="canonical" href={canonical} />
+		<meta name="robots" content={indexable ? 'index, follow, max-image-preview:large, max-snippet:-1' : 'noindex, nofollow'} />
+		<meta name="theme-color" content="#ffffff" />
+
+		<meta property="og:site_name" content={config?.business?.name ?? 'Healing Motion Podiatry'} />
+		<meta property="og:locale" content="en_AU" />
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:url" content={canonical} />
+		<meta property="og:image" content={image} />
+		<meta name="twitter:card" content="summary_large_image" />
+
+		<link rel="icon" href="/images/logo.png" type="image/png" />
+		<script type="application/ld+json" set:html={serializeJsonLd(jsonLd)} />
+		<script is:inline>
+			try { if (window.top !== window.self) document.documentElement.classList.add('in-frame'); } catch (e) { document.documentElement.classList.add('in-frame'); }
+		</script>
+	</head>
+	<body>
+		<a href="#main" class="skip-link">Skip to content</a>
+		<TinaIsland name="global" wrapper={islands.global.wrapper}>
+			<Header config={config} />
+		</TinaIsland>
+		<div id="main">
+			<slot />
+		</div>
+		<TinaIsland name="global-footer" wrapper={islands['global-footer'].wrapper}>
+			<Footer config={config} />
+		</TinaIsland>
+
+		<!--
+			HotDoc booking pop-up. HotDoc's script is NOT in the critical path: it loads on the first pointer, touch or
+			focus on a booking button. If a click arrives before it has loaded, the click is held, the script loads, then the
+			click is replayed so the visitor still gets the pop-up (never a redirect). If the script fails, the plain link works.
+		-->
+		<script is:inline>
+			(function () {
+				var SRC = 'https://cdn.hotdoc.com.au/static/assets/js/hotdoc-widgets.min.js';
+				var state = 0; // 0 idle, 1 loading, 2 ready, 3 failed
+				var waiting = [];
+				function load(then) {
+					if (state === 2) { if (then) then(); return; }
+					if (state === 3) return;
+					if (then) waiting.push(then);
+					if (state === 1) return;
+					state = 1;
+					var s = document.createElement('script');
+					s.src = SRC;
+					s.async = true;
+					s.onload = function () { state = 2; var q = waiting.slice(); waiting = []; q.forEach(function (f) { f(); }); };
+					s.onerror = function () { state = 3; var q = waiting.slice(); waiting = []; q.forEach(function (f) { f(); }); };
+					document.head.appendChild(s);
+				}
+				function isBook(el) { return el && el.closest ? el.closest('[data-hotdoc-widget]') : null; }
+				function warm(e) { if (isBook(e.target)) load(); }
+				document.addEventListener('pointerover', warm, { passive: true });
+				document.addEventListener('touchstart', warm, { passive: true });
+				document.addEventListener('focusin', warm);
+				document.addEventListener('click', function (e) {
+					var a = isBook(e.target);
+					if (!a || state === 2 || state === 3 || e.defaultPrevented) return;
+					e.preventDefault();
+					load(function () { if (state === 2) a.click(); else window.location.href = a.href; });
+				}, true);
+			})();
+		</script>
+
+		{ga4 && (
+			<script is:inline define:vars={{ ga4 }}>
+				// GA4 without Partytown. The queue exists immediately; the library loads on first interaction or after 4 s.
+				window.dataLayer = window.dataLayer || [];
+				window.gtag = function () { window.dataLayer.push(arguments); };
+				window.gtag('js', new Date());
+				window.gtag('config', ga4);
+				var loaded = false;
+				function loadGa() {
+					if (loaded) return; loaded = true;
+					var s = document.createElement('script');
+					s.async = true;
+					s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ga4;
+					document.head.appendChild(s);
+				}
+				['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (t) { window.addEventListener(t, loadGa, { once: true, passive: true }); });
+				window.addEventListener('load', function () { setTimeout(loadGa, 4000); });
+				document.addEventListener('click', function (e) {
+					var el = e.target && e.target.closest ? e.target.closest('[data-book],[data-call]') : null;
+					if (!el) return;
+					window.gtag('event', el.hasAttribute('data-book') ? 'book_click' : 'call_click');
+				}, true);
+			</script>
+		)}
+	</body>
+</html>

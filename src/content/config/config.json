@@ -1,0 +1,38 @@
+{
+  "business": {
+    "name": "Healing Motion Podiatry",
+    "description": "Healing Motion Podiatry is a podiatry clinic at 70 Central Park Avenue, Craigieburn, Victoria. Open Monday to Saturday, 9am to 5pm. Bulk billing, Medicare, NDIS-friendly, children and diabetic foot care.",
+    "phone": "0415 595 956",
+    "phoneHref": "+61415595956",
+    "email": "",
+    "street": "70 Central Park Avenue",
+    "locality": "Craigieburn",
+    "region": "VIC",
+    "postcode": "3064",
+    "lat": -37.58975,
+    "lng": 144.9105,
+    "hoursText": "Monday to Saturday, 9am to 5pm",
+    "sameAs": [],
+    "areaServed": ["Craigieburn", "Roxburgh Park", "Mickleham", "Wollert", "Broadmeadows", "Meadow Heights", "Gladstone Park", "Greenvale"]
+  },
+  "practitioner": {
+    "name": "Husein Al Zurifi",
+    "jobTitle": "Podiatrist",
+    "qualification": "Bachelor of Podiatry",
+    "university": "University of South Australia",
+    "ahpraNumber": "",
+    "interests": [
+      "Musculoskeletal foot and lower limb conditions",
+      "Sports injuries",
+      "Chronic condition management",
+      "General foot care",
+      "Foot and lower limb pain",
+      "Mobility and function",
+      "Injury management and rehabilitation"
+    ]
+  },
+  "booking": {
+    "url": "https://www.hotdoc.com.au/medical-centres/craigieburn-VIC-3064/primary-medical-centre-craigieburn/doctors/podiatrist-husein-al-zurifi",
+    "popup": true
+  }
+}

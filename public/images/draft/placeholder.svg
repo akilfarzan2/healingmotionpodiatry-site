@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 632 655" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E6F9FF"/>
+      <stop offset="1" stop-color="#C9D8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="632" height="655" fill="url(#g)"/>
+  <!-- gait line: one flowing stroke with footprints, the "healing motion" motif -->
+  <path d="M-20 560 C 120 470, 200 560, 300 430 S 470 250, 660 300" fill="none" stroke="#3D65FF" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#3D65FF" fill-opacity=".18">
+    <ellipse cx="170" cy="505" rx="22" ry="44" transform="rotate(-18 170 505)"/>
+    <ellipse cx="258" cy="448" rx="22" ry="44" transform="rotate(-8 258 448)"/>
+    <ellipse cx="352" cy="372" rx="22" ry="44" transform="rotate(8 352 372)"/>
+    <ellipse cx="450" cy="318" rx="22" ry="44" transform="rotate(14 450 318)"/>
+  </g>
+  <text x="316" y="150" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#13182F" fill-opacity=".45" letter-spacing="2">PHOTO PLACEHOLDER</text>
+  <text x="316" y="182" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="16" fill="#13182F" fill-opacity=".4">Replace with real clinic photography</text>
+</svg>

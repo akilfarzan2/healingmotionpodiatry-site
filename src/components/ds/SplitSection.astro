@@ -1,0 +1,44 @@
+---
+// Definition beside a drawn diagram. The diagram's parts are repeated as real text (icon rows) under the copy,
+// so the labels are readable by search and answer engines as well as in the picture.
+import DsIcon from './DsIcon.astro';
+import type { SplitSection } from '../../lib/sections';
+
+interface Props {
+	section: SplitSection;
+}
+
+const { section } = Astro.props;
+const ART: Record<SplitSection['art'], { src: string; width: number; height: number }> = {
+	'orthotic-parts': { src: '/images/art/orthotic-parts.svg', width: 560, height: 520 },
+};
+const art = ART[section.art];
+---
+
+<section class="hmp-section" id={section.id}>
+	<div class="ds-container ds-container--20">
+		<div class="hmp-split">
+			<div class="hmp-split__copy" data-reveal>
+				<div class="ds-stack ds-stack--16">
+					<p class="ds-eyebrow">{section.eyebrow}</p>
+					<h2 class="ds-display-2">{section.h2}</h2>
+				</div>
+				{section.paragraphs.map((p) => <p class="ds-body">{p}</p>)}
+				<ul class="hmp-split__points">
+					{section.points.map((point, index) => (
+						<li class="hmp-split__point" data-reveal style={`--i:${index + 1}`}>
+							<span class="hmp-icon hmp-icon--sm"><DsIcon name={point.icon} /></span>
+							<div>
+								<h3 class="hmp-split__point-title">{point.title}</h3>
+								<p class="hmp-split__point-text">{point.text}</p>
+							</div>
+						</li>
+					))}
+				</ul>
+			</div>
+			<div class="hmp-split__art ds-frame" data-reveal style="--i:2">
+				<img src={art.src} alt={section.artAlt} width={art.width} height={art.height} loading="lazy" decoding="async" />
+			</div>
+		</div>
+	</div>
+</section>

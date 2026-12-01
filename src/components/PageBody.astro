@@ -1,0 +1,81 @@
+---
+// Page body shared by every page type. Phase 2 skeleton: structure and semantics only. Design arrives in Phase 3.
+import TinaMarkdown from '@tinacms/astro/TinaMarkdown.astro';
+import { tinaField } from '@tinacms/astro/tina-field';
+import { getConfig, getFacts } from '../lib/data';
+import { fillFacts, fillNode } from '../lib/facts';
+import { pathFor } from '../lib/nav';
+import BookButton from './BookButton.astro';
+import type { CmsPage } from '../lib/data';
+
+interface Props {
+	data?: CmsPage | null;
+	/** Name of the parent category page, for the visible breadcrumb. */
+	parent?: { slug: string; label: string } | null;
+}
+
+const { data, parent = null } = Astro.props;
+const facts = await getFacts();
+const config = (await getConfig()).data?.config;
+const fill = (text: string | null | undefined) => (text ? fillFacts(text, facts) : '');
+const faq = (data?.faq ?? []).flatMap((item) => (item?.question && item.answer ? [{ question: item.question, answer: fill(item.answer) }] : []));
+const reviewed = data?.lastReviewed ? new Date(data.lastReviewed) : null;
+const reviewedText = reviewed ? reviewed.toLocaleDateString('en-AU', { month: 'long', year: 'numeric' }) : '';
+const practitioner = config?.practitioner?.name;
+---
+
+{data && (
+	<article class="page wrap">
+		<nav class="crumbs" aria-label="Breadcrumb">
+			<a href="/">Home</a>
+			{parent && <> <span aria-hidden="true">/</span> <a href={pathFor(parent.slug)}>{parent.label}</a></>}
+			{data.kind !== 'home' && <> <span aria-hidden="true">/</span> <span aria-current="page">{data.navLabel ?? data.h1}</span></>}
+		</nav>
+
+		<h1 data-tina-field={tinaField(data, 'h1')}>{data.h1}</h1>
+
+		{reviewed && practitioner && (
+			<p class="reviewed">Updated {reviewedText}. Reviewed by {practitioner}, Podiatrist.</p>
+		)}
+
+		{(data.quickFacts ?? []).length > 0 && (
+			<ul class="quick-facts" data-tina-field={tinaField(data, 'quickFacts')}>
+				{(data.quickFacts ?? []).map((item) => <li><strong>{fill(item)}</strong></li>)}
+			</ul>
+		)}
+
+		{data.answerCapsule && <p class="capsule" data-tina-field={tinaField(data, 'answerCapsule')}>{fill(data.answerCapsule)}</p>}
+
+		<div class="prose" data-tina-field={tinaField(data, 'body')}>
+			<TinaMarkdown content={fillNode(data.body, facts)} />
+		</div>
+
+		{faq.length > 0 && (
+			<section class="faq" aria-labelledby="faq-heading">
+				<h2 id="faq-heading">Common questions</h2>
+				{faq.map((item) => (
+					<div class="faq-item">
+						<h3>{item.question}</h3>
+						<p>{item.answer}</p>
+					</div>
+				))}
+			</section>
+		)}
+
+		{(data.related ?? []).length > 0 && (
+			<section class="related" aria-labelledby="related-heading">
+				<h2 id="related-heading">Related</h2>
+				<ul>
+					{(data.related ?? []).flatMap((slug) => (slug ? [<li><a href={pathFor(slug)}>{slug.replace(/-/g, ' ')}</a></li>] : []))}
+				</ul>
+			</section>
+		)}
+
+		{config?.booking?.url && (
+			<section class="cta" aria-label="Book an appointment">
+				<p>Ready to book? Online booking takes about a minute.</p>
+				<BookButton url={config.booking.url} popup={config.booking.popup ?? true} />
+			</section>
+		)}
+	</article>
+)}

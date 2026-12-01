@@ -1,0 +1,32 @@
+---
+// A question-style H2 with short paragraphs, optionally beside a card of symptoms or signs.
+// Used on condition pages ("what it is", "when to see a podiatrist", "what else could this be").
+import type { ProseSection } from '../../lib/sections';
+import { linkify } from '../../lib/local-links';
+
+interface Props {
+	section: ProseSection;
+}
+
+const { section } = Astro.props;
+---
+
+<section class="hmp-section" id={section.id}>
+	<div class="ds-container ds-container--20">
+		<div class={section.aside ? 'hmp-prose' : undefined}>
+			<div class="hmp-prose__copy" data-reveal>
+				<div class="ds-stack ds-stack--16">
+					{section.eyebrow && <p class="ds-eyebrow">{section.eyebrow}</p>}
+					<h2 class="ds-display-2">{section.h2}</h2>
+				</div>
+				{section.paragraphs.map((p) => <p class="ds-body" set:html={linkify(p)} />)}
+			</div>
+			{section.aside && (
+				<aside class="hmp-aside" data-reveal style="--i:2" aria-label={section.aside.title}>
+					<h3>{section.aside.title}</h3>
+					<ul>{section.aside.items.map((item) => <li class="ds-check"><svg><use href="#check"></use></svg>{item}</li>)}</ul>
+				</aside>
+			)}
+		</div>
+	</div>
+</section>

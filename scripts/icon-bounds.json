@@ -1,0 +1,74 @@
+{
+ "bone-outline": [
+  6.0,
+  6.02,
+  36.0,
+  35.98
+ ],
+ "diagnostics-outline": [
+  4,
+  10,
+  40,
+  28
+ ],
+ "exercise-running-outline": [
+  9.5,
+  4,
+  29.0,
+  39.0
+ ],
+ "fingernail-outline": [
+  12,
+  4,
+  24.0,
+  40
+ ],
+ "foot-outline": [
+  5.67,
+  10,
+  36.33,
+  28.0
+ ],
+ "heat-therapy-outline": [
+  8.0,
+  6,
+  30.0,
+  36
+ ],
+ "joints-outline": [
+  6,
+  4,
+  36,
+  40
+ ],
+ "leg-outline": [
+  12,
+  4,
+  23.0,
+  40
+ ],
+ "orthotics-outline": [
+  10.0,
+  4.0,
+  27.5,
+  40.0
+ ],
+ "pain-outline": [
+  4.58,
+  5.32,
+  39.4,
+  37.88
+ ],
+ "physical-therapy-outline": [
+  6,
+  6,
+  36,
+  36
+ ],
+ "walking-outline": [
+  10.84,
+  4,
+  26.32,
+  40.02
+ ]
+}

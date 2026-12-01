@@ -1,0 +1,74 @@
+---
+// Page shell for designed pages (design system header, footer, sticky mobile bar). Same head, canonical, robots,
+// JSON-LD and HotDoc behaviour as layouts/Base.astro, which stays in use for the plain skeleton pages.
+import '../design-system/css/ds.css';
+import '../design-system/css/hmp.css';
+import '../design-system/css/home.css';
+import Sprite from '../components/ds/Sprite.astro';
+import DsHeader from '../components/ds/DsHeader.astro';
+import DsFooter from '../components/ds/DsFooter.astro';
+import StickyBar from '../components/ds/StickyBar.astro';
+import HotdocLoader from '../components/ds/HotdocLoader.astro';
+import Analytics from '../components/ds/Analytics.astro';
+import { canonicalUrl, isIndexingAllowed } from '../lib/seo';
+import { serializeJsonLd, type JsonLd } from '../lib/jsonld';
+import { buildFooter, buildMenus, type NavGroup } from '../lib/nav';
+import { listNavPages } from '../lib/data';
+
+interface Props {
+	title: string;
+	description: string;
+	jsonLd: JsonLd;
+	noindex?: boolean;
+	ogImage?: string;
+	groups?: NavGroup[];
+	business: { name: string; phone: string; phoneHref: string; address: string; hours: string };
+	booking: { url: string; popup: boolean };
+}
+
+const { title, description, jsonLd, noindex = false, ogImage = '/images/logo.png', business, booking } = Astro.props;
+const navPages = await listNavPages();
+const menus = buildMenus(navPages, true);
+const footerGroups = buildFooter(navPages);
+const siteUrl = (Astro.site ?? new URL('https://www.healingmotionpodiatry.com')).toString().replace(/\/$/, '');
+const canonical = canonicalUrl(Astro.url.pathname, siteUrl);
+const indexable = isIndexingAllowed(import.meta.env.PUBLIC_ALLOW_INDEXING) && !noindex;
+const image = new URL(ogImage, siteUrl).toString();
+---
+
+<!doctype html>
+<html lang="en-AU">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>{title}</title>
+		<meta name="description" content={description} />
+		<link rel="canonical" href={canonical} />
+		<meta name="robots" content={indexable ? 'index, follow, max-image-preview:large, max-snippet:-1' : 'noindex, nofollow'} />
+		<meta name="theme-color" content="#ffffff" />
+		<meta property="og:site_name" content={business.name} />
+		<meta property="og:locale" content="en_AU" />
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:url" content={canonical} />
+		<meta property="og:image" content={image} />
+		<meta name="twitter:card" content="summary_large_image" />
+		<link rel="icon" href="/images/logo.png" type="image/png" />
+		<script type="application/ld+json" set:html={serializeJsonLd(jsonLd)} />
+		<script is:inline>document.documentElement.classList.add('js')</script>
+	</head>
+	<body class="ds">
+		<Sprite />
+		<a href="#main" class="ds-visually-hidden">Skip to content</a>
+		<DsHeader menus={menus} name={business.name} phone={business.phone} phoneHref={business.phoneHref} bookUrl={booking.url} popup={booking.popup} />
+		<main id="main">
+			<slot />
+		</main>
+		<DsFooter groups={footerGroups} name={business.name} address={business.address} hours={business.hours} phone={business.phone} phoneHref={business.phoneHref} bookUrl={booking.url} popup={booking.popup} />
+		<StickyBar phone={business.phone} phoneHref={business.phoneHref} bookUrl={booking.url} popup={booking.popup} />
+		<HotdocLoader />
+		<Analytics />
+		<script>import '../scripts/motion.ts';</script>
+	</body>
+</html>

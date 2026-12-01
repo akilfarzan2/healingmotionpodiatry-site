@@ -1,0 +1,47 @@
+---
+// Header with a menu grouped by pain location and service type. Built from the pages themselves.
+// Every link is a real <a href> in the server-rendered HTML, so every page is one click from home.
+// The dropdowns are <details> elements: no JavaScript needed, and crawlers see every link.
+import BookButton from './BookButton.astro';
+import { listNavPages } from '../lib/data';
+import { buildNav } from '../lib/nav';
+import type { CmsConfig } from '../lib/data';
+
+interface Props {
+	config?: CmsConfig | null;
+}
+
+const { config } = Astro.props;
+const groups = buildNav(await listNavPages());
+const business = config?.business;
+---
+
+<header class="site-header">
+	<div class="wrap header-bar">
+		<a href="/" class="brand" aria-label={`${business?.name ?? 'Healing Motion Podiatry'} home`}>
+			<img src="/images/logo.png" alt="" width="48" height="34" />
+			<span>{business?.name ?? 'Healing Motion Podiatry'}</span>
+		</a>
+		<div class="header-actions">
+			{business?.phone && <a href={`tel:${business.phoneHref ?? ''}`} class="btn btn-ghost" data-call>{business.phone}</a>}
+			{config?.booking?.url && <BookButton url={config.booking.url} popup={config.booking.popup ?? true} />}
+		</div>
+	</div>
+	<nav class="wrap main-nav" aria-label="Main">
+		<details class="nav-all">
+			<summary>Menu</summary>
+			<ul class="nav-groups">
+				{groups.map((group) => (
+					<li>
+						<details class="nav-group">
+							<summary>{group.title}</summary>
+							<ul>
+								{group.links.map((link) => <li><a href={link.href}>{link.label}</a></li>)}
+							</ul>
+						</details>
+					</li>
+				))}
+			</ul>
+		</details>
+	</nav>
+</header>

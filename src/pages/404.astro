@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import { graph } from '../lib/jsonld';
+---
+
+<Base title="Page not found | Healing Motion Podiatry" description="That page does not exist. Use the menu to find a service, or call the clinic." jsonLd={graph([])} noindex>
+	<main class="page wrap">
+		<h1>Page not found</h1>
+		<p>That page does not exist. Use the menu above to find a service, or <a href="/">go to the home page</a>.</p>
+	</main>
+</Base>

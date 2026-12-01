@@ -1,0 +1,61 @@
+---
+// Home page hero: headline and answer capsule on the left, with the booking button and the "currently working out of"
+// line under it; on the right the arched art frame, a practitioner card with the real photo, and two floating fact chips.
+import DsIcon from './DsIcon.astro';
+import CtaButtons from './CtaButtons.astro';
+import blobAsset from '../../design-system/assets/decor/hero-blob-lightblue.svg';
+import { HOST_NOTE } from '../../lib/clinic';
+import type { HomeHeroSection } from '../../lib/sections';
+
+interface Props {
+	section: HomeHeroSection;
+	h1: string;
+	capsule: string;
+	bookUrl: string;
+	popup?: boolean;
+	phone: string;
+	phoneHref: string;
+	practitioner: { name: string; role: string };
+	address: string;
+}
+
+const { section, h1, capsule, bookUrl, popup = true, phone, phoneHref, practitioner, address } = Astro.props;
+const blob = typeof blobAsset === 'string' ? blobAsset : (blobAsset as { src: string }).src;
+---
+
+<section class="ds-hero hmp-hero hh" aria-labelledby="page-title">
+	<div class="ds-hero__panel"><img src={blob} alt="" /></div>
+	<div class="hh__orb hh__orb--a" aria-hidden="true"></div>
+	<div class="hh__orb hh__orb--b" aria-hidden="true"></div>
+	<div class="ds-container ds-container--20 ds-hero__inner">
+		<div class="ds-hero__copy">
+			<div class="ds-hero__copy-main">
+				<div class="ds-hero__title-block">
+					<div class="ds-hero__heading-block">
+						<p class="ds-eyebrow">{section.eyebrow}</p>
+						<h1 id="page-title" class="ds-display-1">{h1}</h1>
+					</div>
+				</div>
+				<p class="ds-body hmp-hero__capsule">{capsule}</p>
+				<ul class="hmp-chips">
+					{section.chips.map((chip) => (
+						<li class="hmp-chip"><span class="hmp-chip__icon"><DsIcon name={chip.icon} /></span>{chip.text}</li>
+					))}
+				</ul>
+			</div>
+			<div class="hh__book">
+				<div class="ds-hero__actions">
+					<CtaButtons ctas={section.ctas} bookUrl={bookUrl} popup={popup} phone={phone} phoneHref={phoneHref} />
+				</div>
+				<p class="hh__note"><DsIcon name="pin" class="ds-icon ds-icon--16" /><span><span class="hh__line hh__line--lead">{HOST_NOTE}</span><span class="hh__line">{address}</span></span></p>
+			</div>
+		</div>
+		<div class="hh__stage">
+			<div class="ds-hero__portrait ds-frame ds-frame--arch">
+				<img class="hmp-hero__art" src="/images/hero/podiatrist-craigieburn.webp" alt={section.artAlt} width="632" height="655" fetchpriority="high" decoding="async" />
+			</div>
+			<div class="hh__float hh__float--hours"><span class="hmp-chip__icon"><DsIcon name="clock" /></span><span><strong>Monday to Saturday</strong>9am to 5pm</span></div>
+			<div class="hh__float hh__float--ref"><span class="hmp-chip__icon"><DsIcon name="check" /></span><span><strong>No referral needed</strong>to book online</span></div>
+		</div>
+	</div>
+</section>

@@ -1,0 +1,118 @@
+# Netlify config. Vercel needs no file: @astrojs/vercel writes the redirects and routing at build time.
+# Build runs the full chain (Tina build, Astro build, content/link/budget checks). Output is the static client folder.
+[build]
+  command = "npm run build"
+  publish = "dist/client"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Old live-site URLs, each one 301 hop to its closest new page. Mirrors REDIRECTS in astro.config.mjs.
+# force = true so the redirect wins over the meta-refresh stub pages Astro also emits.
+
+[[redirects]]
+  from = "/services/custom-orthotics"
+  to = "/custom-orthotics"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/diabetic-foot-care"
+  to = "/diabetic-foot-check"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/heel-pain"
+  to = "/heel-pain-treatment"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/ingrown-toenails"
+  to = "/ingrown-toenail-treatment"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/sports-injuries"
+  to = "/sports-podiatrist"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/general-podiatry"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/how-to-treat-ingrown-toenail-at-home"
+  to = "/ingrown-toenail-treatment"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/podiatrist-craigieburn"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/areas/craigieburn"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/areas/roxburgh-park"
+  to = "/podiatrist-roxburgh-park"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/areas/mickleham"
+  to = "/podiatrist-mickleham"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/areas/greenvale"
+  to = "/podiatrist-greenvale"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/areas"
+  to = "/site-map"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services"
+  to = "/site-map"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/treatments"
+  to = "/site-map"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/conditions"
+  to = "/site-map"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog"
+  to = "/"
+  status = 301
+  force = true
+
+[[headers]]
+  for = "/_astro/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

@@ -1,0 +1,15 @@
+---
+// Icon from src/lib/icons.ts: Phosphor (general) and Health Icons outline (podiatry and health), both filled-path families.
+// Colour comes from CSS (currentColor); size comes from the parent CSS or a ds-icon size class.
+import { ICONS, hasIcon } from '../../lib/icons';
+
+interface Props {
+	name: string;
+	class?: string;
+}
+
+const { name, class: className } = Astro.props;
+const icon = hasIcon(name) ? ICONS[name] : ICONS.check;
+---
+
+<svg viewBox={icon.vb} fill="currentColor" aria-hidden="true" focusable="false" class:list={['hmp-svgicon', className]} set:html={icon.body}></svg>

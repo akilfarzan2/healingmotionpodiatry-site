@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 632 655" width="632" height="655" role="img" aria-label="Podiatrist in Craigieburn: illustration of a foot with heel, arch, ball and toe areas marked">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EAF1FF"/><stop offset="1" stop-color="#CFE0FF"/></linearGradient>
+    <linearGradient id="ft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E6F9FF"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#AAEAFF" stop-opacity=".9"/><stop offset="1" stop-color="#AAEAFF" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="632" height="655" fill="url(#bg)"/>
+  <circle cx="316" cy="330" r="290" fill="url(#glow)"/>
+  <g fill="none" stroke="#3D65FF" stroke-opacity=".18">
+    <circle cx="316" cy="330" r="150"/><circle cx="316" cy="330" r="215"/><circle cx="316" cy="330" r="280"/>
+  </g>
+  <circle cx="540" cy="96" r="120" fill="#0CB9F1" opacity=".16"/>
+  <circle cx="64" cy="590" r="150" fill="#3D65FF" opacity=".10"/>
+  <g transform="translate(150 70) scale(7.4)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19 7c6 0 10 4 9 10l-2 8c-1 6 3 10 2 16H19c-4-4-6-11-5-17l2-11c1-4 1-6 3-6z" fill="url(#ft)" stroke="#3D65FF" stroke-width="1.1"/>
+    <path d="M14 30c3-2 7-2 12 0" fill="none" stroke="#0CB9F1" stroke-width="1.1"/>
+  </g>
+  <g fill="#3D65FF">
+    <g><circle cx="262" cy="568" r="9"/><circle cx="262" cy="568" r="9" fill="none" stroke="#3D65FF" stroke-width="3"><animate attributeName="r" values="9;34" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.6s" repeatCount="indefinite"/></circle></g>
+    <g><circle cx="318" cy="404" r="9" fill="#0CB9F1"/><circle cx="318" cy="404" r="9" fill="none" stroke="#0CB9F1" stroke-width="3"><animate attributeName="r" values="9;34" dur="2.6s" begin=".6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.6s" begin=".6s" repeatCount="indefinite"/></circle></g>
+    <g><circle cx="344" cy="268" r="9"/><circle cx="344" cy="268" r="9" fill="none" stroke="#3D65FF" stroke-width="3"><animate attributeName="r" values="9;34" dur="2.6s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.6s" begin="1.2s" repeatCount="indefinite"/></circle></g>
+    <g><circle cx="318" cy="130" r="9" fill="#0CB9F1"/><circle cx="318" cy="130" r="9" fill="none" stroke="#0CB9F1" stroke-width="3"><animate attributeName="r" values="9;34" dur="2.6s" begin="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.6s" begin="1.8s" repeatCount="indefinite"/></circle></g>
+  </g>
+</svg>

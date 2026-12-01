@@ -1,0 +1,107 @@
+---
+// Design system header. Two menus (Treatments, Conditions), each split into short columns, then About and Contact.
+// The markup is plain links (no JavaScript needed for crawlers). The phone and Book buttons stay visible.
+import type { NavGroup } from '../../lib/nav';
+
+interface Props {
+	menus: { treatments: NavGroup[]; conditions: NavGroup[] };
+	name: string;
+	phone: string;
+	phoneHref: string;
+	bookUrl: string;
+	popup?: boolean;
+}
+
+const { menus, name, phone, phoneHref, bookUrl, popup = true } = Astro.props;
+import DsIcon from './DsIcon.astro';
+---
+
+<header class="ds-header ds-header--wide-nav">
+	<div class="ds-container ds-header__bar">
+		<div class="ds-header__left">
+			<a href="/" aria-label={`${name} home`}>
+				<img class="ds-header__logo" src="/images/logo.png" alt={name} width="118" height="84" style="width:118px;height:84px;object-fit:contain;margin-block:-20px" />
+			</a>
+			<nav class="ds-header__nav" aria-label="Main">
+				<details class="hmp-menu hmp-menu--treatments" data-menu>
+					<summary class="ds-navlink">Treatments<DsIcon name="caret" class="ds-icon" /></summary>
+					<div class="hmp-menu__panel hmp-menu__panel--4">
+						{menus.treatments.map((group) => (
+							<div>
+								<p class="hmp-menu__title">{group.title}</p>
+								<ul>{group.links.map((link) => <li><a href={link.href}>{link.label}</a></li>)}</ul>
+							</div>
+						))}
+					</div>
+				</details>
+				<details class="hmp-menu hmp-menu--conditions" data-menu>
+					<summary class="ds-navlink">Conditions<DsIcon name="caret" class="ds-icon" /></summary>
+					<div class="hmp-menu__panel hmp-menu__panel--5">
+						{menus.conditions.map((group) => (
+							<div>
+								<p class="hmp-menu__title">{group.title}</p>
+								<ul>{group.links.map((link) => <li><a href={link.href}>{link.label}</a></li>)}</ul>
+							</div>
+						))}
+					</div>
+				</details>
+				<a class="ds-navlink" href="/about">About</a>
+				<a class="ds-navlink" href="/contact">Contact</a>
+			</nav>
+		</div>
+		<div class="ds-header__right">
+			<div class="hmp-actions">
+				<a class="ds-navlink ds-header__phone" href={`tel:${phoneHref}`} data-call><DsIcon name="phone" class="ds-icon ds-icon--16" />{phone}</a>
+				<a class="ds-btn ds-btn--sm" href={bookUrl} data-book data-hotdoc-widget={popup ? 'lightbox' : undefined}><DsIcon name="calendar" class="ds-icon ds-icon--16" />Book online</a>
+			</div>
+			<button class="ds-header__burger" aria-label="Menu" aria-expanded="false" aria-controls="mmenu" data-burger></button>
+		</div>
+	</div>
+	<nav class="ds-mobile-menu" id="mmenu" aria-label="Mobile" hidden>
+		<details class="hmp-mobile-group">
+			<summary>Treatments<DsIcon name="caret" class="ds-icon ds-icon--16" /></summary>
+			{menus.treatments.map((group) => (
+				<div class="hmp-mobile-sub">
+					<p class="hmp-mobile-sub__title">{group.title}</p>
+					<ul>{group.links.map((link) => <li><a href={link.href}>{link.label}</a></li>)}</ul>
+				</div>
+			))}
+		</details>
+		<details class="hmp-mobile-group">
+			<summary>Conditions<DsIcon name="caret" class="ds-icon ds-icon--16" /></summary>
+			{menus.conditions.map((group) => (
+				<div class="hmp-mobile-sub">
+					<p class="hmp-mobile-sub__title">{group.title}</p>
+					<ul>{group.links.map((link) => <li><a href={link.href}>{link.label}</a></li>)}</ul>
+				</div>
+			))}
+		</details>
+		<a class="hmp-mobile-link" href="/about">About</a>
+		<a class="hmp-mobile-link" href="/contact">Contact</a>
+		<hr class="ds-divider" />
+		<a class="ds-btn ds-btn--sm ds-btn--block" href={bookUrl} data-book data-hotdoc-widget={popup ? 'lightbox' : undefined}><DsIcon name="calendar" class="ds-icon ds-icon--16" />Book online</a>
+	</nav>
+</header>
+
+<script is:inline>
+	(function () {
+		var burger = document.querySelector('[data-burger]');
+		var menu = document.getElementById('mmenu');
+		if (burger && menu) {
+			burger.addEventListener('click', function () {
+				var open = menu.hasAttribute('hidden');
+				if (open) menu.removeAttribute('hidden'); else menu.setAttribute('hidden', '');
+				burger.setAttribute('aria-expanded', String(open));
+				document.querySelector('.ds-header').classList.toggle('ds-header--open', open);
+			});
+		}
+		var drops = document.querySelectorAll('[data-menu]');
+			drops.forEach(function (drop) {
+				drop.addEventListener('toggle', function () {
+					if (drop.open) drops.forEach(function (other) { if (other !== drop) other.open = false; });
+				});
+			});
+			document.addEventListener('click', function (e) { drops.forEach(function (drop) { if (drop.open && !drop.contains(e.target)) drop.open = false; }); });
+			document.addEventListener('keydown', function (e) { if (e.key === 'Escape') drops.forEach(function (drop) { drop.open = false; }); });
+		})();
+</script>

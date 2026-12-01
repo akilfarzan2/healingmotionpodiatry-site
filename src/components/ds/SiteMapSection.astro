@@ -1,0 +1,32 @@
+---
+// Site map: every page grouped as in the menu. Built from the pages themselves, so it cannot drift from the site.
+import { listNavPages } from '../../lib/data';
+import { buildNav } from '../../lib/nav';
+import type { SiteMapSection } from '../../lib/sections';
+
+interface Props {
+	section: SiteMapSection;
+}
+
+const { section } = Astro.props;
+const groups = buildNav(await listNavPages());
+---
+
+<section class="hmp-section" id={section.id}>
+	<div class="ds-container ds-container--20">
+		<div class="hmp-head hmp-head--center">
+			<p class="ds-eyebrow">{section.eyebrow}</p>
+			<h2 class="ds-display-2">{section.h2}</h2>
+			<p class="ds-body">{section.intro}</p>
+		</div>
+		<div class="hs__grid">
+			<div class="hs__group"><h3>Home</h3><ul><li><a href="/">Podiatrist Craigieburn, home page</a></li></ul></div>
+			{groups.map((g) => (
+				<div class="hs__group">
+					<h3>{g.title}</h3>
+					<ul>{g.links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+				</div>
+			))}
+		</div>
+	</div>
+</section>

@@ -1,0 +1,334 @@
+/* Section blueprints: header, heroes, split blocks, CTA, footer. Desktop first, steps down at 1199 / 809. */
+
+/* ================= Header ================= */
+.ds-header { position: absolute; inset: 0 0 auto 0; z-index: 20; padding-block: 32px; }
+.ds-header__bar { display: flex; align-items: center; justify-content: space-between; }
+.ds-header__left { display: flex; align-items: center; gap: 40px; }
+.ds-header__nav { display: flex; align-items: center; gap: 32px; }
+.ds-header__right { display: flex; align-items: center; gap: 24px; }
+.ds-header__logo { width: 168px; height: 42px; display: block; }
+.ds-header__burger { display: none; width: 40px; height: 40px; position: relative; border: 0; background: none; cursor: pointer; }
+.ds-header__burger::before, .ds-header__burger::after {
+  content: ""; position: absolute; left: 2px; width: 36px; height: 3px; background: var(--ds-color-n800); border-radius: 2px;
+}
+.ds-header__burger::before { top: 13px; } .ds-header__burger::after { top: 25px; }
+.ds-header--dark .ds-header__burger::before, .ds-header--dark .ds-header__burger::after { background: var(--ds-color-n100); }
+.ds-header--dark .ds-navlink { color: var(--ds-color-n100); }
+.ds-header--dark .ds-navlink:hover { color: var(--ds-color-n300); }
+.ds-header--dark .ds-social a { color: var(--ds-color-n100); }
+/* The template shows the full nav only at >=1440px; below that the burger takes over (token --ds-bp-nav). */
+@media (max-width: 1439px) {
+  .ds-header__nav, .ds-header__social, .ds-header__right .ds-btn--sm { display: none; }
+  .ds-header__burger { display: block; }
+  .ds-header__logo { width: 136px; height: 34px; }
+}
+
+/* ================= Hero v1: text left, arched portrait right on a blue panel ================= */
+.ds-hero { position: relative; padding: 114px 8px 100px; overflow: hidden; }
+.ds-hero__panel {
+  position: absolute; top: 0; right: 0; width: 662px; height: 682px; background: var(--ds-color-accent);
+  border-radius: 0 0 40px 40px; overflow: hidden; z-index: 0;
+}
+.ds-hero__panel img { position: absolute; left: -142px; top: -29px; width: 1032px; height: 907px; max-width: none; }
+.ds-hero__inner { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; min-height: 655px; }
+.ds-hero__copy { width: 590px; display: flex; flex-direction: column; gap: 56px; }
+.ds-hero__copy-main { display: flex; flex-direction: column; gap: 32px; }
+.ds-hero__title-block { display: flex; flex-direction: column; gap: 8px; }
+.ds-hero__heading-block { display: flex; flex-direction: column; gap: 18px; }
+.ds-hero__actions { display: flex; align-items: center; gap: 24px; }
+.ds-hero__portrait { width: 632px; height: 655px; flex: none; }
+/* Tablet: copy is a 590px column inset 78px over a full-width portrait; the blue panel sits behind the lower 2/3 of the portrait
+   (826 x 682, 40px corners, blob offset 22/61). Mobile: panel is 390 x 382 with 20px corners, blob offset -414/61. */
+@media (max-width: 1199px) {
+  .ds-hero { padding: 186px 8px 174px; }
+  .ds-hero__inner { flex-direction: column; align-items: stretch; gap: 64px; min-height: 0; }
+  .ds-hero__copy { width: 472px; max-width: 100%; margin-left: 78px; }
+  .ds-hero__actions { flex-direction: column; align-items: flex-start; }
+  .ds-hero__panel { top: auto; bottom: 64px; left: -8px; right: -8px; width: auto; height: 682px; border-radius: 40px; }
+  .ds-hero__panel img { left: 22px; top: 61px; }
+  .ds-hero__portrait { width: 100%; height: 821px; }
+}
+@media (max-width: 809px) {
+  .ds-hero { padding: 130px 8px 139px; }
+  .ds-hero__copy { width: 100%; margin-left: 0; }
+  .ds-hero__actions .ds-btn { width: 100%; }
+  .ds-hero__panel { bottom: 39px; left: -8px; right: -8px; height: 382px; border-radius: 20px; }
+  .ds-hero__panel img { left: -406px; }
+  .ds-hero__portrait { height: 425px; }
+}
+
+/* ================= Info card (booking panel): soft blue, 40px corners ================= */
+.ds-info-panel {
+  display: flex; align-items: center; justify-content: center; gap: 64px; padding: 80px;
+  background: var(--ds-color-n200); border-radius: var(--ds-radius-xl); overflow: hidden;
+}
+.ds-info-panel__intro { width: 440px; display: flex; flex-direction: column; gap: 18px; }
+.ds-info-panel__cols { display: flex; gap: 64px; }
+.ds-info-col { display: flex; flex-direction: column; gap: 24px; }
+.ds-info-col__body { display: flex; flex-direction: column; gap: 20px; }
+.ds-info-col__block { display: flex; flex-direction: column; gap: 20px; }
+@media (max-width: 1199px) { .ds-info-panel { flex-direction: column; align-items: flex-start; padding: 56px 40px; } .ds-info-panel__intro { width: 100%; } }
+@media (max-width: 809px) { .ds-info-panel { padding: 40px 24px; } .ds-info-panel__cols { flex-direction: column; gap: 40px; } }
+
+/* ================= Split: image with blue decoration + text ================= */
+.ds-split { display: flex; align-items: center; justify-content: center; gap: 124px; }
+.ds-split--reverse { flex-direction: row-reverse; }
+.ds-split__media { position: relative; flex: none; }
+.ds-split__copy { display: flex; flex-direction: column; gap: 40px; width: 531px; }
+@media (max-width: 1199px) { .ds-split, .ds-split--reverse { flex-direction: column; gap: 64px; align-items: stretch; } .ds-split__copy { width: 100%; max-width: 610px; order: -1; } }
+
+/* Image + decoration composition (about block). Photo 548x637 over a blue 24px block with two blobs. */
+.ds-media-deco { position: relative; width: 637px; padding-bottom: 46px; }
+.ds-media-deco__photo { position: relative; z-index: 2; width: 548px; height: 637px; }
+.ds-media-deco__bg { position: absolute; z-index: 1; left: 80px; top: 250px; width: 557px; height: 479px; background: var(--ds-color-accent); border-radius: var(--ds-radius-lg); overflow: hidden; }
+.ds-media-deco__blob { position: absolute; max-width: none; }
+.ds-media-deco__blob--a { left: -177px; top: 67px; width: 585px; height: 585px; }   /* cyan */
+.ds-media-deco__blob--b { left: 318px; top: 213px; width: 377px; height: 377px; }   /* sky */
+.ds-media-deco__stat { position: absolute; z-index: 3; right: 28px; top: 450px; }
+.ds-media-deco__stat .ds-stat-card { width: 380px; }
+.ds-media-deco__stat .ds-stat { width: var(--w, auto); }
+/* Tablet: photo fills the column (762 x 637), blue block runs to the right edge. Mobile: 350 x 487 photo, block 341 x 329 at (24, 215). */
+@media (max-width: 1199px) {
+  .ds-media-deco { width: 100%; padding-bottom: 84px; }
+  .ds-media-deco__photo { width: 100%; }
+  .ds-media-deco__bg { right: 0; width: auto; }
+  .ds-media-deco__blob--a { left: 162px; top: 197px; }
+  .ds-media-deco__blob--b { left: 443px; top: 213px; }
+  .ds-media-deco__stat { top: 458px; }
+}
+@media (max-width: 809px) {
+  .ds-media-deco { padding-bottom: 37px; }
+  .ds-media-deco__photo { height: 487px; }
+  .ds-media-deco__bg { left: 24px; top: 215px; right: -15px; height: 329px; }
+  .ds-media-deco__blob--a { left: -177px; top: -83px; }
+  .ds-media-deco__blob--b { left: 122px; top: 123px; width: 281px; height: 281px; }
+  .ds-media-deco__stat { left: 12px; right: 12px; top: 343px; }
+  .ds-media-deco__stat .ds-stat-card { width: 100%; padding: 34px 18px; gap: 15px; justify-content: space-between; }
+  .ds-media-deco__stat .ds-stat { width: auto; flex: 1; }
+}
+
+/* ================= Dark specialities block with slider ================= */
+.ds-dark-split { display: flex; align-items: center; gap: 64px; }
+.ds-dark-split__copy { width: 410px; display: flex; flex-direction: column; gap: 34px; flex: none; }
+.ds-dark-split__text { max-width: 394px; }
+.ds-slider { overflow: hidden; flex: 1; min-width: 0; position: relative; margin-right: calc(-1 * (100vw - 1366px) / 2 - 24px); }
+.ds-slider__track { display: flex; gap: 28px; transition: transform var(--ds-motion-duration) var(--ds-motion-ease); }
+.ds-slider__track > * { flex: 0 0 412px; }
+.ds-slider__controls { display: flex; gap: 16px; }
+.ds-slider__prev, .ds-slider__next { position: absolute; top: 174px; z-index: 2; }
+.ds-slider__prev { left: 20px; } .ds-slider__next { left: 768px; }
+/* Tablet: full-bleed slider with the current card centred (199..611), neighbours peek, arrows overlay at +/-274 from centre.
+   Mobile: one 350px card from the gutter, arrows centred underneath. */
+@media (max-width: 1199px) {
+  .ds-dark-split { flex-direction: column; align-items: flex-start; gap: 48px; }
+  .ds-dark-split__copy { width: 100%; max-width: 610px; }
+  .ds-slider { width: calc(100% + 48px); margin: 0 -24px; flex: none; }
+  .ds-slider__track { padding-left: calc(50% - 206px); }
+  .ds-slider__prev { left: calc(50% - 306px); } .ds-slider__next { left: calc(50% + 242px); }
+}
+@media (max-width: 809px) {
+  .ds-slider { padding-bottom: 76px; }
+  .ds-slider__track { padding-left: 24px; }
+  .ds-slider__track > * { flex-basis: 350px; }
+  .ds-slider__prev, .ds-slider__next { top: auto; bottom: 0; }
+  .ds-slider__prev { left: calc(50% - 72px); } .ds-slider__next { left: calc(50% + 8px); }
+}
+
+/* ================= Feature + video block ================= */
+.ds-feature-split { display: flex; align-items: center; justify-content: center; gap: 80px; }
+.ds-video { position: relative; width: 606px; height: 632px; flex: none; }
+.ds-video__frame { position: relative; z-index: 1; width: 100%; height: 100%; border-radius: var(--ds-radius-lg); overflow: hidden; }
+.ds-video__frame::after { content: ""; position: absolute; inset: 0; background: var(--ds-color-n800); opacity: 0.4; }
+.ds-video__play {
+  position: absolute; z-index: 2; left: 50%; top: 50%; width: 140px; height: 140px; margin: -70px 0 0 -70px;
+  border-radius: 50%; background: var(--ds-color-n100); display: grid; place-items: center; border: 0; cursor: pointer;
+}
+.ds-video__play svg { width: 41px; height: 46px; margin-left: 6px; }
+.ds-feature-split__list { width: 606px; display: flex; flex-direction: column; gap: 49px; }
+.ds-why { display: flex; flex-direction: column; align-items: center; gap: 32px; }
+.ds-why__heading { width: 581px; }
+.ds-video__deco { left: -132px; top: 201px; width: 585px; height: 481px; }
+/* Tablet/mobile: heading left, features + button first, video (762 x 632 / 342 x 442) last; blue block hangs 102 / 41 left of the video. */
+@media (max-width: 1199px) {
+  .ds-why { align-items: stretch; }
+  .ds-why__heading { width: auto; max-width: 419px; }
+  .ds-feature-split { flex-direction: column-reverse; align-items: stretch; gap: 48px; justify-content: flex-start; }
+  .ds-video, .ds-feature-split__list { width: 100%; max-width: none; }
+  .ds-video { height: 632px; }
+  .ds-video__deco { left: -102px; }
+}
+@media (max-width: 809px) { .ds-video { height: 442px; } .ds-video__deco { left: -41px; top: 11px; width: 342px; } }
+
+/* ================= CTA block =================
+   Variant "bleed": blue block runs off the right edge, photo overlaps on the left (home v1).
+   Variant "card": rounded 1376px card with two circles (footer CTA, sits over the footer). */
+.ds-cta { position: relative; padding-block: 158px; }
+.ds-cta__block { position: absolute; left: 36px; right: 0; top: 1px; height: 640px; background: var(--ds-color-accent); border-radius: var(--ds-radius-xl) 0 0 var(--ds-radius-xl); overflow: hidden; }
+.ds-cta__block::before { content: ""; position: absolute; left: -312px; top: -280px; width: 800px; height: 800px; border-radius: 50%; background: var(--ds-color-cyan); }
+.ds-cta__block::after { content: ""; position: absolute; left: -120px; top: 220px; width: 640px; height: 640px; border-radius: 50%; background: var(--ds-color-sky); }
+.ds-cta__photo { position: absolute; left: 0; top: 60px; width: 619px; height: 522px; z-index: 1; border-radius: 0 var(--ds-radius-lg) var(--ds-radius-lg) 0; overflow: hidden; }
+.ds-cta__photo img { width: 100%; height: 100%; object-fit: cover; }
+.ds-cta__inner { position: relative; z-index: 2; display: flex; justify-content: flex-end; }
+.ds-cta__copy { width: 540px; display: flex; flex-direction: column; gap: 18px; }
+.ds-cta__copy-text { display: flex; flex-direction: column; gap: 18px; }
+.ds-cta__actions { display: flex; align-items: center; gap: 24px; margin-top: 0; }
+
+.ds-cta-card { position: relative; margin-inline: 32px; border-radius: var(--ds-radius-xl); background: var(--ds-color-accent); overflow: hidden; padding: 94px 0; display: flex; justify-content: center; text-align: center; }
+.ds-cta-card::before { content: ""; position: absolute; left: -185px; top: 82px; width: 686px; height: 686px; border-radius: 50%; background: var(--ds-color-sky); }
+.ds-cta-card::after { content: ""; position: absolute; left: -292px; top: -222px; width: 686px; height: 686px; border-radius: 50%; background: var(--ds-color-cyan); }
+.ds-cta-card__inner { position: relative; z-index: 1; width: 540px; display: flex; flex-direction: column; align-items: center; gap: 24px; }
+/* Tablet: block 810 wide bleeding right (radius 40 on the left), copy inset 56, photo pinned to the block bottom-left (729 x 522).
+   Mobile: block full width (radius 24, bottom-left 40), buttons stacked, photo 363 x 522. */
+@media (max-width: 1199px) {
+  .ds-cta { padding: 30px 0 0; min-height: 995px; }
+  .ds-cta__block { top: 30px; bottom: 0; height: auto; left: 36px; right: -36px; border-radius: 40px 0 0 40px; }
+  .ds-cta__block::before { left: 297px; top: 562px; width: 707px; height: 707px; }
+  .ds-cta__block::after { left: -200px; top: 345px; width: 640px; height: 640px; }
+  .ds-cta__photo { top: auto; bottom: 0; width: 729px; height: 522px; }
+  .ds-cta__inner { justify-content: flex-start; padding-top: 78px; padding-left: 80px; }
+  .ds-cta__copy { width: 565px; max-width: 100%; }
+}
+@media (max-width: 809px) {
+  .ds-cta { padding-top: 49px; min-height: 1104px; }
+  .ds-cta__block { left: 0; right: 0; border-radius: 24px 24px 24px 40px; }
+  .ds-cta__block::before { left: -312px; top: 542px; width: 513px; height: 513px; }
+  .ds-cta__block::after { left: 181px; top: 785px; width: 341px; height: 341px; }
+  .ds-cta__photo { width: 363px; }
+  .ds-cta__inner { padding-top: 79px; padding-left: 24px; }
+  .ds-cta__copy { width: 100%; }
+  .ds-cta__actions { flex-direction: column; align-items: stretch; gap: 18px; }
+}
+
+/* ================= Page hero (inner pages): navy, 40px bottom corners, header sits on it ================= */
+.ds-page-hero { background: var(--ds-color-n800); border-radius: 0 0 var(--ds-radius-xl) var(--ds-radius-xl); padding: var(--hero-pt, 188px) 0 var(--hero-pb, 100px); color: var(--ds-text-muted-on-dark); }
+.ds-page-hero--light { background: transparent; border-radius: 0; padding: var(--hero-pt, 200px) 0 0; }
+.ds-page-hero__inner { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px; }
+.ds-page-hero__inner > .ds-body { max-width: 560px; }
+
+/* ================= Notification bar ================= */
+.ds-notice { background: var(--ds-color-accent); color: var(--ds-color-n100); padding: 34px 44px 34px 122px; display: flex; align-items: center; justify-content: space-between; gap: 24px; font-size: 18px; line-height: 20px; font-weight: 700; }
+/* v1 = text left + link (88 tall); v2 = centred text + white button (104 tall); v3 = text + inline email form (102 tall) */
+.ds-notice--center { justify-content: center; padding: 28px 44px; }
+.ds-notice--form { padding: 24px 44px 24px 122px; }
+@media (max-width: 809px) { .ds-notice, .ds-notice--form { padding: 20px 24px; flex-wrap: wrap; } }
+.ds-notice__close { width: 18px; height: 18px; flex: none; color: var(--ds-color-n100); background: none; border: 0; cursor: pointer; }
+
+/* ================= Footer ================= */
+.ds-footer { position: relative; padding-top: 200px; background: var(--ds-color-n100); overflow: hidden; }
+.ds-footer__cta { position: absolute; top: 0; left: 0; right: 0; z-index: 2; }
+.ds-footer__wrap { background: var(--ds-color-n800); border-radius: var(--ds-radius-xl) var(--ds-radius-xl) 0 0; padding-top: 352px; color: var(--ds-text-muted-on-dark); }
+.ds-footer__top { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 116px; }
+.ds-footer__brand { width: 509px; display: flex; flex-direction: column; gap: 40px; }
+.ds-footer__brand-top { display: flex; flex-direction: column; gap: 24px; }
+.ds-footer__newsletter { display: flex; flex-direction: column; gap: 28px; }
+.ds-footer__newsletter-title { font-size: 20px; line-height: 22px; font-weight: 700; color: var(--ds-color-n100); }
+.ds-footer__links { display: flex; gap: 40px; }
+.ds-footer__group { display: flex; gap: 40px; }
+.ds-footer__col-title { font-size: 20px; line-height: 22px; font-weight: 700; color: var(--ds-color-n100); }
+.ds-footer__col { display: flex; flex-direction: column; gap: 0; }
+.ds-footer__col ul { display: flex; flex-direction: column; gap: 14px; padding-top: 24px; }
+.ds-footer__col li { display: flex; line-height: 20px; }
+.ds-footer__col .ds-navlink { white-space: nowrap; }
+.ds-footer__bottom { border-top: 1px solid rgba(255, 255, 255, 0.1); padding: 40px 0 44px; text-align: center; font-size: 18px; line-height: 20px; font-weight: 500; color: var(--ds-color-n100); }
+.ds-footer__bottom a { text-decoration: underline; }
+/* Tablet: brand block (533 wide copy), newsletter, then the link groups spread across the full width.
+   CTA card circles: cyan 370 at (-198,-216), sky 373 at (552,283).
+   Mobile: CTA card full width (radius 24) sits above the footer, buttons stacked, newsletter button under the input,
+   link groups stacked (Pages keeps its two columns, second column at +212). Circles: cyan 462 at (-217,-309), sky 324 at (321,229). */
+@media (max-width: 1199px) {
+  .ds-footer__top { flex-direction: column; gap: 64px; }
+  .ds-footer__brand { width: 100%; }
+  .ds-footer__brand .ds-body { max-width: 533px; }
+  .ds-footer__links { justify-content: space-between; }
+  .ds-cta-card::before { left: 552px; top: 283px; width: 373px; height: 373px; }
+  .ds-cta-card::after { left: -198px; top: -216px; width: 370px; height: 370px; }
+}
+@media (max-width: 809px) {
+  .ds-footer { padding-top: 0; }
+  .ds-footer__cta { position: relative; }
+  .ds-footer__wrap { margin-top: -24px; padding-top: 82px; border-radius: 24px 24px 0 0; }
+  .ds-footer__brand .ds-body { max-width: none; }
+  .ds-cta-card { margin-inline: 0; border-radius: 24px; padding: 64px 0; }
+  .ds-cta-card::before { left: 321px; top: 229px; width: 324px; height: 324px; }
+  .ds-cta-card::after { left: -217px; top: -309px; width: 462px; height: 462px; }
+  .ds-cta-card__inner { width: 100%; padding-inline: 24px; }
+  .ds-cta-card .ds-cta__actions { flex-direction: column; align-items: stretch; gap: 16px; width: 100%; }
+  .ds-footer__links { flex-direction: column; gap: 40px; }
+  .ds-footer__group { gap: 0; }
+  .ds-footer__group > .ds-footer__col:first-child { flex: 0 0 212px; }
+  .ds-footer__links > .ds-footer__group { margin-bottom: 48px; }
+  .ds-inline-form .ds-input { height: 54px; }
+  .ds-inline-form .ds-field__icon { top: 27px; }
+  .ds-inline-form .ds-btn { position: static; width: 100%; margin-top: 10px; }
+}
+
+/* ================= Inner pages ================= */
+/* Content that rides up over the dark page hero (doctor grid, price cards). Set --overlap per page. */
+.ds-overlap { position: relative; z-index: 1; margin-top: calc(var(--overlap, 0px) * -1); }
+/* Centred page-hero paragraph: 620px wide on most pages (560 on packages, 646 on hospitals); set --hero-body to change. */
+.ds-heading-block--center .ds-body { max-width: var(--hero-body, 620px); }
+
+/* Contact hero (dark): copy + info left, form right (622 wide, 24px column gap, 40px row gap). */
+.ds-contact-hero__grid { display: grid; grid-template-columns: minmax(0, 1fr) 622px; gap: 48px; align-items: start; }
+.ds-contact-hero__copy { display: flex; flex-direction: column; gap: 34px; }
+.ds-contact-hero__form { display: flex; flex-direction: column; gap: 40px; }
+.ds-contact-hero__fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 24px; }
+@media (max-width: 1199px) { .ds-contact-hero__grid { grid-template-columns: minmax(0, 1fr); gap: 56px; } }
+@media (max-width: 809px) { .ds-contact-hero__fields { grid-template-columns: minmax(0, 1fr); gap: 24px; } .ds-contact-hero__copy .ds-row { flex-direction: column; align-items: flex-start; gap: 24px; } }
+
+/* FAQ split: heading left (453), Q&A right. */
+.ds-faq-split { display: grid; grid-template-columns: 453px minmax(0, 1fr); gap: 84px; align-items: start; }
+.ds-faq-split .ds-qa__item:first-child { padding-top: 0; }
+@media (max-width: 1199px) { .ds-faq-split { grid-template-columns: minmax(0, 1fr); gap: 48px; } }
+
+/* ================= Team: copy + portrait with blue block and profile card =================
+   Desktop: copy 517 left, portrait 646 x 632 right. Tablet: copy column (610) then portrait 686 x 752 right-aligned.
+   Mobile: portrait 325 x 532 (radius 18), block 312 x 440, card 301 x 96. Circle positions are relative to the block. */
+.ds-team { display: flex; align-items: center; justify-content: space-between; }
+.ds-team__copy { display: flex; flex-direction: column; gap: 34px; width: 517px; }
+.ds-team__media { position: relative; width: 646px; height: 632px; flex: none; }
+.ds-team__deco { left: -50px; top: 202px; width: 576px; height: 480px; --c1-x: -191px; --c1-y: 219px; --c1-s: 584px; --c2-x: 261px; --c2-y: 293px; --c2-s: 376px; }
+.ds-team__photo { position: absolute; inset: 0; z-index: 1; background: var(--ds-color-n200); }
+.ds-team__card { position: absolute; left: 40px; top: 464px; z-index: 2; }
+@media (max-width: 1199px) {
+  .ds-team { flex-direction: column; align-items: stretch; gap: 64px; }
+  .ds-team__copy { width: 100%; max-width: 610px; }
+  .ds-team__media { width: 686px; height: 752px; margin-left: auto; max-width: 100%; }
+  .ds-team__deco { left: -76px; top: 242px; width: 732px; height: 560px; --c1-x: -51px; --c1-y: 299px; --c2-x: 417px; --c2-y: 373px; }
+  .ds-team__card { top: 584px; }
+}
+@media (max-width: 809px) {
+  .ds-team__media { width: 325px; height: 532px; }
+  .ds-team__photo { border-radius: 18px; }
+  .ds-team__deco { left: -17px; top: 142px; width: 312px; height: 440px; --c1-x: 20px; --c1-y: 339px; --c1-s: 230px; --c2-x: 151px; --c2-y: 294px; --c2-s: 230px; }
+  .ds-team__card { left: 12px; right: 12px; top: 424px; width: auto; padding: 8px 16px 8px 8px; }
+}
+
+/* Mobile: buttons under copy blocks span the full width; info-panel icon wells shrink to 40px. */
+@media (max-width: 809px) {
+  .ds-split__copy .ds-btn, .ds-dark-split__copy .ds-btn, .ds-team__copy .ds-btn, .ds-feature-split__list .ds-btn { width: 100%; }
+  .ds-info-col .ds-icon-well { width: 40px; height: 40px; }
+  .ds-info-col .ds-icon-well img { width: 50px !important; height: 50px !important; }
+}
+
+/* ================= Mobile menu (open) =================
+   Header turns white (106px tall); a full-width white sheet drops below it: 1px #D5DFF0 top rule, 32px top padding,
+   links 18/20 medium with 28px gaps, 1px divider, then a full-width small CTA (342 x 56). Sheet height 320, shadow-menu. */
+.ds-header--open { background: var(--ds-color-n100); }
+.ds-mobile-menu { position: absolute; left: 0; right: 0; top: 106px; z-index: 19; background: var(--ds-color-n100); box-shadow: var(--ds-shadow-menu); border-top: 1px solid var(--ds-color-n300); padding: 32px 24px; }
+.ds-mobile-menu__links { display: flex; flex-direction: column; gap: 28px; }
+.ds-mobile-menu__links li:last-child { padding-top: 5px; }
+.ds-mobile-menu .ds-divider { width: auto; margin: 43px -24px 34px; }
+
+/* Body copy inside dark blocks keeps the on-dark tint (#D5DFF0), even where a .ds-body colour is set. */
+.ds-on-dark .ds-body, .ds-page-hero .ds-body { color: var(--ds-text-muted-on-dark); }
+.ds-on-dark .ds-service-card .ds-body { color: var(--ds-text-muted); }
+
+/* Optional: keep the full header nav from 1200px (the template only shows it from 1440). Add to .ds-header. */
+@media (min-width: 1200px) and (max-width: 1439px) {
+  .ds-header--wide-nav .ds-header__nav { display: flex; }
+  .ds-header--wide-nav .ds-header__right .ds-btn--sm { display: inline-flex; }
+  .ds-header--wide-nav .ds-header__burger { display: none; }
+  .ds-header--wide-nav .ds-header__nav { gap: 24px; }
+  .ds-header--wide-nav .ds-header__left { gap: 28px; }
+}

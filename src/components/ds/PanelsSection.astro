@@ -1,0 +1,48 @@
+---
+// Two bordered panels sharing one frame: "orthotics can suit you when" (ticked) beside "something else may suit better when"
+// (dashed, quieter), closing on a strip of facts. Structure adapted from a two-panel comparison block, restyled with the
+// design system tokens. Honest scoping builds trust and answers "are custom orthotics worth it".
+import type { PanelsSection } from '../../lib/sections';
+
+interface Props {
+	section: PanelsSection;
+}
+
+const { section } = Astro.props;
+import DsIcon from './DsIcon.astro';
+---
+
+<section class="hmp-section" id={section.id}>
+	<div class="ds-container ds-container--20">
+		<div class="hmp-head" data-reveal>
+			<p class="ds-eyebrow">{section.eyebrow}</p>
+			<h2 class="ds-display-2">{section.h2}</h2>
+			{section.intro && <p class="ds-body">{section.intro}</p>}
+		</div>
+		<div class="hmp-panels" data-reveal>
+			<div class="hmp-panel hmp-panel--yes">
+				<h3 class="hmp-panel__title"><svg class="hmp-panel__mark" aria-hidden="true"><use href="#check"></use></svg>{section.yes.title}</h3>
+				<ul class="hmp-panel__list">
+					{section.yes.items.map((item, index) => <li style={`--i:${index}`}><svg class="hmp-panel__bullet" aria-hidden="true"><use href="#check"></use></svg><span>{item}</span></li>)}
+				</ul>
+			</div>
+			<div class="hmp-panel hmp-panel--no">
+				<h3 class="hmp-panel__title"><svg class="hmp-panel__mark" aria-hidden="true" viewBox="0 0 48 48"><path d="M10 24h28" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>{section.no.title}</h3>
+				<ul class="hmp-panel__list">
+					{section.no.items.map((item, index) => <li style={`--i:${index}`}><span class="hmp-panel__dash" aria-hidden="true"></span><span>{item}</span></li>)}
+				</ul>
+			</div>
+		</div>
+		<div class="hmp-strip" data-reveal style="--i:2">
+			<dl class="hmp-strip__facts">
+				{section.strip.map((fact) => (
+					<div class="hmp-strip__fact">
+						<dt>{fact.label}</dt>
+						<dd>{fact.value}</dd>
+					</div>
+				))}
+			</dl>
+			{section.link && <a class="hmp-card__link" href={section.link.href}>{section.link.label}<DsIcon name="arrow" class="ds-icon" /></a>}
+		</div>
+	</div>
+</section>

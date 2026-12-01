@@ -1,0 +1,162 @@
+@import 'tailwindcss';
+
+/*
+ * PHASE 2 SKELETON STYLES. Structure and accessibility only. The real design system (palette, type, components)
+ * replaces this in Phase 3, after the operator approves a design direction.
+ * Brand blue is taken from the existing logo.
+ */
+:root {
+	--brand: #0f6cd6;
+	--ink: #14202b;
+	--muted: #4a5a68;
+	--surface: #ffffff;
+	--line: #d8e0e8;
+	--gutter: 16px;
+	font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+	color: var(--ink);
+	background: var(--surface);
+}
+
+body {
+	margin: 0;
+	font-size: 1.125rem;
+	line-height: 1.6;
+	background: var(--surface);
+	color: var(--ink);
+}
+
+.wrap {
+	max-width: 72rem;
+	margin-inline: auto;
+	padding-inline: var(--gutter);
+}
+
+.skip-link {
+	position: absolute;
+	left: -999px;
+}
+.skip-link:focus {
+	left: var(--gutter);
+	top: var(--gutter);
+	background: var(--surface);
+	padding: 0.5rem 1rem;
+	z-index: 50;
+}
+
+a {
+	color: var(--brand);
+}
+:focus-visible {
+	outline: 3px solid var(--brand);
+	outline-offset: 2px;
+}
+
+.btn {
+	display: inline-flex;
+	align-items: center;
+	min-height: 48px;
+	padding: 0 1.25rem;
+	border-radius: 0.5rem;
+	font-weight: 600;
+	text-decoration: none;
+}
+.btn-primary {
+	background: var(--brand);
+	color: #fff;
+}
+.btn-ghost {
+	border: 1px solid var(--line);
+	color: var(--ink);
+}
+
+.header-bar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	padding-block: 0.75rem;
+}
+.brand {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	font-weight: 700;
+	color: var(--ink);
+	text-decoration: none;
+}
+.header-actions {
+	display: flex;
+	gap: 0.5rem;
+}
+.main-nav summary {
+	cursor: pointer;
+	min-height: 48px;
+	display: flex;
+	align-items: center;
+	font-weight: 600;
+}
+.nav-groups,
+.nav-group ul,
+.footer-grid ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.nav-group ul li a {
+	display: block;
+	padding: 0.5rem 0;
+}
+
+.crumbs {
+	font-size: 0.95rem;
+	color: var(--muted);
+	margin-block: 1rem;
+}
+.reviewed {
+	color: var(--muted);
+	font-size: 0.95rem;
+}
+.quick-facts {
+	padding-left: 1.25rem;
+}
+.capsule {
+	font-size: 1.2rem;
+	border-left: 4px solid var(--brand);
+	padding-left: 1rem;
+}
+.faq-item h3 {
+	margin-bottom: 0.25rem;
+}
+.cta {
+	margin-block: 2rem;
+	padding: 1.5rem;
+	border: 1px solid var(--line);
+	border-radius: 0.75rem;
+}
+
+.site-footer {
+	margin-top: 3rem;
+	padding-block: 2rem;
+	border-top: 1px solid var(--line);
+	font-size: 1rem;
+}
+.footer-grid {
+	display: grid;
+	gap: 1.5rem;
+	grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+}
+.footer-heading {
+	font-size: 1rem;
+	margin: 0 0 0.5rem;
+}
+.footer-base {
+	color: var(--muted);
+	margin-top: 1.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	* {
+		animation: none !important;
+		transition: none !important;
+	}
+}

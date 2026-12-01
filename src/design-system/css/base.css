@@ -1,0 +1,59 @@
+/* Base: fonts, reset, document defaults. Fonts are Plus Jakarta Sans (SIL OFL), self-hosted. */
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("../assets/fonts/PlusJakartaSans-Regular-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("../assets/fonts/PlusJakartaSans-Medium-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("../assets/fonts/PlusJakartaSans-Bold-700.woff2") format("woff2");
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; overflow-x: hidden; }
+
+body.ds {
+  margin: 0;
+  background: var(--ds-color-n100);
+  color: var(--ds-text);
+  font-family: var(--ds-font-sans);
+  font-size: var(--ds-body-size);
+  line-height: var(--ds-body-lh);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+:where(.ds) :is(h1, h2, h3, h4, h5, h6, p, ul, ol, figure, blockquote) { margin: 0; }
+:where(.ds) :is(ul, ol) { padding: 0; list-style: none; }
+:where(.ds) a { color: inherit; text-decoration: none; }
+:where(.ds) :is(img, svg) { display: block; max-width: 100%; }
+:where(.ds) :is(button, input, textarea, select) { font: inherit; color: inherit; }
+.ds :focus-visible { outline: 2px solid var(--ds-color-accent); outline-offset: 3px; }
+
+/* the same text-colour inversion is used inside every dark / accent block */
+.ds-on-dark { color: var(--ds-text-muted-on-dark); }
+.ds-on-dark :is(h1, h2, h3, h4, h5, h6) { color: var(--ds-heading-on-dark); }
+
+.ds-visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+/* HMP addition (not in the template): honour reduced-motion. Hover lifts and zooms are removed, colour changes stay instant. */
+@media (prefers-reduced-motion: reduce) {
+  .ds *, .ds *::before, .ds *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  .ds .ds-btn:hover, .ds a.ds-card:hover .ds-card__media img, .ds .ds-card:hover .ds-card__media img, .ds .ds-service-card:hover .ds-service-card__icon { transform: none; }
+}

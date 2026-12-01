@@ -1,0 +1,17 @@
+---
+// Mobile-only Call + Book bar pinned to the bottom of the screen (playbook section 11). Hidden above 809px by CSS.
+interface Props {
+	phone: string;
+	phoneHref: string;
+	bookUrl: string;
+	popup?: boolean;
+}
+
+const { phone, phoneHref, bookUrl, popup = true } = Astro.props;
+import DsIcon from './DsIcon.astro';
+---
+
+<div class="hmp-sticky" role="region" aria-label="Call or book">
+	<a class="ds-btn ds-btn--sm ds-btn--outline" href={`tel:${phoneHref}`} data-call aria-label={`Call ${phone}`}><DsIcon name="phone" class="ds-icon ds-icon--16" />Call</a>
+	<a class="ds-btn ds-btn--sm" href={bookUrl} data-book data-hotdoc-widget={popup ? 'lightbox' : undefined}><DsIcon name="calendar" class="ds-icon ds-icon--16" />Book online</a>
+</div>

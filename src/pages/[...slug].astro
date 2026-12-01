@@ -1,0 +1,113 @@
+---
+// Every content page. The home page is the "home" document served at "/"; all others are flat (/heel-pain).
+import Base from '../layouts/Base.astro';
+import TinaIsland from '@tinacms/astro/TinaIsland.astro';
+import PageBody from '../components/PageBody.astro';
+import DsLayout from '../layouts/DsLayout.astro';
+import SectionRenderer from '../components/ds/SectionRenderer.astro';
+import { getDesigned } from '../lib/designed';
+import { getConfig, getFacts, getPage, listNavPages, listPages } from '../lib/data';
+import { fillFacts, fillNode } from '../lib/facts';
+import { islands } from '../lib/islands';
+import { breadcrumbList, faqPage, graph, medicalClinic, practitioner, webPage, website, type SiteInfo } from '../lib/jsonld';
+import { buildNav, pathFor } from '../lib/nav';
+import { withLocalLinks } from '../lib/local-links';
+
+export async function getStaticPaths() {
+	const pages = await listPages();
+	return pages.map((node) => ({ params: { slug: node._sys.filename === 'home' ? undefined : node._sys.filename } }));
+}
+
+const slug = Astro.params.slug ?? 'home';
+const page = await getPage(slug);
+const data = page.data?.page;
+if (!data) return new Response('Not Found', { status: 404 });
+
+const config = (await getConfig()).data?.config;
+const facts = await getFacts();
+const all = await listPages();
+const parentNode = data.category ? all.find((n) => n._sys.filename === data.category) : undefined;
+const parent = parentNode ? { slug: parentNode._sys.filename, label: parentNode.navLabel ?? parentNode.h1 } : null;
+
+const siteUrl = (Astro.site ?? new URL('https://www.healingmotionpodiatry.com')).toString().replace(/\/$/, '');
+const b = config?.business;
+const p = config?.practitioner;
+const site: SiteInfo = {
+	url: siteUrl,
+	name: b?.name ?? 'Healing Motion Podiatry',
+	description: b?.description ?? '',
+	logoUrl: `${siteUrl}/images/logo.png`,
+	phone: b?.phone ?? undefined,
+	email: b?.email || undefined,
+	street: b?.street ?? undefined,
+	locality: b?.locality ?? undefined,
+	region: b?.region ?? undefined,
+	postcode: b?.postcode ?? undefined,
+	lat: b?.lat ?? undefined,
+	lng: b?.lng ?? undefined,
+	sameAs: (b?.sameAs ?? []).filter((s): s is string => Boolean(s)),
+	areaServed: (b?.areaServed ?? []).filter((s): s is string => Boolean(s)),
+	practitioner: p?.name
+		? { name: p.name, jobTitle: p.jobTitle ?? undefined, qualification: p.qualification ?? undefined, university: p.university ?? undefined, ahpraNumber: p.ahpraNumber || undefined }
+		: undefined,
+};
+
+const faqItems = (data.faq ?? []).flatMap((i) => (i?.question && i.answer ? [{ question: i.question, answer: fillFacts(i.answer, facts) }] : []));
+const isMedical = data.kind === 'service' || data.kind === 'condition';
+const crumbs =
+	slug === 'home'
+		? null
+		: breadcrumbList(site, [
+				{ name: 'Home', path: '/' },
+				...(parent ? [{ name: parent.label, path: pathFor(parent.slug) }] : []),
+				{ name: data.navLabel ?? data.h1, path: pathFor(slug) },
+			]);
+
+const jsonLd = graph([
+	medicalClinic(site),
+	website(site),
+	practitioner(site),
+	webPage(site, {
+		path: pathFor(slug),
+		name: data.h1,
+		description: fillFacts(data.seoDescription, facts),
+		about: isMedical ? (data.primaryTerm ?? data.h1) : undefined,
+		lastReviewed: data.lastReviewed ? new Date(data.lastReviewed).toISOString().slice(0, 10) : undefined,
+		home: slug === 'home',
+	}),
+	crumbs,
+	faqItems.length > 0 ? faqPage(faqItems) : null,
+]);
+
+// Stubs and drafts never get indexed, even after indexing is switched on.
+const noindex = data.status !== 'live';
+
+// Designed pages use the design system layout and section library.
+const designed = getDesigned(slug);
+const groups = designed ? buildNav(await listNavPages()) : [];
+const ds = designed
+	? {
+			business: {
+				name: b?.name ?? 'Healing Motion Podiatry',
+				phone: b?.phone ?? '',
+				phoneHref: b?.phoneHref ?? '',
+				address: [b?.street, b?.locality, b?.region, b?.postcode].filter(Boolean).join(' '),
+				hours: b?.hoursText ?? '',
+			},
+			booking: { url: config?.booking?.url ?? '#', popup: config?.booking?.popup ?? true },
+			practitioner: { name: p?.name ?? '', role: [p?.jobTitle, p?.qualification].filter(Boolean).join(', '), ahpra: p?.ahpraNumber || undefined },
+		}
+	: null;
+---
+
+{designed && ds ? (
+	<DsLayout title={fillFacts(data.seoTitle, facts)} description={fillFacts(data.seoDescription, facts)} jsonLd={jsonLd} noindex={noindex} groups={groups} business={ds.business} booking={ds.booking}>
+		<SectionRenderer sections={fillNode(withLocalLinks(designed.sections, slug), facts)} h1={data.h1} capsule={data.answerCapsule ? fillFacts(data.answerCapsule, facts) : ''} faq={faqItems} business={ds.business} booking={ds.booking} practitioner={ds.practitioner} />
+	</DsLayout>
+) : (
+	<Base title={fillFacts(data.seoTitle, facts)} description={fillFacts(data.seoDescription, facts)} jsonLd={jsonLd} noindex={noindex}>
+		<TinaIsland name="page" wrapper={islands.page.wrapper} params={{ slug }} primary>
+			<PageBody data={data} parent={parent} />
+		</TinaIsland>
+	</Base>
+)}

@@ -1,0 +1,63 @@
+---
+// Home page finder. One H2 and a row of jump links, then one full-width band per group of problems. Each band uses a
+// different layout (bento, hairline grid, overview, rows, split, mosaic, steps, dark) so they can be compared side by side.
+// All text and links are plain HTML; nothing is hidden.
+import DsIcon from './DsIcon.astro';
+import type { FinderSection } from '../../lib/sections';
+
+interface Props {
+	section: FinderSection;
+}
+
+const { section } = Astro.props;
+const num = (i: number) => String(i + 1).padStart(2, '0');
+---
+
+<section class="hf" id={section.id}>
+	<div class="ds-container ds-container--20 hf__top">
+		<div class="hmp-head hmp-head--center">
+			<p class="ds-eyebrow">{section.eyebrow}</p>
+			<h2 class="ds-display-2">{section.h2}</h2>
+			<p class="ds-body">{section.intro}</p>
+		</div>
+		<nav class="hf__jump" aria-label="Jump to a group">
+			{section.groups.map((g) => (
+				<a class="hf__pill" href={`#${g.id}`}><DsIcon name={g.icon} class="ds-icon ds-icon--16" />{g.title}</a>
+			))}
+		</nav>
+	</div>
+	{section.groups.map((g) => (
+		<div class={`hg hg--${g.layout ?? 'bento'}`} id={g.id}>
+			<div class="ds-container ds-container--20 hg__inner">
+				<div class="hg__head">
+					<div class="hg__lead">
+						<span class="hg__badge"><DsIcon name={g.icon} /></span>
+						<div class="hg__copy">
+							<h3 class="hg__title">{g.title}</h3>
+							<p class="hg__text">{g.text}</p>
+						</div>
+					</div>
+					<div class="hg__signs">
+						<p class="hg__signs-title">{g.signsTitle}</p>
+						<ul>{g.signs.map((s) => <li><DsIcon name="check" class="ds-icon ds-icon--16" />{s}</li>)}</ul>
+					</div>
+				</div>
+				<ul class="hg__grid">
+					{g.cards.map((c, i) => (
+						<li>
+							<a class="hg__card hmp-spot" href={c.href}>
+								<span class="hg__num">{num(i)}</span>
+								{c.photo && <img class="hg__photo" src={c.photo} alt={c.photoAlt ?? ''} width="800" height="563" loading="lazy" decoding="async" />}
+									{c.art && <img class="hg__art" src={c.art} alt="" width="360" height="440" loading="lazy" decoding="async" />}
+								<span class="hg__name">{c.title}</span>
+								<span class="hg__desc">{c.text}</span>
+								{c.photo && <span class="hg__tag">Read the page</span>}
+								<span class="hg__go"><DsIcon name="arrow" class="ds-icon ds-icon--16" /></span>
+							</a>
+						</li>
+					))}
+				</ul>
+			</div>
+		</div>
+	))}
+</section>

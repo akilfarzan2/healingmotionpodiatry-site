@@ -1,0 +1,75 @@
+---
+// Renders a designed page's ordered sections. Front matter values (H1, capsule, FAQ) are passed in; copy for every
+// other section comes from src/page-content/<slug>.ts.
+import HeroSection from './HeroSection.astro';
+import CardsSection from './CardsSection.astro';
+import CompareSection from './CompareSection.astro';
+import StepsSection from './StepsSection.astro';
+import FundingSection from './FundingSection.astro';
+import SplitSection from './SplitSection.astro';
+import BandSection from './BandSection.astro';
+import FactsSection from './FactsSection.astro';
+import PanelsSection from './PanelsSection.astro';
+import ProfileSection from './ProfileSection.astro';
+import ProseSection from './ProseSection.astro';
+import FaqSection from './FaqSection.astro';
+import HomeHero from './HomeHero.astro';
+import FinderSection from './FinderSection.astro';
+import TreatmentsSection from './TreatmentsSection.astro';
+import LocationSection from './LocationSection.astro';
+import SiteMapSection from './SiteMapSection.astro';
+import type { Section } from '../../lib/sections';
+
+interface Props {
+	sections: Section[];
+	h1: string;
+	capsule: string;
+	faq: Array<{ question: string; answer: string }>;
+	business: { phone: string; phoneHref: string; address: string; hours: string };
+	booking: { url: string; popup: boolean };
+	practitioner: { name: string; role: string; ahpra?: string };
+}
+
+const { sections, h1, capsule, faq, business, booking, practitioner } = Astro.props;
+const cta = { bookUrl: booking.url, popup: booking.popup, phone: business.phone, phoneHref: business.phoneHref };
+---
+
+{sections.map((section) => {
+	switch (section.type) {
+		case 'homehero':
+			return <HomeHero section={section} h1={h1} capsule={capsule} {...cta} practitioner={practitioner} address={business.address} />;
+		case 'finder':
+			return <FinderSection section={section} />;
+		case 'treatments':
+			return <TreatmentsSection section={section} />;
+		case 'sitemap':
+			return <SiteMapSection section={section} />;
+		case 'location':
+			return <LocationSection section={section} address={business.address} hours={business.hours} {...cta} />;
+		case 'hero':
+			return <HeroSection section={section} h1={h1} capsule={capsule} {...cta} />;
+		case 'cards':
+		case 'related':
+			return <CardsSection section={section} />;
+		case 'compare':
+			return <CompareSection section={section} />;
+		case 'steps':
+			return <StepsSection section={section} />;
+		case 'funding':
+			return <FundingSection section={section} />;
+		case 'split':
+				return <SplitSection section={section} />;
+		case 'band':
+				return <BandSection section={section} {...cta} />;
+		case 'facts':
+				return <FactsSection section={section} />;
+		case 'panels':
+				return <PanelsSection section={section} />;
+		case 'profile':
+			return <ProfileSection section={section} name={practitioner.name} role={practitioner.role} ahpra={practitioner.ahpra} {...cta} />;
+		case 'prose':
+			return <ProseSection section={section} />;
+		case 'faq':
+			return <FaqSection section={section} items={faq} />;
+	}
+})}

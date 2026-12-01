@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" width="560" height="520" role="img" aria-label="Top view of a custom orthotic with the heel cup, arch contour and forefoot zone marked">
+  <style>
+    .z { animation: zone 7.5s ease-in-out infinite; }
+    .z1 { --lo: .18; --hi: .6; } .z2 { --lo: .5; --hi: 1; animation-delay: 2.5s; } .z3 { --lo: .9; --hi: 1; animation-delay: 5s; }
+    .lb { animation: lbl 7.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .lb2 { animation-delay: 2.5s; } .lb3 { animation-delay: 5s; }
+    @keyframes zone { 0%, 100% { opacity: var(--lo); } 8%, 28% { opacity: var(--hi); } 38% { opacity: var(--lo); } }
+    @keyframes lbl { 0%, 40%, 100% { transform: scale(1); } 8%, 28% { transform: scale(1.07); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EAF1FF"/><stop offset="1" stop-color="#D7E6FF"/></linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C74FF"/><stop offset="1" stop-color="#2A4DD0"/></linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#1F4BA0" flood-opacity=".22"/></filter>
+    <path id="sole" d="M92 10C170 -8 262 26 274 128C284 202 250 268 232 338C218 396 232 470 212 530C196 580 148 600 106 588C56 574 44 516 62 452C78 394 74 334 54 276C28 202 20 54 92 10Z"/>
+    <clipPath id="soleClip"><use href="#sole"/></clipPath>
+  </defs>
+  <rect width="560" height="520" rx="32" fill="url(#bg)"/>
+  <circle cx="480" cy="70" r="120" fill="#AAEAFF" opacity=".45"/>
+  <circle cx="50" cy="470" r="130" fill="#0CB9F1" opacity=".16"/>
+  <g transform="translate(150 22) scale(.8)" filter="url(#sh)">
+    <use href="#sole" fill="url(#shell)"/>
+    <g clip-path="url(#soleClip)">
+      <!-- forefoot zone -->
+      <ellipse class="z z1" cx="148" cy="96" rx="130" ry="96" fill="#FFFFFF" opacity=".18"/>
+      <!-- arch contour: inner-side band -->
+      <path class="z z2" d="M40 250C100 230 170 270 236 330L240 420C170 360 100 350 40 380Z" fill="#AAEAFF" opacity=".5"/>
+      <path d="M52 276C90 252 150 252 232 292" fill="none" stroke="#FFFFFF" stroke-width="3" opacity=".6" stroke-linecap="round"/>
+      <path d="M60 318C102 290 160 292 224 334" fill="none" stroke="#FFFFFF" stroke-width="3" opacity=".45" stroke-linecap="round"/>
+      <!-- heel cup -->
+      <path class="z z3" d="M96 440C120 416 176 416 206 444C226 464 222 540 196 580C170 610 118 606 92 576C66 540 70 470 96 440Z" fill="#13182F" opacity=".9"/>
+      <path d="M108 462C128 444 170 444 194 466" fill="none" stroke="#0CB9F1" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <use href="#sole" fill="none" stroke="#FFFFFF" stroke-width="3" opacity=".7"/>
+  </g>
+  <g font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="19" font-weight="700">
+    <g stroke="#3D65FF" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round" fill="none" opacity=".7">
+      <path d="M224 82H244"/>
+      <path d="M360 270H330"/>
+      <path d="M178 452H258"/>
+    </g>
+    <g transform="translate(24 59)"><g class="lb lb1"><rect width="196" height="46" rx="23" fill="#FFFFFF"/><circle cx="25" cy="23" r="7" fill="#99A0B4"/><text x="44" y="30" fill="#13182F">Forefoot zone</text></g></g>
+    <g transform="translate(366 247)"><g class="lb lb2"><rect width="172" height="46" rx="23" fill="#FFFFFF"/><circle cx="25" cy="23" r="7" fill="#0CB9F1"/><text x="44" y="30" fill="#13182F">Arch contour</text></g></g>
+    <g transform="translate(24 429)"><g class="lb lb3"><rect width="150" height="46" rx="23" fill="#FFFFFF"/><circle cx="25" cy="23" r="7" fill="#13182F"/><text x="44" y="30" fill="#13182F">Heel cup</text></g></g>
+  </g>
+</svg>

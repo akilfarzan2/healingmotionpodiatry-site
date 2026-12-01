@@ -1,0 +1,15 @@
+---
+// "Book online" button. With the pop-up enabled it carries HotDoc's widget attribute, so HotDoc's script
+// (loaded on first interaction, see Base.astro) opens the booking flow in a lightbox with no redirect.
+// Without JavaScript it is a normal link to HotDoc, so booking always works.
+interface Props {
+	url: string;
+	popup?: boolean;
+	label?: string;
+	class?: string;
+}
+
+const { url, popup = true, label = 'Book online', class: className = 'btn btn-primary' } = Astro.props;
+---
+
+<a href={url} class={className} data-book data-hotdoc-widget={popup ? 'lightbox' : undefined} title="Book an appointment with Husein Al Zurifi">{label}</a>

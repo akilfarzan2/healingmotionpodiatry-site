@@ -1,0 +1,21 @@
+---
+// Section library preview (layout sample only): not linked, noindex, excluded from the sitemap.
+// Lets the section components be reviewed together before they are used on a real page.
+import DsLayout from '../layouts/DsLayout.astro';
+import SectionRenderer from '../components/ds/SectionRenderer.astro';
+import config from '../content/config/config.json';
+import { PAGES } from '../../data/architecture.mjs';
+import { buildNav } from '../lib/nav';
+import { SAMPLE_CAPSULE, SAMPLE_FAQ, SAMPLE_H1, SAMPLE_SECTIONS } from '../lib/sample-sections';
+
+const b = config.business;
+const groups = buildNav(PAGES.map((p, i) => ({ slug: p.slug, kind: p.kind, label: p.name, navGroup: p.navGroup, navOrder: i })));
+const business = { name: b.name, phone: b.phone, phoneHref: b.phoneHref, address: `${b.street}, ${b.locality} ${b.region} ${b.postcode}`, hours: b.hoursText };
+const booking = { url: config.booking.url, popup: config.booking.popup };
+const practitioner = { name: config.practitioner.name, role: `${config.practitioner.jobTitle}, ${config.practitioner.qualification}` };
+const jsonLd = { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Design sections (layout sample)' };
+---
+
+<DsLayout title="Design sections (layout sample)" description="Layout sample of the section library. Not a real page." jsonLd={jsonLd} noindex={true} groups={groups} business={business} booking={booking}>
+	<SectionRenderer sections={SAMPLE_SECTIONS} h1={SAMPLE_H1} capsule={SAMPLE_CAPSULE} faq={SAMPLE_FAQ} business={business} booking={booking} practitioner={practitioner} />
+</DsLayout>

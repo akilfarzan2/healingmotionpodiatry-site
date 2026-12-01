@@ -1,0 +1,59 @@
+---
+// Design system footer: booking CTA card, brand block, and a link column per page group (so every page is linked
+// from every page).
+import type { NavGroup } from '../../lib/nav';
+
+interface Props {
+	groups: NavGroup[];
+	name: string;
+	address: string;
+	hours: string;
+	phone: string;
+	phoneHref: string;
+	bookUrl: string;
+	popup?: boolean;
+}
+
+const { groups, name, address, hours, phone, phoneHref, bookUrl, popup = true } = Astro.props;
+import DsIcon from './DsIcon.astro';
+import { HOST_NOTE } from '../../lib/clinic';
+---
+
+<footer class="ds-footer ds-on-dark">
+	<div class="ds-footer__cta">
+		<div class="ds-cta-card">
+			<div class="ds-cta-card__inner">
+				<div class="ds-stack ds-center" style="gap:18px">
+					<p class="ds-eyebrow ds-eyebrow--light">Book now</p>
+					<h2 class="ds-display-2">Book your podiatry appointment</h2>
+				</div>
+				<div class="ds-cta__actions">
+					<a class="ds-btn ds-btn--md ds-btn--dark" href={bookUrl} data-book data-hotdoc-widget={popup ? 'lightbox' : undefined}><DsIcon name="calendar" class="ds-icon" />Book online</a>
+					<a class="ds-btn ds-btn--md ds-btn--outline-light" href={`tel:${phoneHref}`} data-call><DsIcon name="phone" class="ds-icon" />{phone}</a>
+				</div>
+				<p class="hh__note hh__note--light"><DsIcon name="pin" class="ds-icon ds-icon--16" /><span>{HOST_NOTE}</span></p>
+			</div>
+		</div>
+	</div>
+	<div class="ds-footer__wrap">
+		<div class="ds-container">
+			<div class="hmp-footer">
+					<div class="hmp-footer__brand">
+						<a href="/" aria-label={`${name} home`}><img src="/images/logo.png" alt={name} width="120" height="85" style="width:120px;height:85px;object-fit:contain;filter:brightness(0) invert(1)" /></a>
+						<p class="ds-body">{address}</p>
+						<p class="ds-body">{hours}</p>
+						<a class="ds-navlink ds-navlink--light" href={`tel:${phoneHref}`}>{phone}</a>
+					</div>
+					<div class="hmp-footer-links">
+						{groups.map((group) => (
+							<div class={`ds-footer__col${group.links.length > 12 ? ' hmp-footer__col--wide' : ''}`}>
+								<p class="ds-footer__col-title">{group.title}</p>
+								<ul>{group.links.map((link) => <li><a class="ds-navlink ds-navlink--light" href={link.href}>{link.label}</a></li>)}</ul>
+							</div>
+						))}
+					</div>
+				</div>
+				<div class="ds-footer__bottom">© {new Date().getFullYear()} {name}. General information only; it does not replace an assessment by a podiatrist.</div>
+		</div>
+	</div>
+</footer>

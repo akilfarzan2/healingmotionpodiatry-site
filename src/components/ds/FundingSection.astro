@@ -1,0 +1,62 @@
+---
+// Cost and rebates panel: intro on the left, three funding columns on the right, a price-guide strip with range bars,
+// guide-only note along the bottom. Figures only appear as labelled general guides, never as the clinic's own fees until
+// the practitioner confirms them. No other clinic is ever named here.
+import DsIcon from './DsIcon.astro';
+import type { FundingSection } from '../../lib/sections';
+
+interface Props {
+	section: FundingSection;
+}
+
+const { section } = Astro.props;
+const pct = (n: number, max: number) => `${((n / max) * 100).toFixed(2)}%`;
+---
+
+<section class="hmp-section hmp-section--tight-top" id={section.id}>
+	<div class="ds-container ds-container--20">
+		<div class="hmp-funding" data-reveal>
+			<div class="ds-heading-block">
+				<p class="ds-eyebrow">{section.eyebrow}</p>
+				<div class="ds-heading-block__text">
+					<h2 class="ds-display-2">{section.h2}</h2>
+					<p class="ds-body">{section.intro}</p>
+				</div>
+			</div>
+			<div class="hmp-funding__cols">
+				{section.cols.map((col, index) => (
+					<div class="hmp-funding__col" data-reveal style={`--i:${index + 1}`}>
+						<span class="hmp-icon"><DsIcon name={col.icon} /></span>
+						<h3>{col.title}</h3>
+						<p>{col.text}</p>
+					</div>
+				))}
+			</div>
+			{section.guides && (
+				<div class="hmp-guides" data-reveal style="--i:2">
+					<h3 class="hmp-guides__title">{section.guides.title}</h3>
+					<dl class="hmp-guides__items">
+						{section.guides.items.map((item) => (
+							<div class="hmp-guide">
+								<dt>{item.label}</dt>
+								<dd class="hmp-guide__value" data-count>{item.value}</dd>
+								{item.range && (
+									<dd class="hmp-meter hmp-meter--thin" aria-hidden="true">
+										<span class="hmp-meter__track"><span class="hmp-meter__fill" style={`left:${pct(item.range.from, item.range.max)};width:${pct(item.range.to - item.range.from, item.range.max)}`}></span></span>
+									</dd>
+								)}
+								<dd class="hmp-guide__text">{item.text}</dd>
+							</div>
+						))}
+					</dl>
+				</div>
+			)}
+			{section.links && (
+				<ul class="hmp-funding__links">
+					{section.links.map((l) => <li><a class="hl__chip" href={l.href}>{l.label}<DsIcon name="arrow" class="ds-icon ds-icon--16" /></a></li>)}
+				</ul>
+			)}
+			<p class="hmp-funding__note">{section.note}</p>
+		</div>
+	</div>
+</section>

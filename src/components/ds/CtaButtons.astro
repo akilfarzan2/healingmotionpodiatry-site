@@ -1,0 +1,36 @@
+---
+// Booking and call buttons. "book" is the HotDoc pop-up (a real link without JavaScript); "call" is a tel: link.
+import type { Cta } from '../../lib/sections';
+
+interface Props {
+	ctas: Cta[];
+	bookUrl: string;
+	popup?: boolean;
+	phone: string;
+	phoneHref: string;
+	/** "light" for use on dark backgrounds. */
+	tone?: 'default' | 'light';
+}
+
+const { ctas, bookUrl, popup = true, phone, phoneHref, tone = 'default' } = Astro.props;
+const primaryClass = tone === 'light' ? 'ds-btn ds-btn--md ds-btn--white' : 'ds-btn';
+const secondaryClass = tone === 'light' ? 'ds-btn ds-btn--md ds-btn--outline-light' : 'ds-btn ds-btn--outline';
+import DsIcon from './DsIcon.astro';
+---
+
+{ctas.map((cta, index) => {
+	const cls = index === 0 ? primaryClass : secondaryClass;
+	if (cta.kind === 'book')
+		return (
+			<a class={cls} href={bookUrl} data-book data-hotdoc-widget={popup ? 'lightbox' : undefined}>
+				<DsIcon name="calendar" class="ds-icon" />{cta.label}
+			</a>
+		);
+	if (cta.kind === 'call')
+		return (
+			<a class={cls} href={`tel:${phoneHref}`} data-call>
+				<DsIcon name="phone" class="ds-icon" />{cta.label || phone}
+			</a>
+		);
+	return <a class={cls} href={cta.href ?? '#'}>{cta.label}</a>;
+})}

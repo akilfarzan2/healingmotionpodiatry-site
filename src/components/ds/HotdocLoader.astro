@@ -1,0 +1,37 @@
+---
+// HotDoc booking pop-up loader. HotDoc's script is not in the critical path: it loads on the first pointer, touch or
+// focus on a booking button. A click that arrives early is held, the script loads, then the click is replayed so the
+// visitor gets the pop-up and never a redirect. If the script fails, the plain link works. (Same loader as layouts/Base.astro.)
+---
+
+<script is:inline>
+	(function () {
+		var SRC = 'https://cdn.hotdoc.com.au/static/assets/js/hotdoc-widgets.min.js';
+		var state = 0;
+		var waiting = [];
+		function load(then) {
+			if (state === 2) { if (then) then(); return; }
+			if (state === 3) return;
+			if (then) waiting.push(then);
+			if (state === 1) return;
+			state = 1;
+			var s = document.createElement('script');
+			s.src = SRC;
+			s.async = true;
+			s.onload = function () { state = 2; var q = waiting.slice(); waiting = []; q.forEach(function (f) { f(); }); };
+			s.onerror = function () { state = 3; var q = waiting.slice(); waiting = []; q.forEach(function (f) { f(); }); };
+			document.head.appendChild(s);
+		}
+		function isBook(el) { return el && el.closest ? el.closest('[data-hotdoc-widget]') : null; }
+		function warm(e) { if (isBook(e.target)) load(); }
+		document.addEventListener('pointerover', warm, { passive: true });
+		document.addEventListener('touchstart', warm, { passive: true });
+		document.addEventListener('focusin', warm);
+		document.addEventListener('click', function (e) {
+			var a = isBook(e.target);
+			if (!a || state === 2 || state === 3 || e.defaultPrevented) return;
+			e.preventDefault();
+			load(function () { if (state === 2) a.click(); else window.location.href = a.href; });
+		}, true);
+	})();
+</script>

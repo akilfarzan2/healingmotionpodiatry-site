@@ -1,0 +1,40 @@
+---
+// Fat footer: the full link list for every page, so every page is one click from every other page.
+import { listNavPages } from '../lib/data';
+import { buildNav } from '../lib/nav';
+import type { CmsConfig } from '../lib/data';
+
+interface Props {
+	config?: CmsConfig | null;
+}
+
+const { config } = Astro.props;
+const groups = buildNav(await listNavPages());
+const business = config?.business;
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+	<div class="wrap">
+		<div class="footer-grid">
+			<div class="footer-brand">
+				<p class="footer-name">{business?.name}</p>
+				<address>
+					{business?.street}<br />
+					{business?.locality} {business?.region} {business?.postcode}
+				</address>
+				{business?.phone && <p><a href={`tel:${business.phoneHref ?? ''}`} data-call>{business.phone}</a></p>}
+				{business?.hoursText && <p>{business.hoursText}</p>}
+			</div>
+			{groups.map((group) => (
+				<nav aria-label={group.title}>
+					<h2 class="footer-heading">{group.title}</h2>
+					<ul>
+						{group.links.map((link) => <li><a href={link.href}>{link.label}</a></li>)}
+					</ul>
+				</nav>
+			))}
+		</div>
+		<p class="footer-base">© {year} {business?.name}. All rights reserved.</p>
+	</div>
+</footer>

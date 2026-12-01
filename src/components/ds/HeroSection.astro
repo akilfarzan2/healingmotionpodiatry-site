@@ -1,0 +1,56 @@
+---
+// Treatment / condition page hero: copy on the left (H1, answer capsule, quick-fact chips, buttons), a drawn
+// illustration in the arched frame on the right (design system hero v1, with art instead of a stock photo).
+import DsIcon from './DsIcon.astro';
+import CtaButtons from './CtaButtons.astro';
+import blobAsset from '../../design-system/assets/decor/hero-blob-lightblue.svg';
+import type { HeroSection } from '../../lib/sections';
+
+interface Props {
+	section: HeroSection;
+	h1: string;
+	capsule: string;
+	bookUrl: string;
+	popup?: boolean;
+	phone: string;
+	phoneHref: string;
+}
+
+const { section, h1, capsule, bookUrl, popup = true, phone, phoneHref } = Astro.props;
+const blob = typeof blobAsset === 'string' ? blobAsset : (blobAsset as { src: string }).src;
+const ART: Record<HeroSection['art'], string> = {
+	orthotic: '/images/art/custom-orthotics-hero.svg',
+	generic: '/images/art/foot-generic-hero.svg',
+};
+---
+
+<section class="ds-hero hmp-hero" aria-labelledby="page-title">
+	<div class="ds-hero__panel"><img src={blob} alt="" /></div>
+	<div class="ds-container ds-container--20 ds-hero__inner">
+		<div class="ds-hero__copy">
+			<div class="ds-hero__copy-main">
+				<div class="ds-hero__title-block">
+					<div class="ds-hero__heading-block">
+						<p class="ds-eyebrow">{section.eyebrow}</p>
+						<h1 id="page-title" class="ds-display-1">{h1}</h1>
+					</div>
+				</div>
+				<p class="ds-body hmp-hero__capsule">{capsule}</p>
+				{section.chips.length > 0 && (
+					<ul class="hmp-chips">
+						{section.chips.map((chip) => (
+							<li class="hmp-chip"><span class="hmp-chip__icon"><DsIcon name={chip.icon} /></span>{chip.text}</li>
+						))}
+					</ul>
+				)}
+			</div>
+			{section.note && <p class="hmp-hero__note">{section.note}</p>}
+				<div class="ds-hero__actions">
+				<CtaButtons ctas={section.ctas} bookUrl={bookUrl} popup={popup} phone={phone} phoneHref={phoneHref} />
+			</div>
+		</div>
+		<div class="ds-hero__portrait ds-frame ds-frame--arch">
+			<img class="hmp-hero__art" src={section.artSrc ?? ART[section.art]} alt={section.artAlt} width="632" height="655" fetchpriority="high" decoding="async" />
+		</div>
+	</div>
+</section>

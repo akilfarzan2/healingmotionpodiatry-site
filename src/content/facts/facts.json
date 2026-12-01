@@ -1,0 +1,106 @@
+{
+  "items": [
+    {
+      "key": "shockwave_device",
+      "label": "Shockwave device",
+      "value": "radial extracorporeal shockwave therapy (ESWT)",
+      "confirm": true
+    },
+    {
+      "key": "laser_type",
+      "label": "Laser type",
+      "value": "therapeutic low-level (photobiomodulation) laser",
+      "confirm": true
+    },
+    {
+      "key": "bulk_billing",
+      "label": "Bulk billing wording",
+      "value": "Bulk billing available",
+      "confirm": true
+    },
+    {
+      "key": "medicare_epc",
+      "label": "Medicare wording",
+      "value": "Medicare rebates are available with a GP Chronic Disease Management plan",
+      "confirm": true
+    },
+    {
+      "key": "ndis",
+      "label": "NDIS wording",
+      "value": "NDIS-friendly service",
+      "confirm": true
+    },
+    {
+      "key": "referral",
+      "label": "Referral wording",
+      "value": "No referral is needed to book. A GP referral is needed to claim Medicare rebates.",
+      "confirm": true
+    },
+    {
+      "key": "fee_initial",
+      "label": "Initial consultation fee",
+      "value": "TBC",
+      "confirm": true
+    },
+    {
+      "key": "fee_standard",
+      "label": "Standard consultation fee",
+      "value": "TBC",
+      "confirm": true
+    },
+    {
+      "key": "fee_orthotics",
+      "label": "Custom orthotics fee",
+      "value": "TBC",
+      "confirm": true
+    },
+    {
+      "key": "fee_gait",
+      "label": "Gait analysis fee",
+      "value": "TBC",
+      "confirm": true
+    },
+    {
+      "key": "fee_running",
+      "label": "Running gait analysis fee",
+      "value": "TBC",
+      "confirm": true
+    },
+    {
+      "key": "fee_shockwave",
+      "label": "Shockwave session fee",
+      "value": "TBC",
+      "confirm": true
+    },
+    {
+      "key": "fee_laser",
+      "label": "Laser session fee",
+      "value": "TBC",
+      "confirm": true
+    },
+    {
+      "key": "shockwave_sessions",
+      "label": "Typical number of shockwave sessions",
+      "value": "TBC",
+      "confirm": true
+    },
+    {
+      "key": "medicare_rebate",
+      "label": "Medicare rebate per podiatry visit (MBS item 10962)",
+      "value": "$63.40",
+      "confirm": false
+    },
+    {
+      "key": "orthotic_turnaround",
+      "label": "Orthotics turnaround, impression to fitting",
+      "value": "[TBC: weeks from impression to fitting]",
+      "confirm": true
+    },
+    {
+      "key": "clinic_access",
+      "label": "Parking and step-free access wording",
+      "value": "TBC",
+      "confirm": true
+    }
+  ]
+}

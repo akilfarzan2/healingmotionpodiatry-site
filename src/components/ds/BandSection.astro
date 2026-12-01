@@ -1,0 +1,36 @@
+---
+// Dark navy band: heading, one line and a booking button on the left, a checklist of signs on the right. Each sign
+// rises in with a stagger and its tick pops, so the list reads as items being checked off.
+import CtaButtons from './CtaButtons.astro';
+import type { BandSection } from '../../lib/sections';
+
+interface Props {
+	section: BandSection;
+	bookUrl: string;
+	popup?: boolean;
+	phone: string;
+	phoneHref: string;
+}
+
+const { section, bookUrl, popup = true, phone, phoneHref } = Astro.props;
+---
+
+<section class="hmp-section hmp-section--dark ds-on-dark" id={section.id}>
+	<div class="ds-container ds-container--20">
+		<div class="hmp-band">
+			<div class="hmp-band__copy" data-reveal>
+				<p class="ds-eyebrow ds-eyebrow--light">{section.eyebrow}</p>
+				<h2 class="ds-display-2">{section.h2}</h2>
+				<p class="ds-body">{section.text}</p>
+				<div class="ds-hero__actions">
+					<CtaButtons ctas={[section.cta]} bookUrl={bookUrl} popup={popup} phone={phone} phoneHref={phoneHref} tone="light" />
+				</div>
+			</div>
+			<ul class="hmp-band__list">
+				{section.items.map((item, index) => (
+					<li class="hmp-band__item" data-reveal style={`--i:${index + 1}`}><svg class="hmp-band__tick" aria-hidden="true"><use href="#check"></use></svg><span>{item}</span></li>
+				))}
+			</ul>
+		</div>
+	</div>
+</section>

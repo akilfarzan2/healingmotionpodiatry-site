@@ -1,0 +1,158 @@
+/* Cards. All are white, 24px radius, clip their images. Measured widths are for a 1440 screen. */
+
+.ds-card {
+  position: relative; background: var(--ds-color-n100); border-radius: var(--ds-radius-lg);
+  box-shadow: var(--ds-shadow-card); overflow: hidden;
+}
+.ds-card--ring::after { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 1px solid var(--ds-color-n300); pointer-events: none; }
+.ds-card--ring-soft::after { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 1px solid var(--ds-color-border-card-soft); pointer-events: none; }
+
+/* Image area of blog / doctor / hospital cards: image zooms to 1.1 on hover */
+.ds-card__media { position: relative; overflow: hidden; }
+.ds-card__media img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--ds-motion-duration) var(--ds-motion-ease); }
+a.ds-card:hover .ds-card__media img, .ds-card:hover .ds-card__media img { transform: scale(var(--ds-motion-image-zoom)); }
+.ds-card:hover .ds-card__title { color: var(--ds-color-accent); }
+.ds-card__title { color: var(--ds-heading); transition: color var(--ds-motion-color-duration) var(--ds-motion-color-ease); }
+
+/* ----- Service / speciality card (412 wide) ----- */
+.ds-service-card {
+  display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px;
+  padding: 56px 32px; background: var(--ds-color-n100); border-radius: var(--ds-radius-lg); position: relative;
+}
+.ds-service-card--shadow { box-shadow: var(--ds-shadow-card-flat); }
+.ds-service-card--ring::after { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 1px solid var(--ds-color-n300); pointer-events: none; }
+.ds-service-card__icon { transition: transform var(--ds-motion-duration) var(--ds-motion-ease); }
+.ds-service-card:hover .ds-service-card__icon { transform: scale(var(--ds-motion-icon-shrink)); }
+.ds-service-card__body { display: flex; flex-direction: column; align-items: center; gap: 24px; width: 100%; }
+.ds-service-card__text { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.ds-service-card__title { font-size: var(--ds-display-4-size); line-height: var(--ds-display-4-lh); font-weight: 700; color: var(--ds-heading); transition: color var(--ds-motion-color-duration) var(--ds-motion-color-ease); }
+.ds-service-card:hover .ds-service-card__title { color: var(--ds-color-accent); }
+.ds-service-card:hover .ds-link { gap: 10px; }
+
+/* ----- Feature row (icon + title + text, divider below) ----- */
+.ds-feature { display: flex; gap: 32px; align-items: flex-start; padding-top: 40px; text-align: left; }
+.ds-feature:first-child { padding-top: 0; }
+.ds-feature__text { display: flex; flex-direction: column; gap: 8px; }
+.ds-feature__title { font-size: var(--ds-display-4-size); line-height: var(--ds-display-4-lh); font-weight: 700; color: var(--ds-heading); }
+.ds-feature-list > .ds-feature:not(:last-child) { padding-bottom: 40px; border-bottom: 1px solid var(--ds-color-n300); }
+.ds-feature--stacked { flex-direction: column; align-items: center; text-align: center; gap: 24px; padding: 0 24px; }
+
+/* ----- Stat card (white card with two numbers) ----- */
+.ds-stat-card {
+  display: flex; gap: 32px; padding: 42px 28px; background: var(--ds-color-n100); border-radius: var(--ds-radius-lg); box-shadow: var(--ds-shadow-input);
+}
+.ds-stat { display: flex; flex-direction: column; align-items: center; gap: 3px; text-align: center; }
+.ds-stat__num { font-size: var(--ds-display-3-size); line-height: var(--ds-display-3-lh); font-weight: 700; color: var(--ds-heading); }
+.ds-stat__num--xl { font-size: var(--ds-display-1-size); line-height: var(--ds-display-1-lh); }
+.ds-stat__label { font-size: 18px; line-height: 20px; font-weight: 500; color: var(--ds-text-muted); }
+.ds-stat-card .ds-divider { height: auto; align-self: stretch; width: 1px; }
+.ds-stat-row { display: flex; justify-content: space-between; align-items: flex-start; }
+
+/* ----- Profile card (name + role overlay on a photo) ----- */
+.ds-profile-card {
+  display: flex; align-items: center; gap: 14px; padding: 24px; width: 290px;
+  background: var(--ds-color-n100); border-radius: var(--ds-radius-lg); box-shadow: var(--ds-shadow-card);
+}
+.ds-profile-card__name { font-size: 18px; line-height: 20px; font-weight: 700; color: var(--ds-heading); }
+.ds-profile-card__role { font-size: 18px; line-height: 20px; font-weight: 500; color: var(--ds-text-muted); }
+
+/* ----- Blog card (412 x 568) ----- */
+.ds-blog-card { display: flex; flex-direction: column; }
+.ds-blog-card .ds-card__media { height: 290px; }
+@media (max-width: 1199px) { .ds-blog-card .ds-card__media { height: 305px; } }
+.ds-blog-card__body { display: flex; flex-direction: column; gap: 28px; padding: 28px 32px; }
+.ds-blog-card__text { display: flex; flex-direction: column; gap: 6px; }
+.ds-blog-card__title { font-size: var(--ds-heading-24-size); line-height: var(--ds-heading-24-lh); font-weight: 700; }
+.ds-blog-card__meta { display: flex; align-items: center; gap: 16px; font-size: 18px; line-height: 20px; font-weight: 500; color: var(--ds-text); }
+
+/* ----- Doctor card (412 x 469) ----- */
+.ds-doctor-card { display: flex; flex-direction: column; }
+.ds-doctor-card .ds-card__media { height: 228px; background: var(--ds-color-icon-tint); }
+.ds-doctor-card .ds-card__media img { height: 369px; object-position: top; }
+.ds-doctor-card__tag { position: absolute; left: 16px; bottom: 12px; z-index: 1; }
+.ds-doctor-card__body { display: flex; flex-direction: column; align-items: center; gap: 28px; padding: 40px 28px; text-align: center; }
+.ds-doctor-card__name { font-size: var(--ds-heading-22-size); line-height: var(--ds-heading-22-lh); font-weight: 700; color: var(--ds-heading); transition: color var(--ds-motion-color-duration) var(--ds-motion-color-ease); }
+.ds-doctor-card:hover .ds-doctor-card__name { color: var(--ds-color-accent); }
+.ds-doctor-card__actions { display: flex; gap: 10px; }
+
+/* ----- Hospital / location card (626 x 573) ----- */
+.ds-location-card { display: flex; flex-direction: column; }
+.ds-location-card .ds-card__media { height: 290px; }
+.ds-location-card__body { display: flex; flex-direction: column; gap: 24px; padding: 40px 56px 48px; }
+.ds-location-card__name { font-size: var(--ds-display-4-size); line-height: var(--ds-display-4-lh); font-weight: 700; color: var(--ds-heading); }
+
+/* ----- Contact facts: label over value, vertical divider between ----- */
+.ds-facts { display: flex; align-items: center; gap: 32px; }
+.ds-fact { display: flex; flex-direction: column; gap: 20px; }
+.ds-fact__label { font-size: 18px; line-height: 20px; font-weight: 500; color: var(--ds-text-muted); }
+.ds-fact__value { font-size: 18px; line-height: 20px; font-weight: 700; color: var(--ds-text); }
+.ds-facts .ds-divider--vertical { align-self: stretch; }
+.ds-on-dark .ds-fact__label { color: var(--ds-text-muted-on-dark); }
+.ds-on-dark .ds-fact__value { color: var(--ds-color-n100); }
+
+/* ----- Pricing card (1124 wide) ----- */
+.ds-price-card {
+  display: flex; align-items: center; justify-content: space-between; gap: 32px;
+  padding: 64px; background: var(--ds-color-n100); border-radius: var(--ds-radius-lg); box-shadow: var(--ds-shadow-card);
+}
+.ds-price-card__content { display: flex; flex-direction: column; gap: 16px; max-width: 824px; }
+.ds-price-card__content .ds-body { max-width: 577px; }
+.ds-price-card__content .ds-check { margin-top: 6px; }
+.ds-price-card__amount { display: flex; flex-direction: column; gap: 16px; }
+.ds-check { display: flex; align-items: center; gap: 11px; font-size: 18px; line-height: 20px; font-weight: 700; color: var(--ds-text); }
+.ds-check svg { width: 28px; height: 28px; flex: none; }
+
+/* ----- Testimonial card (template pattern; NOT permitted on the HMP site, see docs/06) ----- */
+.ds-quote-card {
+  display: flex; align-items: center; gap: 72px; padding: 56px 72px;
+  background: var(--ds-color-n100); border-radius: var(--ds-radius-lg); box-shadow: var(--ds-shadow-input);
+}
+.ds-quote-card__text { display: flex; flex-direction: column; gap: 24px; flex: 1; }
+
+/* ----- Partner logo row ----- */
+.ds-logo-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 48px 56px; align-items: center; }
+
+/* ----- Sidebar card (service / blog single) ----- */
+.ds-sidebar-card { background: var(--ds-color-n100); border-radius: var(--ds-radius-lg); box-shadow: var(--ds-shadow-card-soft); padding: 40px; }
+
+/* ----- Mega menu panel ----- */
+.ds-megamenu {
+  position: absolute; background: var(--ds-color-n100); border-radius: var(--ds-radius-lg); box-shadow: var(--ds-shadow-menu);
+  padding: 40px; display: flex; gap: 40px; align-items: flex-start;
+}
+.ds-megamenu__title { font-size: 20px; line-height: 22px; font-weight: 700; color: var(--ds-color-n800); }
+.ds-megamenu__col { display: flex; flex-direction: column; gap: 14px; }
+.ds-megamenu__links { display: flex; flex-direction: column; gap: 18px; padding-top: 10px; }
+
+/* Cards keep their own text colours even when placed inside a dark section */
+.ds-service-card .ds-service-card__title { color: var(--ds-heading); }
+.ds-service-card:hover .ds-service-card__title { color: var(--ds-color-accent); }
+.ds-service-card .ds-body { color: var(--ds-text-muted); }
+.ds-service-card .ds-link { color: var(--ds-color-n800); }
+.ds-service-card .ds-link:hover { color: var(--ds-color-accent); }
+
+/* ----- Location row (hospitals page): photo half + copy half, 1292 x 482. --reverse puts the photo on the right. ----- */
+.ds-location-row { display: grid; grid-template-columns: 600px minmax(0, 1fr); min-height: 482px; }
+.ds-location-row--reverse { grid-template-columns: minmax(0, 1fr) 600px; }
+.ds-location-row--reverse .ds-location-row__media { order: 2; }
+.ds-location-row__media { position: relative; }
+.ds-location-row__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ds-location-row__body { display: flex; flex-direction: column; justify-content: center; gap: 24px; padding: 40px 48px; }
+@media (max-width: 1199px) { .ds-location-row, .ds-location-row--reverse { grid-template-columns: minmax(0, 1fr); } .ds-location-row__media { height: 320px; order: 0 !important; } }
+/* Mega menu: links are 20px tall with an 18px gap (38px pitch); titles never wrap. */
+.ds-megamenu__links li { display: flex; line-height: 20px; }
+.ds-megamenu__title { white-space: nowrap; }
+.ds-megamenu__links .ds-navlink { padding-bottom: 0; white-space: nowrap; }
+
+/* Feature icons: the photo-circle image is 80px (64px on mobile) and fills its well. */
+.ds-feature .ds-icon-well img { width: 80px; height: 80px; }
+@media (max-width: 809px) { .ds-feature { gap: 24px; padding-top: 34px; } .ds-feature:first-child { padding-top: 0; } .ds-feature-list > .ds-feature:not(:last-child) { padding-bottom: 33px; } .ds-feature .ds-icon-well { width: 64px; height: 64px; } .ds-feature .ds-icon-well img { width: 64px; height: 64px; } }
+
+/* Price cards stack from tablet down: copy, then the button (left on tablet, full width on mobile). */
+@media (max-width: 1199px) { .ds-price-card { flex-direction: column; align-items: flex-start; padding: 40px; } }
+@media (max-width: 809px) { .ds-price-card { padding: 24px; } .ds-price-card .ds-btn { width: 100%; } .ds-price-card__amount .ds-display-2 { } }
+/* the mega menu only exists with the full desktop nav (>=1440) */
+@media (max-width: 1439px) { .ds-megamenu--desktop { display: none; } }
+
+/* Mobile: contact facts stack, the vertical rule becomes a horizontal one with 28px above and below. */
+@media (max-width: 809px) { .ds-facts { flex-direction: column; align-items: stretch; gap: 28px; } .ds-facts .ds-divider--vertical { width: 100%; height: 1px; align-self: auto; } }

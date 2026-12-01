@@ -1,0 +1,81 @@
+/* Layout: container, sections, grids, decoration. Measured at 1440 / 810 / 390. */
+
+/* Container: 1340px wide incl. 24px side padding => 1292px of content on a 1440 screen. Fluid below. */
+.ds-container {
+  width: 100%;
+  max-width: var(--ds-container);
+  margin-inline: auto;
+  padding-inline: var(--ds-gutter);
+}
+
+/* Standard section: 200px top and bottom (164 tablet, 100 mobile). */
+.ds-section { padding-block: var(--ds-section-y); position: relative; }
+.ds-section--flush { padding-block: 0; }
+
+/* Dark section: navy, 40px corners (24 mobile), 240px padding on desktop. */
+.ds-section--dark {
+  background: var(--ds-color-n800);
+  border-radius: var(--ds-radius-section);
+  padding-block: 240px;
+  color: var(--ds-text-muted-on-dark);
+}
+/* Soft section: pale blue, 40px corners. */
+.ds-section--soft {
+  background: var(--ds-color-n200);
+  border-radius: var(--ds-radius-section);
+}
+@media (max-width: 1199px) { .ds-section--dark { padding-block: 164px; } }
+@media (max-width: 809px) { .ds-section--dark { padding-block: 100px 76px; } } /* measured on the specialities block: 1057px tall incl. the arrows */
+
+/* Vertical rhythm helpers (gaps observed in the template) */
+.ds-stack { display: flex; flex-direction: column; }
+.ds-stack--8 { gap: 8px; } .ds-stack--16 { gap: 16px; } .ds-stack--18 { gap: 18px; } .ds-stack--24 { gap: 24px; }
+.ds-stack--32 { gap: 32px; } .ds-stack--40 { gap: 40px; } .ds-stack--48 { gap: 48px; } .ds-stack--64 { gap: 64px; }
+.ds-row { display: flex; align-items: center; }
+.ds-row--between { justify-content: space-between; }
+.ds-center { align-items: center; text-align: center; }
+
+/* Section heading block: eyebrow (18 gap) heading (8 gap) paragraph */
+.ds-heading-block { display: flex; flex-direction: column; gap: 18px; }
+.ds-heading-block__text { display: flex; flex-direction: column; gap: 8px; }
+.ds-heading-block--center { align-items: center; text-align: center; }
+/* centred on desktop, left-aligned from tablet down (used where the source switches) */
+.ds-heading-block--center-lg { align-items: center; text-align: center; }
+@media (max-width: 1199px) { .ds-heading-block--center-lg { align-items: flex-start; text-align: left; } }
+
+/* Grids */
+.ds-grid { display: grid; gap: 28px; justify-content: center; }
+.ds-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ds-grid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; }
+@media (max-width: 1199px) { .ds-grid--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 809px) { .ds-grid--3, .ds-grid--2 { grid-template-columns: minmax(0, 1fr); } }
+/* Single column from tablet down (blog cards); doctor cards keep two columns at tablet. */
+@media (max-width: 1199px) { .ds-grid--stack-md { grid-template-columns: minmax(0, 1fr); } }
+/* Section head: heading left, button right on desktop; button drops under the heading from tablet down. */
+@media (max-width: 1199px) {
+  .ds-row--stack-md { flex-direction: column; align-items: flex-start; gap: 32px; }
+  .ds-stack--tight-md { gap: 48px; }
+}
+
+/* Divider: 1px #D5DFF0 */
+.ds-divider { height: 1px; background: var(--ds-color-n300); border: 0; width: 100%; }
+.ds-divider--vertical { width: 1px; height: auto; align-self: stretch; }
+.ds-on-dark .ds-divider { background: rgba(255, 255, 255, 0.1); }
+
+/* Image frame: rounded 24px, clips the photo. */
+.ds-frame { position: relative; border-radius: var(--ds-radius-lg); overflow: hidden; }
+.ds-frame img { width: 100%; height: 100%; object-fit: cover; }
+.ds-frame--arch { border-radius: 800px 800px 40px 40px; }       /* hero v1 portrait */
+.ds-frame--round { border-radius: 50%; }
+
+/* Decoration block: a blue rounded rectangle with two clipped circles (cyan, sky) behind a photo.
+   Used behind images (24px corners) and as the CTA block (40px corners). */
+.ds-deco { position: absolute; overflow: hidden; background: var(--ds-color-accent); border-radius: var(--ds-radius-lg); z-index: 0; }
+.ds-deco::before, .ds-deco::after { content: ""; position: absolute; border-radius: 50%; }
+.ds-deco::before { background: var(--ds-color-cyan); left: var(--c1-x, 0); top: var(--c1-y, 0); width: var(--c1-s, 0); height: var(--c1-s, 0); }
+.ds-deco::after { background: var(--ds-color-sky); left: var(--c2-x, 0); top: var(--c2-y, 0); width: var(--c2-s, 0); height: var(--c2-s, 0); }
+/* Circle placement is set per use: --c1-* = cyan circle, --c2-* = sky circle (x, y from the block's top-left, size). */
+.ds-deco--xl { border-radius: var(--ds-radius-xl); }
+
+/* The template uses a 20px side gutter on mobile in some sections (hero, booking, about, specialities) and 24px in the rest. */
+@media (max-width: 809px) { .ds-container--20 { padding-inline: var(--ds-gutter-mobile); } }

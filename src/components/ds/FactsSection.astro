@@ -1,0 +1,48 @@
+---
+// Three big-number fact tiles. The number counts up when scrolled into view (Magic UI number ticker pattern) and each
+// tile carries a small drawn visual: a range bar, rising bars or a drawn check, so the facts are shown and not only said.
+import DsIcon from './DsIcon.astro';
+import type { FactsSection } from '../../lib/sections';
+
+interface Props {
+	section: FactsSection;
+}
+
+const { section } = Astro.props;
+const soft = section.tone === 'soft';
+const pct = (n: number, max: number) => `${((n / max) * 100).toFixed(2)}%`;
+---
+
+<section class={`hmp-section${soft ? ' hmp-section--soft' : ''}`} id={section.id}>
+	<div class="ds-container ds-container--20">
+		<div class="hmp-head" data-reveal>
+			<p class="ds-eyebrow">{section.eyebrow}</p>
+			<h2 class="ds-display-2">{section.h2}</h2>
+			{section.intro && <p class="ds-body">{section.intro}</p>}
+		</div>
+		<ul class="hmp-tiles">
+			{section.tiles.map((tile, index) => (
+				<li class="hmp-tile hmp-spot" data-reveal style={`--i:${index}`}>
+					<span class="hmp-icon hmp-icon--sm"><DsIcon name={tile.icon} /></span>
+					<p class="hmp-tile__value" data-count>{tile.value}</p>
+					<h3 class="hmp-tile__label">{tile.label}</h3>
+					{tile.visual === 'range' && tile.range && (
+						<div class="hmp-meter" role="img" aria-label={`${tile.range.from} to ${tile.range.to} ${tile.range.unit}`}>
+							<div class="hmp-meter__track">
+								<span class="hmp-meter__fill" style={`left:${pct(tile.range.from, tile.range.max)};width:${pct(tile.range.to - tile.range.from, tile.range.max)}`}></span>
+							</div>
+							<div class="hmp-meter__scale"><span>0</span><span>{tile.range.max} {tile.range.unit}</span></div>
+						</div>
+					)}
+					{tile.visual === 'steps' && (
+						<div class="hmp-bars" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+					)}
+					{tile.visual === 'check' && (
+						<svg class="hmp-drawcheck" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19" /><path d="M15 25l7 7 12-14" /></svg>
+					)}
+					<p class="hmp-tile__text">{tile.text}</p>
+				</li>
+			))}
+		</ul>
+	</div>
+</section>

@@ -1,0 +1,52 @@
+---
+// Home page location: address card with the "currently working out of" line, opening hours, the booking buttons and the
+// suburbs served (each a link to its suburb page). Address, hours and phone come from the site config.
+import DsIcon from './DsIcon.astro';
+import CtaButtons from './CtaButtons.astro';
+import { HOST_CENTRE, HOST_NOTE } from '../../lib/clinic';
+import type { LocationSection } from '../../lib/sections';
+
+interface Props {
+	section: LocationSection;
+	address: string;
+	hours: string;
+	bookUrl: string;
+	popup?: boolean;
+	phone: string;
+	phoneHref: string;
+}
+
+const { section, address, hours, bookUrl, popup = true, phone, phoneHref } = Astro.props;
+---
+
+<section class="hmp-section hl" id={section.id}>
+	<div class="ds-container ds-container--20">
+		<div class="hl__grid">
+			<div class="hl__card" data-reveal>
+				<svg class="hl__bg" viewBox="0 0 400 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+					<circle cx="350" cy="50" r="150" fill="#0CB9F1" opacity=".3" />
+					<circle cx="30" cy="410" r="170" fill="#AAEAFF" opacity=".2" />
+				</svg>
+				<p class="ds-eyebrow ds-eyebrow--light">{section.eyebrow}</p>
+				<h2 class="ds-display-2">{section.h2}</h2>
+				<p class="ds-body">{section.intro}</p>
+				<ul class="hl__rows">
+					<li><span class="hl__ico"><DsIcon name="pin" /></span><span><strong>{address}</strong><em>{HOST_NOTE}</em></span></li>
+					<li><span class="hl__ico"><DsIcon name="clock" /></span><span><strong>{hours}</strong><em>{section.hoursTitle}</em></span></li>
+					<li><span class="hl__ico"><DsIcon name="phone" /></span><span><strong><a href={`tel:${phoneHref}`}>{phone}</a></strong><em>Call or book online at {HOST_CENTRE}</em></span></li>
+				</ul>
+				<div class="ds-hero__actions">
+					<CtaButtons ctas={[section.cta, { label: '', kind: 'call' }]} bookUrl={bookUrl} popup={popup} phone={phone} phoneHref={phoneHref} tone="light" />
+				</div>
+			</div>
+			<div class="hl__areas" data-reveal style="--i:2">
+				<h3 class="hl__areas-title">{section.suburbsTitle}</h3>
+				<ul class="hl__chips">
+					{section.suburbs.map((s) => (
+						<li><a class="hl__chip" href={s.href}><DsIcon name="pin" class="ds-icon ds-icon--16" />{s.label}<DsIcon name="arrow" class="ds-icon ds-icon--16" /></a></li>
+					))}
+				</ul>
+			</div>
+		</div>
+	</div>
+</section>

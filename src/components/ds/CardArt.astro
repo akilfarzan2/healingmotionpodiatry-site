@@ -1,0 +1,32 @@
+---
+// Drawn illustration for a bento lead card. Inline SVG so the pulse animation is plain CSS (hmp.css, .hmp-pulse).
+// Side view of a foot with the arch lifted off the ground and the heel marked by pulsing rings.
+interface Props {
+	name: 'heel-pain';
+}
+const { name } = Astro.props;
+---
+
+{name === 'heel-pain' && (
+	<svg class="hmp-cardart" viewBox="0 0 320 210" aria-hidden="true" focusable="false">
+		<defs>
+			<linearGradient id="cardart-foot" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" /><stop offset="1" stop-color="#D5E3FF" /></linearGradient>
+			<linearGradient id="cardart-fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0" /><stop offset=".35" stop-color="#fff" stop-opacity="1" /></linearGradient>
+			<mask id="cardart-mask"><rect x="0" y="0" width="320" height="210" fill="url(#cardart-fade)" /></mask>
+		</defs>
+		<path d="M62 190h220" fill="none" stroke="#99A0B4" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9" />
+		<g mask="url(#cardart-mask)">
+			<path d="M118 6C115 44 119 74 111 102C103 122 92 138 93 158C94 175 106 186 126 186C150 186 160 172 192 171C216 170 226 186 248 187C264 188 278 188 291 184C303 180 304 166 296 158C288 150 276 148 262 144L236 134C212 126 200 116 196 98L184 6Z" fill="url(#cardart-foot)" stroke="#3D65FF" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+			<path d="M126 186C150 186 160 172 192 171C216 170 226 186 248 187" fill="none" stroke="#3D65FF" stroke-width="3" stroke-linecap="round" opacity=".18" />
+			<path d="M254 150C258 158 258 164 255 170M270 154C274 161 274 167 271 173M284 160C287 165 287 170 285 175" fill="none" stroke="#3D65FF" stroke-width="2.6" stroke-linecap="round" opacity=".45" />
+			<path d="M118 177C146 180 164 160 194 160C220 160 232 176 252 178" fill="none" stroke="#FDB52A" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="1 8" opacity=".9" />
+		</g>
+		<g class="hmp-pulse" transform="translate(112 160)">
+			<circle class="hmp-pulse__ring hmp-pulse__ring--1" r="30" fill="none" stroke="#0CB9F1" stroke-width="3" />
+			<circle class="hmp-pulse__ring hmp-pulse__ring--2" r="30" fill="none" stroke="#0CB9F1" stroke-width="3" />
+			<circle class="hmp-pulse__ring hmp-pulse__ring--3" r="30" fill="none" stroke="#0CB9F1" stroke-width="3" />
+			<circle r="10" fill="#FDB52A" />
+			<circle r="4.5" fill="#FFFFFF" opacity=".9" />
+		</g>
+	</svg>
+)}

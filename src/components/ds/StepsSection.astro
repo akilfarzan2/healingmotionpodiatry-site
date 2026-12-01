@@ -1,0 +1,37 @@
+---
+// Numbered process timeline. Horizontal on desktop, vertical rail on tablet and phone. Each step rises in with a stagger
+// and its connector line draws as the timeline scrolls into view.
+import DsIcon from './DsIcon.astro';
+import type { StepsSection } from '../../lib/sections';
+
+interface Props {
+	section: StepsSection;
+}
+
+const { section } = Astro.props;
+---
+
+<section class="hmp-section" id={section.id}>
+	<div class="ds-container ds-container--20">
+		<div class="hmp-head hmp-head--center" data-reveal>
+			<p class="ds-eyebrow">{section.eyebrow}</p>
+			<h2 class="ds-display-2">{section.h2}</h2>
+			{section.intro && <p class="ds-body">{section.intro}</p>}
+		</div>
+		<ol class="hmp-steps" style={`--steps:${section.steps.length}`}>
+			{section.steps.map((step, index) => (
+				<li class="hmp-step" data-reveal style={`--i:${index * 2}`}>
+					<div class="hmp-step__top">
+						<span class="hmp-step__num" aria-hidden="true">{index + 1}</span>
+						<span class="hmp-step__line" aria-hidden="true"></span>
+					</div>
+					<div class="hmp-step__body">
+						<span class="hmp-icon hmp-icon--sm"><DsIcon name={step.icon} /></span>
+						<h3 class="hmp-step__title">{step.title}</h3>
+						<p class="hmp-step__text">{step.text}</p>
+					</div>
+				</li>
+			))}
+		</ol>
+	</div>
+</section>

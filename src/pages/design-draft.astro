@@ -1,0 +1,344 @@
+---
+// DRAFT landing page: proves the Doctr X design system (src/design-system) on real HMP structure and facts.
+// Not linked from the site, noindex. Placeholder art is clearly labelled. Copy uses wording from facts.json,
+// which is flagged "confirm" there, so nothing here is final.
+import '../design-system/css/ds.css';
+import Sprite from '../components/ds/Sprite.astro';
+import config from '../content/config/config.json';
+import facts from '../content/facts/facts.json';
+import blobAsset from '../design-system/assets/decor/hero-blob-lightblue.svg';
+import blobCyan from '../design-system/assets/decor/blob-cyan-585.svg';
+import blobSky from '../design-system/assets/decor/blob-lightblue-377.svg';
+import blobCyanWide from '../design-system/assets/decor/blob-cyan-755x609.svg';
+import blobSkyBig from '../design-system/assets/decor/blob-lightblue-549.svg';
+
+const url = (a: unknown): string => (typeof a === 'string' ? a : (a as { src: string }).src);
+const blob = url(blobAsset);
+const b = config.business;
+const book = config.booking;
+const fact = (key: string): string => facts.items.find((i) => i.key === key)?.value ?? '';
+const mapsHref = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${b.street}, ${b.locality} ${b.region} ${b.postcode}`)}`;
+const PH = '/images/draft/placeholder.svg';
+
+const nav = [
+	{ label: 'Orthotics', href: '/custom-orthotics' },
+	{ label: 'Heel pain', href: '/heel-pain-treatment' },
+	{ label: 'Bulk billing', href: '/bulk-billing-podiatrist' },
+	{ label: 'About', href: '/about' },
+	{ label: 'Contact', href: '/contact' },
+];
+
+// Simple line icons for the service cards (48 x 48, stroke in the accent blue).
+const services = [
+	{ title: 'Heel pain', href: '/heel-pain-treatment', text: 'Plantar fasciitis, Achilles and heel spur pain: find the cause, then a plan that gets you walking comfortably.',
+		icon: '<path d="M10 36c0-11 4-22 13-22 8 0 7 9 15 13 4 2 3 9-2 9z"/><circle cx="14" cy="31" r="3.2" fill="#3D65FF"/>' },
+	{ title: 'Ingrown toenails', href: '/ingrown-toenail-treatment', text: 'Conservative, non-surgical care for sore, red or recurring ingrown toenails.',
+		icon: '<path d="M17 40V21a7 7 0 0 1 14 0v19z"/><path d="M21 21a3 3 0 0 1 6 0v5h-6z"/>' },
+	{ title: "Children's podiatry", href: '/kids-podiatrist', text: 'Flat feet, toe walking, growing pains and Sever’s disease, assessed with the whole child in mind.',
+		icon: '<circle cx="24" cy="15" r="6"/><path d="M12 41c0-9 5-15 12-15s12 6 12 15"/>' },
+	{ title: 'Diabetic foot care', href: '/diabetic-foot-check', text: 'Regular foot checks, nail and skin care, and early action on small problems before they grow.',
+		icon: '<path d="M24 7c8 10 12 16 12 22a12 12 0 0 1-24 0c0-6 4-12 12-22z"/><path d="M24 25v10M19 30h10"/>' },
+	{ title: 'Custom orthotics', href: '/custom-orthotics', text: 'Assessment, gait analysis and orthotics built around how you stand, walk and move.',
+		icon: '<path d="M19 7c6 0 10 4 9 10l-2 8c-1 6 3 10 2 16H19c-4-4-6-11-5-17l2-11c1-4 1-6 3-6z"/>' },
+	{ title: 'Sports podiatry', href: '/sports-podiatrist', text: 'Running and sports injuries: shin splints, stress fractures, ankle sprains and return-to-play plans.',
+		icon: '<circle cx="24" cy="28" r="13"/><path d="M24 28v-8M19 8h10"/>' },
+];
+
+const features = [
+	{ title: 'Bulk billing and Medicare', text: `${fact('bulk_billing')}. ${fact('medicare_epc')}.`, icon: '#check' },
+	{ title: 'NDIS-friendly', text: `${fact('ndis')}, with clear paperwork and no surprises.`, icon: '#check' },
+	{ title: 'Easy to book', text: `${fact('referral')} Book online in under a minute.`, icon: '#check' },
+];
+
+const faqs = [
+	{ q: 'Do I need a referral to see a podiatrist?', a: fact('referral') },
+	{ q: 'Do you offer bulk billing?', a: `${fact('bulk_billing')}. Medicare rebates are available with a GP Chronic Disease Management plan, so ask when you book.` },
+	{ q: 'Do you see children?', a: 'Yes. Husein sees children for flat feet, toe walking, growing pains and Sever’s disease, as well as adults of all ages.' },
+	{ q: 'Where are you and when are you open?', a: `${b.street}, ${b.locality} ${b.region} ${b.postcode}. Open ${b.hoursText.replace('Monday to Saturday, ', 'Monday to Saturday, ')}.` },
+	{ q: 'Do you work with the NDIS?', a: `${fact('ndis')}. Call ${b.phone} and we will talk you through how it works for your plan.` },
+];
+
+const footerCols = [
+	{ title: 'Services', links: [['Heel pain', '/heel-pain-treatment'], ['Ingrown toenails', '/ingrown-toenail-treatment'], ["Children's podiatry", '/kids-podiatrist'], ['Diabetic foot check', '/diabetic-foot-check'], ['Custom orthotics', '/custom-orthotics'], ['Sports podiatry', '/sports-podiatrist']] },
+	{ title: 'Funding', links: [['Bulk billing', '/bulk-billing-podiatrist'], ['NDIS podiatry', '/ndis-podiatrist']] },
+	{ title: 'Areas we serve', links: b.areaServed.filter((a) => a.toLowerCase() !== 'craigieburn').map((a) => [a, `/podiatrist-${a.toLowerCase().replace(/\s+/g, '-')}`]) },
+];
+---
+
+<!doctype html>
+<html lang="en-AU">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Podiatrist Craigieburn | Healing Motion Podiatry (design draft)</title>
+		<meta name="description" content="Design draft of the Healing Motion Podiatry landing page on the Doctr X design system." />
+		<meta name="robots" content="noindex, nofollow" />
+		<link rel="icon" href="/images/logo.png" type="image/png" />
+	</head>
+	<body class="ds">
+		<Sprite />
+
+		<!-- ===== Header ===== -->
+		<header class="ds-header ds-header--wide-nav">
+			<div class="ds-container ds-header__bar">
+				<div class="ds-header__left">
+					<a href="/design-draft" aria-label="Healing Motion Podiatry home"><img class="ds-header__logo" src="/images/logo.png" alt="Healing Motion Podiatry" width="118" height="84" style="width:118px;height:84px;object-fit:contain;margin-block:-20px" /></a>
+					<nav class="ds-header__nav" aria-label="Main">
+						{nav.map((n) => <a class="ds-navlink" href={n.href}>{n.label}</a>)}
+					</nav>
+				</div>
+				<div class="ds-header__right">
+					<a class="ds-navlink ds-header__phone" href={`tel:${b.phoneHref}`}><svg class="ds-icon ds-icon--16"><use href="#phone-16-b"></use></svg>{b.phone}</a>
+					<a class="ds-btn ds-btn--sm" href={book.url} data-hotdoc-widget="lightbox"><svg class="ds-icon ds-icon--16"><use href="#calendar"></use></svg>Book online</a>
+					<button class="ds-header__burger" aria-label="Menu" aria-expanded="false" aria-controls="mmenu" data-burger></button>
+				</div>
+			</div>
+			<nav class="ds-mobile-menu" id="mmenu" aria-label="Mobile" hidden>
+				<ul class="ds-mobile-menu__links">{nav.map((n) => <li><a class="ds-navlink" href={n.href}>{n.label}</a></li>)}</ul>
+				<hr class="ds-divider" />
+				<a class="ds-btn ds-btn--sm ds-btn--block" href={book.url} data-hotdoc-widget="lightbox"><svg class="ds-icon ds-icon--16"><use href="#calendar"></use></svg>Book online</a>
+			</nav>
+		</header>
+
+		<main>
+			<!-- ===== Hero ===== -->
+			<section class="ds-hero">
+				<div class="ds-hero__panel"><img src={blob} alt="" /></div>
+				<div class="ds-container ds-container--20 ds-hero__inner">
+					<div class="ds-hero__copy">
+						<div class="ds-hero__copy-main">
+							<div class="ds-hero__title-block">
+								<div class="ds-hero__heading-block">
+									<p class="ds-eyebrow">Healing Motion Podiatry</p>
+									<h1 class="ds-display-1">Podiatrist in <span class="ds-accent">Craigieburn</span></h1>
+								</div>
+								<p class="ds-body">Foot, heel, ankle and lower limb care for adults and children, with Husein Al Zurifi. {fact('bulk_billing')}. No referral needed to book.</p>
+							</div>
+							<div class="ds-hero__actions">
+								<a class="ds-btn" href={book.url} data-hotdoc-widget="lightbox"><svg class="ds-icon"><use href="#calendar"></use></svg>Book online</a>
+								<a class="ds-btn ds-btn--outline" style="padding-block:24px 28px" href={`tel:${b.phoneHref}`}><svg class="ds-icon"><use href="#phone-18"></use></svg>{b.phone}</a>
+							</div>
+						</div>
+					</div>
+					<div class="ds-hero__portrait ds-frame ds-frame--arch"><img src={PH} alt="Photo placeholder: clinic or practitioner" width="632" height="655" /></div>
+				</div>
+			</section>
+
+			<!-- ===== Visit us panel ===== -->
+			<section>
+				<div class="ds-container ds-container--20">
+					<div class="ds-info-panel">
+						<div class="ds-info-panel__intro">
+							<p class="ds-eyebrow">Visit us</p>
+							<div class="ds-heading-block__text">
+								<h2 class="ds-display-2">A podiatry clinic close to home</h2>
+								<p class="ds-body">Find us at {b.street}, {b.locality}. Seeing patients from Roxburgh Park, Mickleham, Wollert, Greenvale, Broadmeadows and nearby.</p>
+							</div>
+						</div>
+						<div class="ds-info-panel__cols">
+							<div class="ds-info-col" style="width:294px">
+								<div class="ds-icon-well"><svg class="ds-icon" style="width:36px;height:36px;color:var(--ds-color-accent)"><use href="#pin-location"></use></svg></div>
+								<div class="ds-info-col__body">
+									<h3 class="ds-display-4">Visit us on</h3>
+									<div class="ds-info-col__block" style="gap:32px">
+										<div class="ds-info-col__block">
+											<p class="ds-label">{b.street}, {b.locality} {b.region} {b.postcode}</p>
+											<a class="ds-link ds-link--accent" href={mapsHref}>Open on Google Maps<svg class="ds-icon ds-icon--20"><use href="#arrow-right"></use></svg></a>
+										</div>
+										<hr class="ds-divider" />
+										<div class="ds-info-col__block" style="gap:24px">
+											<p class="ds-label ds-label--muted">{b.hoursText}</p>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="ds-info-col" style="width:270px">
+								<div class="ds-icon-well"><svg class="ds-icon" style="width:36px;height:36px;color:var(--ds-color-accent)"><use href="#phone-26"></use></svg></div>
+								<div class="ds-info-col__body">
+									<h3 class="ds-display-4">Book or call</h3>
+									<div class="ds-info-col__block" style="gap:32px">
+										<div class="ds-info-col__block" style="padding-bottom:21px">
+											<p class="ds-label ds-label--muted">Phone number</p>
+											<a class="ds-label-bold" href={`tel:${b.phoneHref}`}>{b.phone}</a>
+										</div>
+										<hr class="ds-divider" />
+										<div class="ds-info-col__block">
+											<p class="ds-label ds-label--muted">Online booking</p>
+											<a class="ds-label-bold" href={book.url} data-hotdoc-widget="lightbox">Book with HotDoc</a>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- ===== About the practitioner ===== -->
+			<section class="ds-section">
+				<div class="ds-container ds-container--20">
+					<div class="ds-split">
+						<div class="ds-media-deco">
+							<div class="ds-media-deco__bg">
+								<img class="ds-media-deco__blob ds-media-deco__blob--a" src={url(blobCyan)} alt="" />
+								<img class="ds-media-deco__blob ds-media-deco__blob--b" src={url(blobSky)} alt="" />
+							</div>
+							<div class="ds-media-deco__photo ds-frame"><img src={PH} alt="Photo placeholder: Husein Al Zurifi" width="548" height="637" /></div>
+							<div class="ds-media-deco__stat">
+								<div class="ds-profile-card" style="width:auto;min-width:290px">
+									<div class="ds-stack" style="gap:4px"><span class="ds-profile-card__name">{config.practitioner.name}</span><span class="ds-profile-card__role">{config.practitioner.jobTitle}, {config.practitioner.qualification} (UniSA)</span></div>
+								</div>
+							</div>
+						</div>
+						<div class="ds-split__copy">
+							<div class="ds-heading-block">
+								<p class="ds-eyebrow">Your podiatrist</p>
+								<div class="ds-heading-block__text">
+									<h2 class="ds-display-2">Meet Husein Al Zurifi</h2>
+									<p class="ds-body">Husein holds a Bachelor of Podiatry from the University of South Australia. His focus is musculoskeletal foot and lower limb conditions, sports injuries, chronic condition management and everyday foot care, so you can keep moving and doing what you love.</p>
+								</div>
+							</div>
+							<ul class="ds-stack" style="gap:14px">
+								{config.practitioner.interests.slice(0, 4).map((i) => <li class="ds-check"><svg><use href="#check"></use></svg>{i}</li>)}
+							</ul>
+							<div><a class="ds-btn" href={book.url} data-hotdoc-widget="lightbox"><svg class="ds-icon"><use href="#calendar"></use></svg>Book with Husein</a></div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- ===== Services (dark) ===== -->
+			<section class="ds-section ds-section--dark ds-on-dark">
+				<div class="ds-container ds-container--20">
+					<div class="ds-stack ds-center" style="gap:64px">
+						<div class="ds-heading-block ds-heading-block--center">
+							<p class="ds-eyebrow">Services</p>
+							<div class="ds-heading-block__text">
+								<h2 class="ds-display-2">What we help with</h2>
+								<p class="ds-body">From a sore heel to a child’s flat feet, here are the most common reasons people book. Not sure? Call and we will point you the right way.</p>
+							</div>
+						</div>
+						<div class="ds-grid ds-grid--3" style="width:100%">
+							{services.map((s) => (
+								<a class="ds-service-card" href={s.href}>
+									<div class="ds-icon-well ds-icon-well--120 ds-service-card__icon">
+										<svg viewBox="0 0 48 48" width="56" height="56" fill="none" stroke="#3D65FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:56px;height:56px" set:html={s.icon}></svg>
+									</div>
+									<div class="ds-service-card__body">
+										<div class="ds-service-card__text">
+											<h3 class="ds-service-card__title">{s.title}</h3>
+											<p class="ds-body">{s.text}</p>
+										</div>
+										<span class="ds-link">Learn more<svg class="ds-icon ds-icon--16"><use href="#arrow-right"></use></svg></span>
+									</div>
+								</a>
+							))}
+						</div>
+						<a class="ds-btn ds-btn--md ds-btn--outline-light" href="/custom-orthotics"><svg class="ds-icon"><use href="#plus"></use></svg>See custom orthotics</a>
+					</div>
+				</div>
+			</section>
+
+			<!-- ===== Why / funding ===== -->
+			<section class="ds-section">
+				<div class="ds-container ds-why">
+					<div class="ds-heading-block ds-heading-block--center-lg ds-why__heading" style="width:auto">
+						<p class="ds-eyebrow">Costs and booking</p>
+						<h2 class="ds-display-2">Simple to book, clear on cost</h2>
+					</div>
+					<div class="ds-feature-split">
+						<div class="ds-video">
+							<div class="ds-deco ds-video__deco">
+								<img src={url(blobCyanWide)} alt="" style="position:absolute;left:-387px;top:-186px;width:755px;height:609px;max-width:none" />
+								<img src={url(blobSkyBig)} alt="" style="position:absolute;left:-105px;top:180px;width:549px;height:549px;max-width:none" />
+							</div>
+							<div class="ds-frame" style="position:relative;z-index:1;width:100%;height:100%"><img src={PH} alt="Photo placeholder: treatment room" style="width:100%;height:100%;object-fit:cover" /></div>
+						</div>
+						<div class="ds-feature-split__list">
+							<div class="ds-feature-list">
+								{features.map((f) => (
+									<div class="ds-feature">
+										<div class="ds-icon-well"><svg class="ds-icon" style="width:32px;height:32px;color:var(--ds-color-accent)"><use href={f.icon}></use></svg></div>
+										<div class="ds-feature__text"><h3 class="ds-feature__title">{f.title}</h3><p class="ds-body">{f.text}</p></div>
+									</div>
+								))}
+							</div>
+							<div><a class="ds-btn" href={book.url} data-hotdoc-widget="lightbox"><svg class="ds-icon"><use href="#calendar"></use></svg>Book online</a></div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- ===== FAQs (always open) ===== -->
+			<section class="ds-section" style="padding-top:0">
+				<div class="ds-container ds-container--20 ds-faq-split">
+					<div class="ds-heading-block">
+						<p class="ds-eyebrow">FAQs</p>
+						<div class="ds-heading-block__text">
+							<h2 class="ds-display-2">Common questions</h2>
+							<p class="ds-body">Quick answers before you book.</p>
+						</div>
+					</div>
+					<div class="ds-qa">
+						{faqs.map((f) => (
+							<div class="ds-qa__item"><h3 class="ds-qa__q">{f.q}</h3><p class="ds-qa__a">{f.a}</p><div class="ds-qa__rule"></div></div>
+						))}
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<!-- ===== Footer with CTA card ===== -->
+		<footer class="ds-footer ds-on-dark">
+			<div class="ds-footer__cta">
+				<div class="ds-cta-card">
+					<div class="ds-cta-card__inner">
+						<div class="ds-stack ds-center" style="gap:18px">
+							<p class="ds-eyebrow ds-eyebrow--light">Book now</p>
+							<h2 class="ds-display-2">Book your podiatry appointment</h2>
+						</div>
+						<div class="ds-cta__actions">
+							<a class="ds-btn ds-btn--md ds-btn--dark" href={book.url} data-hotdoc-widget="lightbox"><svg class="ds-icon"><use href="#calendar"></use></svg>Book online</a>
+							<a class="ds-btn ds-btn--md ds-btn--outline-light" href={`tel:${b.phoneHref}`}><svg class="ds-icon"><use href="#phone-18"></use></svg>{b.phone}</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="ds-footer__wrap">
+				<div class="ds-container">
+					<div class="ds-footer__top">
+						<div class="ds-footer__brand">
+							<div class="ds-footer__brand-top">
+								<img src="/images/logo.png" alt="Healing Motion Podiatry" width="120" height="85" style="width:120px;height:85px;object-fit:contain;filter:brightness(0) invert(1)" />
+								<p class="ds-body">{b.street}, {b.locality} {b.region} {b.postcode}. {b.hoursText}.</p>
+							</div>
+						</div>
+						<div class="ds-footer__links">
+							{footerCols.map((c) => (
+								<div class="ds-footer__col">
+									<p class="ds-footer__col-title">{c.title}</p>
+									<ul>{c.links.map(([label, href]) => <li><a class="ds-navlink ds-navlink--light" href={href}>{label}</a></li>)}</ul>
+								</div>
+							))}
+						</div>
+					</div>
+					<div class="ds-footer__bottom">© {new Date().getFullYear()} Healing Motion Podiatry. Design draft on the Doctr X system, placeholder art marked.</div>
+				</div>
+			</div>
+		</footer>
+
+		<script is:inline>
+			(function () {
+				var b = document.querySelector('[data-burger]');
+				var m = document.getElementById('mmenu');
+				if (!b || !m) return;
+				b.addEventListener('click', function () {
+					var open = m.hasAttribute('hidden');
+					if (open) m.removeAttribute('hidden'); else m.setAttribute('hidden', '');
+					b.setAttribute('aria-expanded', String(open));
+					document.querySelector('.ds-header').classList.toggle('ds-header--open', open);
+				});
+			})();
+		</script>
+	</body>
+</html>

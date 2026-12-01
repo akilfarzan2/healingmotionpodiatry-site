@@ -1,0 +1,40 @@
+---
+// Two-option comparison as a real table (readable by search and answer engines), restyled as a card.
+// On phones each row stacks into labelled blocks.
+import type { CompareSection } from '../../lib/sections';
+
+interface Props {
+	section: CompareSection;
+}
+
+const { section } = Astro.props;
+---
+
+<section class="hmp-section hmp-section--soft" id={section.id}>
+	<div class="ds-container ds-container--20">
+		<div class="hmp-head" data-reveal>
+			<p class="ds-eyebrow">{section.eyebrow}</p>
+			<h2 class="ds-display-2">{section.h2}</h2>
+			{section.intro && <p class="ds-body">{section.intro}</p>}
+		</div>
+		<table class="hmp-compare" data-reveal style="--i:1" aria-label={section.h2}>
+			<thead>
+				<tr>
+					<th scope="col" aria-label="Feature"></th>
+					<th scope="col">{section.left.title}<span class="hmp-compare__tag">{section.left.tag}</span></th>
+					<th scope="col">{section.right.title}<span class="hmp-compare__tag">{section.right.tag}</span></th>
+				</tr>
+			</thead>
+			<tbody>
+				{section.rows.map((row) => (
+					<tr>
+						<th scope="row">{row.label}</th>
+						<td data-label={section.left.title}>{row.left}</td>
+						<td data-label={section.right.title}>{row.right}</td>
+					</tr>
+				))}
+			</tbody>
+		</table>
+		{section.note && <p class="hmp-note">{section.note}</p>}
+	</div>
+</section>

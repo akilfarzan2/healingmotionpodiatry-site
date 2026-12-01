@@ -1,0 +1,37 @@
+---
+// Home page treatments: a dark band with large numbered cards (a different shape from the condition panels, because
+// treatments are what the clinic does, not what the patient feels). Plain links and text.
+import DsIcon from './DsIcon.astro';
+import type { TreatmentsSection } from '../../lib/sections';
+
+interface Props {
+	section: TreatmentsSection;
+}
+
+const { section } = Astro.props;
+---
+
+<section class="hmp-section hmp-section--dark ds-on-dark ht" id={section.id}>
+	<div class="ht__glow" aria-hidden="true"></div>
+	<div class="ds-container ds-container--20">
+		<div class="ht__layout">
+			<div class="hmp-head ht__head" data-reveal>
+				<p class="ds-eyebrow ds-eyebrow--light">{section.eyebrow}</p>
+				<h2 class="ds-display-2">{section.h2}</h2>
+				<p class="ds-body">{section.intro}</p>
+			</div>
+			<ol class="ht__list">
+				{section.items.map((item, i) => (
+					<li data-reveal style={`--i:${i}`}>
+						<a class="ht__item hmp-spot" href={item.href}>
+							<span class="ht__num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+							<span class="ht__icon"><DsIcon name={item.icon} /></span>
+							<span class="ht__body"><span class="ht__name">{item.title}</span><span class="ht__desc">{item.text}</span></span>
+							<span class="ht__go" aria-hidden="true"><DsIcon name="arrow" class="ds-icon" /></span>
+						</a>
+					</li>
+				))}
+			</ol>
+		</div>
+	</div>
+</section>

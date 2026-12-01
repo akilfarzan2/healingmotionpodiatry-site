@@ -1,0 +1,34 @@
+---
+// Always-open Q&A (never an accordion: crawlers and answer engines must see every answer). Design system .ds-qa.
+import type { FaqSection } from '../../lib/sections';
+
+interface Props {
+	section: FaqSection;
+	items: Array<{ question: string; answer: string }>;
+}
+
+const { section, items } = Astro.props;
+---
+
+{items.length > 0 && (
+	<section class="hmp-section hmp-section--soft" id="faq" aria-labelledby="faq-heading">
+		<div class="ds-container ds-container--20 ds-faq-split">
+			<div class="ds-heading-block hmp-faq-head" data-reveal>
+				<p class="ds-eyebrow">{section.eyebrow}</p>
+				<div class="ds-heading-block__text">
+					<h2 id="faq-heading" class="ds-display-2">{section.h2}</h2>
+					{section.intro && <p class="ds-body">{section.intro}</p>}
+				</div>
+			</div>
+			<div class="ds-qa hmp-qa-grid">
+				{items.map((item, index) => (
+					<div class="ds-qa__item" data-reveal style={`--i:${index % 3}`}>
+						<h3 class="ds-qa__q">{item.question}</h3>
+						<p class="ds-qa__a">{item.answer}</p>
+						<div class="ds-qa__rule"></div>
+					</div>
+				))}
+			</div>
+		</div>
+	</section>
+)}

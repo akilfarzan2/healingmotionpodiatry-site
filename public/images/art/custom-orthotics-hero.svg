@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 632 655" width="632" height="655" role="img" aria-label="Exploded view of a custom orthotic: top cover, shell and heel support">
+  <style>
+    .layer { animation: assemble 1.6s cubic-bezier(.22,1,.36,1) .35s both, bob 7s ease-in-out 2s infinite; }
+    .l2 { --from: -78px; animation-duration: 1.6s, 8s; }
+    .l3 { --from: -150px; animation-duration: 1.6s, 9s; }
+    .l1 { --from: 0px; }
+    .lines { animation: fade .9s ease 1.6s both; }
+    .lbl { animation: pop .7s cubic-bezier(.34,1.56,.64,1) both; transform-box: fill-box; transform-origin: center; }
+    .lbl1 { animation-delay: 1.5s; } .lbl2 { animation-delay: 1.7s; } .lbl3 { animation-delay: 1.9s; }
+    .glow { animation: glow 3.6s ease-in-out 2s infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes assemble { from { transform: translateY(var(--from)); } to { transform: translateY(0); } }
+    @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+    @keyframes fade { from { opacity: 0; } to { opacity: .55; } }
+    @keyframes pop { from { opacity: 0; transform: scale(.7); } to { opacity: 1; transform: scale(1); } }
+    @keyframes glow { 0%, 100% { opacity: .28; transform: scale(1); } 50% { opacity: .55; transform: scale(1.18); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .lines { opacity: .55; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EAF1FF"/><stop offset="1" stop-color="#D7E6FF"/></linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C74FF"/><stop offset="1" stop-color="#2A4DD0"/></linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EEF4FF"/></linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#1F4BA0" flood-opacity=".22"/></filter>
+    <path id="sole" d="M92 10C170 -8 262 26 274 128C284 202 250 268 232 338C218 396 232 470 212 530C196 580 148 600 106 588C56 574 44 516 62 452C78 394 74 334 54 276C28 202 20 54 92 10Z"/>
+  </defs>
+  <rect width="632" height="655" fill="url(#bg)"/>
+  <circle cx="540" cy="90" r="150" fill="#AAEAFF" opacity=".45"/>
+  <circle cx="60" cy="600" r="170" fill="#0CB9F1" opacity=".16"/>
+  <g transform="translate(176 26) scale(.86) rotate(10 150 300)">
+    <!-- connector lines -->
+    <g class="lines" stroke="#3D65FF" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round">
+      <path d="M92 120V190"/><path d="M200 120V190"/><path d="M92 250V320"/><path d="M200 250V320"/>
+    </g>
+    <!-- heel support (bottom) -->
+    <g class="layer l3"><g transform="translate(0 150)" filter="url(#sh)">
+      <use href="#sole" fill="#13182F" opacity=".92"/>
+      <path d="M96 420C120 396 176 396 206 424C226 444 222 520 196 560C170 590 118 586 92 556C66 520 70 450 96 420Z" fill="#0CB9F1"/>
+    </g></g>
+    <!-- shell (middle) -->
+    <g class="layer l2"><g transform="translate(0 78)" filter="url(#sh)">
+      <use href="#sole" fill="url(#shell)"/>
+      <path d="M52 278C90 252 150 252 232 292" fill="none" stroke="#FFFFFF" stroke-width="3" opacity=".55" stroke-linecap="round"/>
+      <path d="M60 318C102 290 160 292 224 334" fill="none" stroke="#FFFFFF" stroke-width="3" opacity=".4" stroke-linecap="round"/>
+    </g></g>
+    <!-- top cover -->
+    <g class="layer l1"><g filter="url(#sh)">
+      <use href="#sole" fill="url(#cover)" stroke="#BFD2FF" stroke-width="2"/>
+      <path d="M58 270C96 244 156 246 236 286" fill="none" stroke="#3D65FF" stroke-width="3" opacity=".5" stroke-linecap="round"/>
+      <path d="M64 312C104 286 160 288 226 328" fill="none" stroke="#3D65FF" stroke-width="3" opacity=".35" stroke-linecap="round"/>
+      <g class="glow"><circle cx="142" cy="96" r="38" fill="#0CB9F1" opacity=".28"/></g><circle cx="142" cy="96" r="20" fill="#0CB9F1" opacity=".45"/>
+      <circle cx="132" cy="506" r="44" fill="#FDB52A" opacity=".3"/><circle cx="132" cy="506" r="24" fill="#FDB52A" opacity=".5"/>
+    </g></g>
+  </g>
+  <!-- labels -->
+  <g font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="20" font-weight="700">
+    <g transform="translate(36 150)"><g class="lbl lbl1"><rect width="168" height="46" rx="23" fill="#FFFFFF"/><circle cx="25" cy="23" r="7" fill="#0CB9F1"/><text x="44" y="30" fill="#13182F">Top cover</text></g></g>
+    <g transform="translate(414 308)"><g class="lbl lbl2"><rect width="150" height="46" rx="23" fill="#FFFFFF"/><circle cx="25" cy="23" r="7" fill="#3D65FF"/><text x="44" y="30" fill="#13182F">Shell</text></g></g>
+    <g transform="translate(396 540)"><g class="lbl lbl3"><rect width="196" height="46" rx="23" fill="#FFFFFF"/><circle cx="25" cy="23" r="7" fill="#13182F"/><text x="44" y="30" fill="#13182F">Heel support</text></g></g>
+  </g>
+</svg>
