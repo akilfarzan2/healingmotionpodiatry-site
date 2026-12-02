@@ -65,7 +65,7 @@ const page: DesignedPage = {
 				{ label: 'Moderate risk', left: 'Reduced feeling, reduced blood flow or a change in shape or colour', right: 'Every 3 to 6 months' },
 				{ label: 'High risk', left: 'Reduced feeling or blood flow, plus an ulcer, amputation or kidney disease history', right: 'Every 1 to 3 months' },
 			],
-			note: 'An Australian diabetes educator guide gives every 1 to 2 months for high risk, so your own schedule is set by your podiatrist or GP.',
+			note: 'One diabetes educator guide suggests every 1 to 2 months for high risk, so your own schedule is set by your podiatrist or GP.',
 		},
 		{
 			type: 'steps',
@@ -152,7 +152,7 @@ const page: DesignedPage = {
 			intro: 'These three published points show why regular foot checks are part of diabetes care. Your own schedule depends on your foot risk.',
 			tiles: [
 				{ icon: 'foot', visual: 'steps', value: '15 times', label: 'Amputations', text: 'Amputations are 15 times more common in people with diabetes, which is why foot checks are part of diabetes care.' },
-				{ icon: 'calendar', visual: 'check', value: 'At least yearly', label: 'Thorough foot exam', text: 'A thorough foot exam by your doctor or podiatrist at least once a year, and more often if your risk is higher.' },
+				{ icon: 'calendar', visual: 'check', value: 'At least yearly', label: 'Thorough foot exam', text: 'Have a thorough foot exam by your doctor or podiatrist at least once a year, and more often if your risk is higher.' },
 				{ icon: 'search', visual: 'range', range: { from: 0, to: 12, max: 100, unit: '%' }, value: 'About 12%', label: 'Lifetime ulcer risk', text: 'About 12% of people with diabetes develop a foot ulcer during their lifetime.' },
 			],
 		},

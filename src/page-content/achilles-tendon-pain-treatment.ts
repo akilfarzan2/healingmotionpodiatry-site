@@ -154,7 +154,7 @@ const page: DesignedPage = {
 			intro: 'Achilles tendon pain is common, needs checking when it lingers and can take months to settle, according to these three published figures. Your own timeline depends on the tendon, your load and your footwear.',
 			tiles: [
 				{ icon: 'sport', visual: 'range', range: { from: 0, to: 24, max: 100, unit: '%' }, value: 'About 24%', label: 'Athletes affected', text: 'About 24% of athletes will develop an Achilles tendon injury in their lifetimes.' },
-				{ icon: 'clock', visual: 'check', value: '30 minutes', label: 'When to get it checked', text: 'Seeing a health practitioner if stiffness lasts longer than 30 minutes or pain does not improve with activity.' },
+				{ icon: 'clock', visual: 'check', value: '30 minutes', label: 'When to get it checked', text: 'See a health practitioner if stiffness lasts longer than 30 minutes or pain does not improve with activity.' },
 				{ icon: 'calendar', visual: 'steps', value: 'A few months', label: 'Time to improve', text: 'It may take a few months for pain to improve, especially if symptoms have already lasted for months.' },
 			],
 		},

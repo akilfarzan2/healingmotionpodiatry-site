@@ -155,7 +155,7 @@ const page: DesignedPage = {
 			tiles: [
 				{ icon: 'heart', visual: 'check', value: 'More than half', label: 'People with diabetes', text: 'More than half of people with diabetes develop some type of neuropathy.' },
 				{ icon: 'steps', visual: 'range', range: { from: 0, to: 3, max: 7, unit: 'times a week' }, value: '3 times a week', label: 'Walking', text: 'Regular exercise, such as walking three times a week, can lower neuropathy pain. Check with your doctor first.' },
-				{ icon: 'search', visual: 'steps', value: 'Every day', label: 'Foot checks', text: 'Checking your feet every day for cuts, blisters, redness or swelling when feeling is reduced.' },
+				{ icon: 'search', visual: 'steps', value: 'Every day', label: 'Foot checks', text: 'Check your feet every day for cuts, blisters, redness or swelling when feeling is reduced.' },
 			],
 		},
 		{

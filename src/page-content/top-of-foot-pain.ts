@@ -150,7 +150,7 @@ const page: DesignedPage = {
 			h2: 'Pain on top of the foot: facts worth knowing before you book',
 			intro: 'Pain on top of the foot has three published facts worth knowing before an appointment, and your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'clock', visual: 'steps', value: '2 weeks', label: 'Home care window', text: 'Seeing a GP if the pain has not improved after two weeks of treating it at home.' },
+				{ icon: 'clock', visual: 'steps', value: '2 weeks', label: 'Home care window', text: 'See a GP if the pain has not improved after two weeks of treating it at home.' },
 				{ icon: 'heat', visual: 'range', range: { from: 0, to: 20, max: 60, unit: ' min' }, value: '20 minutes', label: 'Ice, then rest', text: 'An ice pack for up to 20 minutes every 2 to 3 hours, wrapped so it does not touch skin.' },
 				{ icon: 'bone', visual: 'check', value: 'Navicular', label: 'Stress fracture', text: 'A navicular stress fracture causes pain near the ankle, more often in athletes.' },
 			],

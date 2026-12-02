@@ -165,7 +165,7 @@ const page: DesignedPage = {
 			h2: 'Heel pain facts worth knowing before you book',
 			intro: 'Three published figures help you decide when to get heel pain checked: 2 weeks, 1 in 10 and ages 8 to 16. Your own situation depends on the cause, your load and your footwear.',
 			tiles: [
-				{ icon: 'calendar', visual: 'check', value: '2 weeks', label: 'When to get it checked', text: 'Seeing a GP if heel pain has not improved after treating it at home for 2 weeks.' },
+				{ icon: 'calendar', visual: 'check', value: '2 weeks', label: 'When to get it checked', text: 'See a GP if heel pain has not improved after treating it at home for 2 weeks.' },
 				{ icon: 'bone', visual: 'range', range: { from: 0, to: 10, max: 100, unit: '%' }, value: 'About 1 in 10', label: 'Spurs without pain', text: 'About 1 in 10 Australians have heel spurs without symptoms, so a spur on a scan may not be your cause.' },
 				{ icon: 'child', visual: 'steps', value: 'Ages 8 to 16', label: 'Sever’s disease', text: 'Sever’s disease is the most common cause of heel pain in children aged 8 to 16.' },
 			],

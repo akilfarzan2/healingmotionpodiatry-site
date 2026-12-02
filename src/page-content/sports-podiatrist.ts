@@ -152,7 +152,7 @@ const page: DesignedPage = {
 			intro: 'These three published points explain why an assessment comes first. Your own plan depends on your assessment.',
 			tiles: [
 				{ icon: 'sport', visual: 'steps', value: 'Overuse or impact', label: 'Why they happen', text: 'Sports injuries are commonly caused by overuse, direct impact, or force greater than the body part can withstand.' },
-				{ icon: 'clock', visual: 'range', range: { from: 48, to: 72, max: 96, unit: 'hours' }, value: '48 to 72 hours', label: 'First-aid rest', text: 'For sprains, strains and joint injuries, rest for 48 to 72 hours and seeing a doctor as soon as possible.' },
+				{ icon: 'clock', visual: 'range', range: { from: 48, to: 72, max: 96, unit: 'hours' }, value: '48 to 72 hours', label: 'First-aid rest', text: 'For sprains, strains and joint injuries, rest for 48 to 72 hours and see a doctor as soon as possible.' },
 				{ icon: 'search', visual: 'check', value: 'Previous injury', label: 'Biggest risk', text: 'A previous injury is the biggest single risk factor for soft tissue injury, so your history matters.' },
 			],
 		},

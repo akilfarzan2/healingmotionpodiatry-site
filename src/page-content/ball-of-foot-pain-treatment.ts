@@ -152,7 +152,7 @@ const page: DesignedPage = {
 			intro: 'Three published facts show why the cause of ball of foot pain matters more than the label, and your own plan depends on your assessment.',
 			tiles: [
 				{ icon: 'people', visual: 'range', range: { from: 0, to: 80, max: 100, unit: '%' }, value: 'Around 80%', label: 'Of people', text: 'Metatarsalgia affects around 80% of the population at some point in life.' },
-				{ icon: 'clock', visual: 'steps', value: 'Two weeks', label: 'Self-care window', text: 'Seeing a provider if metatarsalgia has not improved after two weeks of home treatment.' },
+				{ icon: 'clock', visual: 'steps', value: 'Two weeks', label: 'Self-care window', text: 'See a provider if metatarsalgia has not improved after two weeks of home treatment.' },
 				{ icon: 'insole', visual: 'check', value: '9 trials', label: 'Orthoses review', text: 'A 2018 review of 487 participants found custom-made orthoses reduced forefoot pain most in most studies.' },
 			],
 		},

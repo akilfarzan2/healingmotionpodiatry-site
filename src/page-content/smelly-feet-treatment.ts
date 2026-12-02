@@ -150,7 +150,7 @@ const page: DesignedPage = {
 			tiles: [
 				{ icon: 'drop', visual: 'check', value: 'Isovaleric acid', label: 'Source of the smell', text: 'A 2006 study found foot odour is derived from isovaleric acid made by skin bacteria breaking down sweat.' },
 				{ icon: 'people', visual: 'range', range: { from: 1, to: 3, max: 100, unit: '%' }, value: '1 to 3%', label: 'Primary hyperhidrosis', text: 'Primary hyperhidrosis is reported to affect 1 to 3% of the US population.' },
-				{ icon: 'shield', visual: 'steps', value: 'Twice a day', label: 'Sock changes', text: 'Changing absorbent socks at least twice a day if possible.' },
+				{ icon: 'shield', visual: 'steps', value: 'Twice a day', label: 'Sock changes', text: 'Change absorbent socks at least twice a day if possible.' },
 			],
 		},
 		{
