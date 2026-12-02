@@ -450,3 +450,28 @@ svg.hmp-svgicon { fill: currentColor; stroke: none; }
 	.ds-mobile-menu:not([hidden]) > *:nth-child(5) { animation-delay: .26s; }
 	.ds-mobile-menu:not([hidden]) > *:nth-child(n+6) { animation-delay: .3s; }
 }
+
+/* Collapsibles: premium open animation (menus + mobile groups). Reduced-motion safe. */
+@keyframes hmp-reveal { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
+@keyframes hmp-reveal-item { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: no-preference) {
+	.hmp-mobile-group { interpolate-size: allow-keywords; }
+	.hmp-mobile-group::details-content { block-size: 0; overflow: hidden; transition: block-size .38s var(--hmp-ease, cubic-bezier(.22,1,.36,1)), content-visibility .38s allow-discrete; }
+	.hmp-mobile-group[open]::details-content { block-size: auto; }
+	.hmp-mobile-group[open] .hmp-mobile-sub { animation: hmp-reveal .38s var(--hmp-ease, cubic-bezier(.22,1,.36,1)) both; }
+	.hmp-mobile-group[open] .hmp-mobile-sub li { animation: hmp-reveal-item .42s var(--hmp-ease, cubic-bezier(.22,1,.36,1)) both; }
+	.hmp-mobile-group[open] .hmp-mobile-sub li:nth-child(1) { animation-delay: .04s; }
+	.hmp-mobile-group[open] .hmp-mobile-sub li:nth-child(2) { animation-delay: .08s; }
+	.hmp-mobile-group[open] .hmp-mobile-sub li:nth-child(3) { animation-delay: .12s; }
+	.hmp-mobile-group[open] .hmp-mobile-sub li:nth-child(4) { animation-delay: .16s; }
+	.hmp-mobile-group[open] .hmp-mobile-sub li:nth-child(5) { animation-delay: .2s; }
+	.hmp-mobile-group[open] .hmp-mobile-sub li:nth-child(n+6) { animation-delay: .24s; }
+	.hmp-mobile-group > summary svg { transition: transform .3s var(--hmp-ease, ease-out); }
+	.hmp-mobile-group[open] > summary svg { transform: rotate(180deg); }
+	.hmp-menu[open] > .hmp-menu__panel { animation: hmp-reveal .3s var(--hmp-ease, cubic-bezier(.22,1,.36,1)) both; transform-origin: top center; }
+	.hmp-menu[open] .hmp-menu__panel li { animation: hmp-reveal-item .4s var(--hmp-ease, cubic-bezier(.22,1,.36,1)) both; }
+	.hmp-menu[open] .hmp-menu__panel li:nth-child(2) { animation-delay: .04s; }
+	.hmp-menu[open] .hmp-menu__panel li:nth-child(3) { animation-delay: .08s; }
+	.hmp-menu[open] .hmp-menu__panel li:nth-child(4) { animation-delay: .12s; }
+	.hmp-menu[open] .hmp-menu__panel li:nth-child(n+5) { animation-delay: .16s; }
+}

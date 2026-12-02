@@ -332,3 +332,5 @@
   .ds-header--wide-nav .ds-header__nav { gap: 24px; }
   .ds-header--wide-nav .ds-header__left { gap: 28px; }
 }
+.ds-footer__bottom p { margin: 0; }
+.ds-footer__credit { margin-top: 8px !important; font-size: 14px; line-height: 20px; opacity: .72; }

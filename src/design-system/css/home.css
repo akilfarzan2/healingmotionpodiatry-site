@@ -32,17 +32,17 @@
 }
 .hh__float strong { display: block; font-size: 16px; color: var(--ds-heading); }
 .hh__float--hours { top: 56px; left: -28px; }
-.hh__float--ref { top: 190px; right: -18px; animation-delay: -2.4s; }
-.hh__float--bill { top: 330px; left: -28px; animation-delay: -4.2s; }
+.hh__float--ref { top: 236px; right: -34px; animation-delay: -2.4s; }
+.hh__float--bill { top: auto; bottom: 64px; left: -34px; animation-delay: -4.2s; }
 @keyframes hh-float { 0%, 100% { transform: translate3d(0, 0, 0); } 50% { transform: translate3d(0, -10px, 0); } }
-@media (max-width: 1199px) { .hh__stage { width: min(632px, 100%); margin-inline: auto; } .hh__float--hours { left: 8px; } .hh__float--ref { right: 8px; } .hh__float--bill { left: 8px; } }
+@media (max-width: 1199px) { .hh__stage { width: min(632px, 100%); margin-inline: auto; } .hh__float--hours { left: 8px; } .hh__float--ref { right: -10px; } .hh__float--bill { left: -10px; } }
 @media (max-width: 809px) {
 	.hh__float { font-size: 12px; padding: 6px 14px 6px 6px; }
 	.hh__float strong { font-size: 13px; }
 	.hh__float .hmp-chip__icon { width: 28px; height: 28px; }
 	.hh__float--hours { top: 14px; }
-	.hh__float--ref { top: 178px; }
-	.hh__float--bill { top: 244px; font-size: 11.5px; }
+	.hh__float--ref { top: 214px; right: -12px; }
+	.hh__float--bill { top: auto; bottom: 52px; left: -12px; font-size: 11.5px; }
 	.hh__float--bill strong { font-size: 14px; }
 }
 
