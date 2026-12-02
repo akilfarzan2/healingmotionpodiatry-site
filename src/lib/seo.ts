@@ -16,6 +16,14 @@ export function isIndexingAllowed(flag: string | undefined): boolean {
 	return flag === 'true';
 }
 
+// Indexing is on for production deploys (Vercel production, Netlify production context) and off for previews and local builds.
+// PUBLIC_ALLOW_INDEXING overrides either way ("true" or "false"). Read at build time, in node.
+export function indexingFlag(): string | undefined {
+	const set = process.env.PUBLIC_ALLOW_INDEXING || import.meta.env.PUBLIC_ALLOW_INDEXING;
+	if (set) return set;
+	return process.env.VERCEL_ENV === 'production' || process.env.CONTEXT === 'production' ? 'true' : undefined;
+}
+
 // Crawlers that read the web for AI answers. Allowed once indexing is on (playbook section 8).
 export const AI_CRAWLERS = [
 	'GPTBot',

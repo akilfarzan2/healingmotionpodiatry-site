@@ -14,6 +14,7 @@ async function getAdapter() {
 
 const SITE = process.env.SITE_URL || 'https://www.healingmotionpodiatry.com';
 
+
 // `tinacms build -c "astro build"` starts Astro with NODE_ENV=development, which would publish drafts.
 // A build is always a production build.
 if (process.argv.includes('build')) process.env.NODE_ENV = 'production';
