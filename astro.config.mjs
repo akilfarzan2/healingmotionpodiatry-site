@@ -6,9 +6,9 @@ import tina from '@tinacms/astro/integration';
 import { tinaAdminDevRedirect } from '@tinacms/astro/vite';
 import tailwindcss from '@tailwindcss/vite';
 
-// Every content page prerenders to static HTML. The only on-demand route is the visual-editing endpoint (/tina-island).
+// Every content page prerenders to static HTML in dist/client. The only on-demand route is the visual-editing endpoint (/tina-island).
+// One adapter for every host: Vercel and Netlify both publish dist/client as a static site (see vercel.json and netlify.toml).
 async function getAdapter() {
-	if (process.env.VERCEL) return (await import('@astrojs/vercel')).default();
 	return (await import('@astrojs/node')).default({ mode: 'standalone' });
 }
 

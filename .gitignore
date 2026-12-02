@@ -15,3 +15,5 @@ coverage/
 build-*.txt
 vercel-build.txt
 serve.log
+build-vercel.txt
+serve.log

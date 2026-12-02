@@ -1,0 +1,107 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist/client",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/services/custom-orthotics",
+      "destination": "/custom-orthotics",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/diabetic-foot-care",
+      "destination": "/diabetic-foot-check",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/heel-pain",
+      "destination": "/heel-pain-treatment",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/ingrown-toenails",
+      "destination": "/ingrown-toenail-treatment",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/sports-injuries",
+      "destination": "/sports-podiatrist",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/general-podiatry",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-to-treat-ingrown-toenail-at-home",
+      "destination": "/ingrown-toenail-treatment",
+      "statusCode": 301
+    },
+    {
+      "source": "/podiatrist-craigieburn",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/craigieburn",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/roxburgh-park",
+      "destination": "/podiatrist-roxburgh-park",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/mickleham",
+      "destination": "/podiatrist-mickleham",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/greenvale",
+      "destination": "/podiatrist-greenvale",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas",
+      "destination": "/site-map",
+      "statusCode": 301
+    },
+    {
+      "source": "/services",
+      "destination": "/site-map",
+      "statusCode": 301
+    },
+    {
+      "source": "/treatments",
+      "destination": "/site-map",
+      "statusCode": 301
+    },
+    {
+      "source": "/conditions",
+      "destination": "/site-map",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog",
+      "destination": "/",
+      "statusCode": 301
+    }
+  ],
+  "headers": [
+    {
+      "source": "/_astro/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}
