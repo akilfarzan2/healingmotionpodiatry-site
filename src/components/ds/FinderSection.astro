@@ -45,13 +45,14 @@ const num = (i: number) => String(i + 1).padStart(2, '0');
 				<ul class="hg__grid">
 					{g.cards.map((c, i) => (
 						<li>
-							<a class="hg__card hmp-spot" href={c.href}>
+							<a class={`hg__card hmp-spot${c.cover ? ' hg__card--cover' : ''}`} href={c.href}>
 								<span class="hg__num">{num(i)}</span>
 								{c.photo && <img class="hg__photo" src={c.photo} alt={c.photoAlt ?? ''} width="800" height="563" loading="lazy" decoding="async" />}
 									{c.art && <img class="hg__art" src={c.art} alt="" width="360" height="440" loading="lazy" decoding="async" />}
-								<span class="hg__name">{c.title}</span>
+								{c.cover && <span class="hg__shade" aria-hidden="true"></span>}
+									<span class="hg__name">{c.title}</span>
 								<span class="hg__desc">{c.text}</span>
-								{c.photo && <span class="hg__tag">Read the page</span>}
+								{c.photo && !c.cover && <span class="hg__tag">Read the page</span>}
 								<span class="hg__go"><DsIcon name="arrow" class="ds-icon ds-icon--16" /></span>
 							</a>
 						</li>

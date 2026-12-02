@@ -334,3 +334,14 @@
 	.hh__float strong { font-size: 14px; }
 	.hh__float--bill { font-size: 12px; }
 }
+
+/* ---------- Finder: full-image cover card (travel-card look): photo fills the card, text on a dark gradient, link slides in on hover ---------- */
+.hg--articles .hg__card--cover { position: relative; justify-content: flex-end; gap: 10px; min-height: 400px; padding: 28px; border: 0; background: #13182F; isolation: isolate; box-shadow: 0 18px 40px -22px rgba(19,24,47,.55); transition: transform .35s var(--hmp-ease), box-shadow .35s var(--hmp-ease); }
+.hg--articles .hg__card--cover:hover, .hg--articles .hg__card--cover:focus-visible { transform: translateY(-8px); box-shadow: 0 34px 60px -26px rgba(19,24,47,.65); }
+.hg--articles .hg__card--cover .hg__photo { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; aspect-ratio: auto; margin: 0; object-fit: cover; transition: transform .6s var(--hmp-ease); }
+.hg--articles .hg__card--cover .hg__shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgba(10,14,32,.94) 0%, rgba(10,14,32,.82) 34%, rgba(10,14,32,.45) 58%, rgba(10,14,32,0) 85%); pointer-events: none; }
+.hg--articles .hg__card--cover:hover .hg__photo { transform: scale(1.08); }
+.hg--articles .hg__card--cover .hg__name, .hg--articles .hg__card--cover .hg__desc { text-shadow: 0 1px 12px rgba(10,14,32,.5); }
+.hg--articles .hg__card--cover .hg__name { margin-inline: 0; font-size: 30px; line-height: 1.15; color: #fff; }
+.hg--articles .hg__card--cover .hg__desc { flex: none; margin-inline: 0; font-size: 15.5px; color: rgba(255,255,255,.92); }
+@media (max-width: 809px) { .hg--articles .hg__card--cover { min-height: 400px; padding: 24px; } .hg--articles .hg__card--cover .hg__name { font-size: 28px; } }

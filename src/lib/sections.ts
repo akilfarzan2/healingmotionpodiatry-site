@@ -198,7 +198,7 @@ export interface FinderSection {
 		/** Heading and short list of what the visitor might notice (real text, always visible). */
 		signsTitle: string;
 		signs: string[];
-		cards: Array<{ title: string; text: string; icon: IconName; href: string; art?: string; photo?: string; photoAlt?: string }>;
+		cards: Array<{ title: string; text: string; icon: IconName; href: string; art?: string; photo?: string; photoAlt?: string; cover?: boolean }>;
 	}>;
 }
 
