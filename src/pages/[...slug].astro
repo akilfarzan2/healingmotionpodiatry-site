@@ -95,7 +95,7 @@ const ds = designed
 				hours: b?.hoursText ?? '',
 			},
 			booking: { url: config?.booking?.url ?? '#', popup: config?.booking?.popup ?? true },
-			practitioner: { name: p?.name ?? '', role: [p?.jobTitle, p?.qualification].filter(Boolean).join(', '), ahpra: p?.ahpraNumber || undefined },
+			practitioner: { name: p?.name ?? '', role: 'Head Podiatrist', ahpra: p?.ahpraNumber || undefined },
 		}
 	: null;
 ---
