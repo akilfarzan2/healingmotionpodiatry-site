@@ -16,21 +16,12 @@ const page: DesignedPage = {
 			artAlt: 'Podiatrist in Craigieburn: podiatrist treating a patient\'s foot in the clinic',
 			chips: [
 				{ icon: 'check', text: 'Bulk billed consultations with a valid care plan' },
+				{ icon: 'people', text: 'NDIS friendly' },
 				{ icon: 'pin', text: '70 Central Park Avenue, Craigieburn' },
 			],
 			ctas: [
 				{ label: 'Book online', kind: 'book' },
 				{ label: '', kind: 'call' },
-			],
-		},
-		{
-			type: 'trust',
-			items: [
-				{ icon: 'check', title: 'Bulk billed', text: 'Consultations with a valid care plan' },
-				{ icon: 'people', title: 'NDIS friendly', text: 'Podiatry for NDIS participants' },
-				{ icon: 'card', title: 'No referral needed', text: 'Book online directly' },
-				{ icon: 'calendar', title: 'Monday to Saturday', text: 'Appointments 9am to 5pm' },
-				{ icon: 'doctor', title: 'Bachelor of Podiatry', text: 'Husein Al Zurifi, University of South Australia' },
 			],
 		},
 		{

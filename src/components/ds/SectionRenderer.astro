@@ -14,7 +14,6 @@ import ProfileSection from './ProfileSection.astro';
 import ProseSection from './ProseSection.astro';
 import FaqSection from './FaqSection.astro';
 import HomeHero from './HomeHero.astro';
-import TrustSection from './TrustSection.astro';
 import FinderSection from './FinderSection.astro';
 import TreatmentsSection from './TreatmentsSection.astro';
 import LocationSection from './LocationSection.astro';
@@ -39,8 +38,6 @@ const cta = { bookUrl: booking.url, popup: booking.popup, phone: business.phone,
 	switch (section.type) {
 		case 'homehero':
 			return <HomeHero section={section} h1={h1} capsule={capsule} {...cta} practitioner={practitioner} address={business.address} />;
-		case 'trust':
-			return <TrustSection section={section} />;
 		case 'finder':
 			return <FinderSection section={section} />;
 		case 'treatments':

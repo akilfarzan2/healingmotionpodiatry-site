@@ -179,12 +179,6 @@ export interface HomeHeroSection {
 	ctas: Cta[];
 }
 
-/** Home page trust strip: a row of short badges right under the hero. Only facts the practitioner has confirmed. */
-export interface TrustSection {
-	type: 'trust';
-	items: Array<{ icon: IconName; title: string; text: string }>;
-}
-
 export type GroupTint = 'blue' | 'teal' | 'violet' | 'green' | 'amber' | 'rose' | 'magenta' | 'slate';
 
 /** Home page finder: one H2, then one same-shaped coloured panel per group of problems, each card linking to a page. */
@@ -243,7 +237,6 @@ export interface SiteMapSection {
 export type Section =
 	| SiteMapSection
 	| HomeHeroSection
-	| TrustSection
 	| FinderSection
 	| TreatmentsSection
 	| LocationSection
