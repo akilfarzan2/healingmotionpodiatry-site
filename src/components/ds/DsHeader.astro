@@ -79,6 +79,7 @@ import DsIcon from './DsIcon.astro';
 		<a class="hmp-mobile-link" href="/about">About</a>
 		<a class="hmp-mobile-link" href="/contact">Contact</a>
 		<hr class="ds-divider" />
+		<a class="ds-btn ds-btn--sm ds-btn--block ds-btn--outline hmp-mobile-call" href={`tel:${phoneHref}`} data-call><DsIcon name="phone" class="ds-icon ds-icon--16" />{phone}</a>
 		<a class="ds-btn ds-btn--sm ds-btn--block" href={bookUrl} data-book data-hotdoc-widget={popup ? 'lightbox' : undefined}><DsIcon name="calendar" class="ds-icon ds-icon--16" />Book online</a>
 	</nav>
 </header>

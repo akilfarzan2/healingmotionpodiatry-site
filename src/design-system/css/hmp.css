@@ -475,3 +475,10 @@ svg.hmp-svgicon { fill: currentColor; stroke: none; }
 	.hmp-menu[open] .hmp-menu__panel li:nth-child(4) { animation-delay: .12s; }
 	.hmp-menu[open] .hmp-menu__panel li:nth-child(n+5) { animation-delay: .16s; }
 }
+
+/* Phone: the number lives in the burger menu, above Book online, instead of the header bar. */
+.hmp-mobile-call { display: none; }
+@media (max-width: 809px) {
+	.ds-header .hmp-actions { display: none; }
+	.ds-mobile-menu .hmp-mobile-call { display: inline-flex; margin-bottom: 12px; }
+}
