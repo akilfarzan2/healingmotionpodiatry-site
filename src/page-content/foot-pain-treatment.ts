@@ -37,8 +37,8 @@ const page: DesignedPage = {
 			eyebrow: 'What we do',
 			h2: 'What does a podiatrist do for foot pain?',
 			paragraphs: [
-				'A podiatrist for foot pain finds the cause of the pain first, then treats it, which Cleveland Clinic says is the right order. A population study in north-west Adelaide found 17.4% of 3,206 adults had pain, aching or stiffness in a foot on most days.',
-				'Better Health Channel says podiatrists assess foot and leg movement, along with technique, surfaces and footwear, when diagnosing the cause and prescribing treatment. Podiatry Australia adds that no single treatment works for everyone, which is why a podiatrist tailors the plan to your foot.',
+				'A podiatrist for foot pain finds the cause of the pain first, then treats it, which is the right order. A population study in north-west Adelaide found 17.4% of 3,206 adults had pain, aching or stiffness in a foot on most days.',
+				'Podiatrists assess foot and leg movement, along with technique, surfaces and footwear, when diagnosing the cause and prescribing treatment. No single treatment works for everyone, which is why a podiatrist tailors the plan to your foot.',
 				'A podiatrist for foot pain examines the foot, ankle and walking pattern, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
 			aside: {
@@ -113,7 +113,7 @@ const page: DesignedPage = {
 				{ label: 'Medicare', left: 'Rebate with a GP care plan', right: 'Rebate for the consultation' },
 				{ label: 'Imaging', left: 'Refers when it changes the plan', right: 'Orders scans and tests' },
 			],
-			note: 'General information only. Healthdirect says you do not need a referral to see a podiatrist, and to ask a doctor for one if you have a chronic condition, as you may be able to claim some costs.',
+			note: 'General information only. You do not need a referral to see a podiatrist, and to ask a doctor for one if you have a chronic condition, as you may be able to claim some costs.',
 		},
 		{
 			type: 'panels',
@@ -155,7 +155,7 @@ const page: DesignedPage = {
 			intro: 'Foot pain facts worth knowing before you book show how common it is and what podiatry care can do, and your own plan depends on your assessment.',
 			tiles: [
 				{ icon: 'people', visual: 'range', range: { from: 0, to: 17, max: 100, unit: '%' }, value: '17.4%', label: 'Of adults', text: 'A north-west Adelaide study of 3,206 adults found 17.4% had foot pain, aching or stiffness on most days.' },
-				{ icon: 'heel', visual: 'steps', value: 'About 10%', label: 'Of running injuries', text: 'Better Health Channel says plantar fasciitis accounts for about 10 per cent of running injuries.' },
+				{ icon: 'heel', visual: 'steps', value: 'About 10%', label: 'Of running injuries', text: 'Plantar fasciitis accounts for about 10 per cent of running injuries.' },
 				{ icon: 'shield', visual: 'check', value: '36% fewer', label: 'Falls in a trial', text: 'In a Melbourne trial of 305 older people with disabling foot pain, a podiatry programme cut the fall rate by 36%.' },
 			],
 		},
@@ -170,7 +170,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and orthotics, and how much of the yearly limit remains. Funds differ on cover and caps.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether foot care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

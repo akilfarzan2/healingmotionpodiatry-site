@@ -32,8 +32,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What are flat feet in children?',
 			paragraphs: [
-				'Flat feet in children means the arch on the inside of the foot is low or not yet visible. The Royal Children\'s Hospital says most children under age three have flat feet, and that most develop an arch by age six. Healthdirect says it is normal for babies and young children to have flat feet.',
-				'Most flat feet in children are flexible and painless and need no treatment. Healthdirect lists pain or tiredness in the feet, legs or ankles, uneven shoe wear on the inside heel and tripping or falling more than other children as signs worth checking.',
+				'Flat feet in children means the arch on the inside of the foot is low or not yet visible. Most children under age three have flat feet, and most develop an arch by age six. It is normal for babies and young children to have flat feet.',
+				'Most flat feet in children are flexible and painless and need no treatment. Pain or tiredness in the feet, legs or ankles, uneven shoe wear on the inside heel and tripping or falling more than other children are signs worth checking.',
 				'A podiatrist examines the child\'s arches, ankles and walking pattern, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
 			aside: {
@@ -55,7 +55,7 @@ const page: DesignedPage = {
 			h2: 'What helps flat feet in children?',
 			intro: 'Flat feet in children usually need watching and not treating, and care is offered when there is pain or tiredness, through footwear, activity and, where it will help, insoles and exercises.',
 			cards: [
-				{ icon: 'clock', title: 'Watch and wait', text: 'Painless flexible flat feet require no treatment, according to the Royal Children\'s Hospital.' },
+				{ icon: 'clock', title: 'Watch and wait', text: 'Painless flexible flat feet require no treatment.' },
 				{ icon: 'shoe', title: 'Comfortable footwear', text: 'Supportive, well-fitted shoes, and some barefoot time at home, suit growing feet.' },
 				{ icon: 'prints', title: 'Exercises and activity', text: 'Active play and simple foot and calf exercises build strength.' },
 				{ icon: 'insole', title: 'Insoles for pain', text: 'Considered for pain or tiredness, with honest advice on what they can and cannot do.', href: '/custom-orthotics' },
@@ -79,7 +79,7 @@ const page: DesignedPage = {
 				{ label: 'Care', left: 'Watch, sometimes support', right: 'Imaging and specialist' },
 				{ label: 'Referral', left: 'Not needed to book', right: 'Referral usually needed' },
 			],
-			note: 'General information only. The Royal Children\'s Hospital says that if the arch corrects when the child stands on tiptoes, the foot is flexible and requires no treatment, and that imaging is only for a rigid flatfoot.',
+			note: 'General information only. If the arch corrects when the child stands on tiptoes, the foot is flexible and requires no treatment, and imaging is only for a rigid flatfoot.',
 		},
 		{
 			type: 'band',
@@ -148,9 +148,9 @@ const page: DesignedPage = {
 			h2: 'Flat feet in children facts worth knowing before you book',
 			intro: 'Flat feet in children facts worth knowing before you book show how common flat feet are in children and what the evidence says, and your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'foot', visual: 'check', value: 'Most under three', label: 'Have flat feet', text: 'The Royal Children\'s Hospital says most children under age three have flat feet.' },
-				{ icon: 'arch', visual: 'steps', value: 'By age six', label: 'Arch develops', text: 'The Royal Children\'s Hospital says most children develop an arch by age six.' },
-				{ icon: 'insole', visual: 'check', value: 'Not recommended', label: 'Orthotics to form an arch', text: 'The Royal Children\'s Hospital says orthotics do not help form an arch and are not recommended.' },
+				{ icon: 'foot', visual: 'check', value: 'Most under three', label: 'Have flat feet', text: 'Most children under age three have flat feet.' },
+				{ icon: 'arch', visual: 'steps', value: 'By age six', label: 'Arch develops', text: 'Most children develop an arch by age six.' },
+				{ icon: 'insole', visual: 'check', value: 'Not recommended', label: 'Orthotics to form an arch', text: 'Orthotics do not help form an arch and are not recommended.' },
 			],
 		},
 		{
@@ -164,7 +164,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and insoles, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether flat feet care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

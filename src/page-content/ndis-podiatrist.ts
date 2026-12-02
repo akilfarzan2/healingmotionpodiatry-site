@@ -47,11 +47,11 @@ const page: DesignedPage = {
 			guides: {
 				title: 'General price guides',
 				items: [
-					{ value: '$188.99', label: 'Hourly price limit', text: 'The NDIS podiatry hourly rate for 2026 to 2027, as reported by Podiatry Australia. It is a limit, not a fee list.', range: { from: 0, to: 189, max: 250 } },
-					{ value: '8 to 12', label: 'Sessions a year', text: 'Podiatry Australia says plans commonly include 8 to 12 hourly podiatry sessions a year, depending on need.', range: { from: 8, to: 12, max: 24 } },
+					{ value: '$188.99', label: 'Hourly price limit', text: 'The NDIS podiatry hourly rate for 2026 to 2027. It is a limit, not a fee list.', range: { from: 0, to: 189, max: 250 } },
+					{ value: '8 to 12', label: 'Sessions a year', text: 'Plans commonly include 8 to 12 hourly podiatry sessions a year, depending on need.', range: { from: 8, to: 12, max: 24 } },
 				],
 			},
-			note: 'General guides only, not a quote. Fees are confirmed when you book. Sources, read November 2026: Podiatry Australia, NDIS website, Medicare Benefits Schedule.',
+			note: 'General guides only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'compare',
@@ -69,7 +69,7 @@ const page: DesignedPage = {
 				{ label: 'Devices', left: 'May be funded under other support lines', right: 'Not covered, only the consultation' },
 				{ label: 'Referral', left: 'Not needed to book', right: 'GP plan needed to claim' },
 			],
-			note: 'General information only. Healthdirect says no referral is needed to see a podiatrist. The MBS rebate applies to consultations under a GP chronic condition management plan, item 10962.',
+			note: 'General information only. No referral is needed to see a podiatrist. The MBS rebate applies to consultations under a GP chronic condition management plan, item 10962.',
 		},
 		{
 			type: 'steps',
@@ -123,8 +123,8 @@ const page: DesignedPage = {
 			h2: 'NDIS podiatry facts worth knowing before you book',
 			intro: 'NDIS podiatry facts worth knowing before you book show how podiatry sits within the NDIS, and your own plan decides what you can use. These facts help you ask the right questions.',
 			tiles: [
-				{ icon: 'people', visual: 'range', range: { from: 0, to: 42, max: 100, unit: '%' }, value: 'About 42%', label: 'Of podiatrists', text: 'Podiatry Australia says 2,671 of over 6,000 podiatrists in Australia deliver NDIS therapy supports.' },
-				{ icon: 'calendar', visual: 'steps', value: '8 to 12', label: 'Sessions a year', text: 'Podiatry Australia says plans commonly include 8 to 12 hourly podiatry supports a year, depending on need.' },
+				{ icon: 'people', visual: 'range', range: { from: 0, to: 42, max: 100, unit: '%' }, value: 'About 42%', label: 'Of podiatrists', text: '2,671 of over 6,000 podiatrists in Australia deliver NDIS therapy supports.' },
+				{ icon: 'calendar', visual: 'steps', value: '8 to 12', label: 'Sessions a year', text: 'Plans commonly include 8 to 12 hourly podiatry supports a year, depending on need.' },
 				{ icon: 'shield', visual: 'check', value: 'Reforms in stages', label: 'NDIS changes', text: 'A law passed on 19 August 2026 changes eligibility and planning in stages, so check your own plan at each review.' },
 			],
 		},

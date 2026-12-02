@@ -38,7 +38,7 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is a bunion?',
 			paragraphs: [
-				'A bunion, also called hallux valgus, is a bony lump that forms at the joint where the big toe meets the foot. Healthdirect says it forms when the big toe leans towards the other toes, so the joint sticks out over time, and that bunions are most common among females over 45.',
+				'A bunion, also called hallux valgus, is a bony lump that forms at the joint where the big toe meets the foot. It forms when the big toe leans towards the other toes, so the joint sticks out over time, and bunions are most common among females over 45.',
 				'Over time a bunion can cause pain and stiffness in shoes, pain when you walk, redness and inflammation over the joint, and hard, thick skin on top of it. The cause is not fully known, and a 2010 review lists environmental, genetic and anatomical factors.',
 				'A podiatrist examines the big toe joint, foot and walking pattern, reviews your shoes, and refers for imaging or a surgical opinion when that is the right question.',
 			],
@@ -61,7 +61,7 @@ const page: DesignedPage = {
 			h2: 'What helps a bunion without surgery?',
 			intro: 'Bunion treatment without surgery eases pain and pressure through footwear, padding, spacers and orthotics, and it does not change the bone, so the goal is comfort and function.',
 			cards: [
-				{ icon: 'shoe', title: 'Roomy footwear', text: 'The Australian Journal of General Practice recommends a wide, deep toe box and a low heel.' },
+				{ icon: 'shoe', title: 'Roomy footwear', text: 'A wide, deep toe box and a low heel are recommended.' },
 				{ icon: 'scissors', title: 'Shoe stretching', text: 'A podiatrist can stretch or modify shoes so you can wear the style you want.' },
 				{ icon: 'heart', title: 'Padding', text: 'Cushioning over the lump may give symptom relief, as the same article notes.' },
 				{ icon: 'insole', title: 'Orthotics', text: 'There is some evidence for orthotics easing pain in some people, though the research is limited.', href: '/custom-orthotics' },
@@ -154,8 +154,8 @@ const page: DesignedPage = {
 			h2: 'Bunion facts worth knowing before you book',
 			intro: 'Bunion facts worth knowing before you book show who gets them and what care can and cannot do, and your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'people', visual: 'check', value: 'Over 45', label: 'Most common in females', text: 'Healthdirect says bunions are most common among females over 45 years of age.' },
-				{ icon: 'shoe', visual: 'steps', value: 'Wide and deep', label: 'Toe box', text: 'The Australian Journal of General Practice recommends footwear with a wide, deep toe box and a low heel.' },
+				{ icon: 'people', visual: 'check', value: 'Over 45', label: 'Most common in females', text: 'Bunions are most common among females over 45 years of age.' },
+				{ icon: 'shoe', visual: 'steps', value: 'Wide and deep', label: 'Toe box', text: 'Footwear with a wide, deep toe box and a low heel is recommended.' },
 				{ icon: 'cross', visual: 'check', value: 'Not reversed', label: 'Conservative care', text: 'A 2010 review says conservative care relieves symptoms but does not reverse hallux valgus.' },
 			],
 		},
@@ -170,7 +170,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and orthotics, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether bunion care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

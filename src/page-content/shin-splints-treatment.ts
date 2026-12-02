@@ -32,8 +32,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What are shin splints?',
 			paragraphs: [
-				'Shin splints are pain in the lower leg caused by repeated stress on the shin bone, or tibia. Healthdirect says they are also known as tibial stress syndrome and are common in athletes such as runners and dancers. Better Health Channel says the medical term is medial tibial stress syndrome.',
-				'OrthoInfo says the most common symptom is pain along the border of the shin bone, sometimes with mild swelling, which can be sharp or dull, occurs during and after exercise, and hurts when touched. Several other conditions cause shin pain, so an accurate diagnosis is important.',
+				'Shin splints are pain in the lower leg caused by repeated stress on the shin bone, or tibia. They are also known as tibial stress syndrome and are common in athletes such as runners and dancers. The medical term is medial tibial stress syndrome.',
+				'The most common symptom is pain along the border of the shin bone, sometimes with mild swelling, which can be sharp or dull, occurs during and after exercise, and hurts when touched. Several other conditions cause shin pain, so an accurate diagnosis is important.',
 				'A podiatrist examines the shins, feet and running or walking pattern, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
 			aside: {
@@ -55,7 +55,7 @@ const page: DesignedPage = {
 			h2: 'How are shin splints treated?',
 			intro: 'Shin splints treatment calms the pain and then fixes what overloaded the shin, through load management, footwear, orthotics and strengthening, and your podiatrist tailors it to your sport.',
 			cards: [
-				{ icon: 'clock', title: 'Load management', text: 'Rest from the painful activity, then a graded return, as Better Health Channel advises.' },
+				{ icon: 'clock', title: 'Load management', text: 'Rest from the painful activity, then a graded return.' },
 				{ icon: 'shoe', title: 'Footwear review', text: 'Worn-out or unsuitable shoes are a common contributor and are checked.' },
 				{ icon: 'insole', title: 'Orthotics', text: 'Where foot position adds to the load on the shin, orthotics may help.', href: '/custom-orthotics' },
 				{ icon: 'prints', title: 'Running assessment', text: 'How you run, land and load the leg is reviewed.', href: '/running-gait-analysis' },
@@ -79,7 +79,7 @@ const page: DesignedPage = {
 				{ label: 'Imaging', left: 'Usually not needed', right: 'May be needed to confirm' },
 				{ label: 'Care', left: 'Load management and podiatry', right: 'Rest from loading and medical advice' },
 			],
-			note: 'General information only. Sports Medicine Australia describes shin pain types including medial tibial stress syndrome and stress fracture, and OrthoInfo lists stress fractures among conditions that can cause shin pain.',
+			note: 'General information only. Shin pain types include medial tibial stress syndrome and stress fracture, and stress fractures are among conditions that can cause shin pain.',
 		},
 		{
 			type: 'band',
@@ -114,7 +114,7 @@ const page: DesignedPage = {
 			id: 'when-shin-splints-treatment-is-not-next',
 			eyebrow: 'Honest advice',
 			h2: 'When shin splints treatment is not the next step',
-			intro: 'It is not the next step when the shin pain is severe, follows an injury, or comes with swelling and warmth. NHS says to get help promptly in those cases.',
+			intro: 'It is not the next step when the shin pain is severe, follows an injury, or comes with swelling and warmth. Get help promptly in those cases.',
 			yes: {
 				title: 'Book a podiatry assessment when',
 				items: [
@@ -148,9 +148,9 @@ const page: DesignedPage = {
 			h2: 'Shin splints facts worth knowing before you book',
 			intro: 'Shin splints facts worth knowing before you book show who gets shin splints and what contributes, and your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'leg', visual: 'check', value: 'Runners and dancers', label: 'Common in athletes', text: 'Healthdirect says shin splints are common in athletes such as runners and dancers.' },
-				{ icon: 'prints', visual: 'steps', value: 'Too much, too soon', label: 'Main cause', text: 'NHS says you are more likely to get shin splints if you started exercising after not being active for some time.' },
-				{ icon: 'cross', visual: 'check', value: 'Other causes', label: 'To rule out', text: 'OrthoInfo lists stress fractures, tendinitis and chronic exertional compartment syndrome as other causes of shin pain.' },
+				{ icon: 'leg', visual: 'check', value: 'Runners and dancers', label: 'Common in athletes', text: 'Shin splints are common in athletes such as runners and dancers.' },
+				{ icon: 'prints', visual: 'steps', value: 'Too much, too soon', label: 'Main cause', text: 'You are more likely to get shin splints if you started exercising after not being active for some time.' },
+				{ icon: 'cross', visual: 'check', value: 'Other causes', label: 'To rule out', text: 'Stress fractures, tendinitis and chronic exertional compartment syndrome are other causes of shin pain.' },
 			],
 		},
 		{
@@ -164,7 +164,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and orthotics, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether shin pain care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

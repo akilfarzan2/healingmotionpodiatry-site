@@ -32,7 +32,7 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is a stress fracture in the foot?',
 			paragraphs: [
-				'A stress fracture is a small crack in a bone caused by repeated stress rather than one injury. Cleveland Clinic describes it as a small crack in one of your bones, and an NHS hospital patient leaflet says the most common stress fracture seen in an emergency department is in the foot.',
+				'A stress fracture is a small crack in a bone caused by repeated stress rather than one injury. It is a small crack in one of your bones, and the most common stress fracture seen in an emergency department is in the foot.',
 				'A 2014 review describes bone stress injury as a continuum that begins with a stress reaction and can progress to a stress fracture. The usual signs are pain that builds with activity, a tender spot on a bone and swelling. Diagnosis often needs imaging, so early assessment matters.',
 				'A podiatrist examines the foot, the painful bone and how you load it, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
@@ -148,7 +148,7 @@ const page: DesignedPage = {
 			h2: 'Stress fracture facts worth knowing before you book',
 			intro: 'Stress fracture facts worth knowing before you book show how stress fractures develop and what treatment involves, and your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'foot', visual: 'check', value: 'Most common', label: 'In the foot', text: 'An NHS hospital patient leaflet says the most common stress fracture seen in an emergency department is in the foot.' },
+				{ icon: 'foot', visual: 'check', value: 'Most common', label: 'In the foot', text: 'The most common stress fracture seen in an emergency department is in the foot.' },
 				{ icon: 'pulse', visual: 'steps', value: 'A continuum', label: 'Stress reaction to fracture', text: 'A 2014 review says bone stress injury begins as a stress reaction and can progress to a stress fracture.' },
 				{ icon: 'shield', visual: 'check', value: 'Usually successful', label: 'Non-operative care', text: 'A 1997 review says non-operative treatment of metatarsal stress fractures is usually successful.' },
 			],
@@ -164,7 +164,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and orthotics, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether stress fracture care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

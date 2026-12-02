@@ -32,8 +32,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What are flat feet?',
 			paragraphs: [
-				'Flat feet means the arch on the inside of the foot is lower than normal, and in some people it touches the ground. Healthdirect says this is also called fallen arches or pes planus, and that it is normal for babies and young children to have flat feet. Many flat feet cause no problems at all.',
-				'In some adults flat feet bring pain in the arch or along the inside of the ankle, tired feet, and swelling inside the ankle, as Mayo Clinic describes. Cleveland Clinic says flat feet can also cause ankle instability. A podiatrist assesses whether yours are causing your symptoms.',
+				'Flat feet means the arch on the inside of the foot is lower than normal, and in some people it touches the ground. This is also called fallen arches or pes planus, and it is normal for babies and young children to have flat feet. Many flat feet cause no problems at all.',
+				'In some adults flat feet bring pain in the arch or along the inside of the ankle, tired feet, and swelling inside the ankle. Flat feet can also cause ankle instability. A podiatrist assesses whether yours are causing your symptoms.',
 				'A podiatrist examines the arch, feet and walking pattern, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
 			aside: {
@@ -55,12 +55,12 @@ const page: DesignedPage = {
 			h2: 'What helps flat feet?',
 			intro: 'Flat feet treatment eases pain and supports the foot through footwear, insoles, exercises and activity advice, and it does not change the shape of the arch, so the goal is comfort and function.',
 			cards: [
-				{ icon: 'shoe', title: 'Supportive footwear', text: 'NHS says wide, comfortable shoes with a low heel suit most people.' },
+				{ icon: 'shoe', title: 'Supportive footwear', text: 'Wide, comfortable shoes with a low heel suit most people.' },
 				{ icon: 'insole', title: 'Insoles and orthotics', text: 'Supportive insoles ease strain on the arch and the ankle.', href: '/custom-orthotics' },
-				{ icon: 'prints', title: 'Stretches and exercises', text: 'NHS lists foot stretches and exercises to ease pain and stiffness.' },
+				{ icon: 'prints', title: 'Stretches and exercises', text: 'Foot stretches and exercises ease pain and stiffness.' },
 				{ icon: 'pulse', title: 'Tendon strengthening', text: 'Where the tibialis posterior tendon is overloaded, strengthening is part of care.', href: '/foot-arch-pain' },
 				{ icon: 'people', title: 'Activity advice', text: 'Load is built up gradually, and hard surfaces and long days on the feet are managed.' },
-				{ icon: 'cross', title: 'Surgical referral', text: 'NHS says surgery is rarely needed and is considered when other treatments have not worked.' },
+				{ icon: 'cross', title: 'Surgical referral', text: 'Surgery is rarely needed and is considered when other treatments have not worked.' },
 			],
 		},
 		{
@@ -79,7 +79,7 @@ const page: DesignedPage = {
 				{ label: 'Shoes', left: 'Wear normally', right: 'Wear unevenly on the inside' },
 				{ label: 'Care', left: 'Nothing needed', right: 'Footwear, insoles, exercises' },
 			],
-			note: 'General information only. Mayo Clinic says most people with flat feet have no symptoms, and that without pain no treatment is necessary. A sudden change in one arch needs assessment.',
+			note: 'General information only. Most people with flat feet have no symptoms, and without pain no treatment is necessary. A sudden change in one arch needs assessment.',
 		},
 		{
 			type: 'band',
@@ -148,9 +148,9 @@ const page: DesignedPage = {
 			h2: 'Flat feet facts worth knowing before you book',
 			intro: 'Flat feet facts worth knowing before you book show how often flat feet cause trouble and what care can do, and your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'arch', visual: 'check', value: 'Often painless', label: 'Flat feet', text: 'Mayo Clinic says most people with flat feet have no symptoms.' },
-				{ icon: 'insole', visual: 'steps', value: 'Not reshaped', label: 'Insoles and exercises', text: 'NHS says insoles, stretches and painkillers will not change the shape of your feet but can help with pain or stiffness.' },
-				{ icon: 'cross', visual: 'check', value: 'Rarely needed', label: 'Surgery', text: 'NHS says surgery is rarely needed for flat feet.' },
+				{ icon: 'arch', visual: 'check', value: 'Often painless', label: 'Flat feet', text: 'Most people with flat feet have no symptoms.' },
+				{ icon: 'insole', visual: 'steps', value: 'Not reshaped', label: 'Insoles and exercises', text: 'Insoles, stretches and painkillers will not change the shape of your feet but can help with pain or stiffness.' },
+				{ icon: 'cross', visual: 'check', value: 'Rarely needed', label: 'Surgery', text: 'Surgery is rarely needed for flat feet.' },
 			],
 		},
 		{
@@ -164,7 +164,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and orthotics, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether flat feet care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

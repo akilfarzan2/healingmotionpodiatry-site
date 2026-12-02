@@ -32,7 +32,7 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What causes smelly feet?',
 			paragraphs: [
-				'Smelly feet, or bromodosis, come from bacteria on the skin breaking down sweat. A 2006 study traced foot odour to isovaleric acid, produced when Staphylococcus epidermidis, a normal skin bacterium, breaks down leucine in sweat. The soles have about 700 sweat glands per square centimetre, according to DermNet.',
+				'Smelly feet, or bromodosis, come from bacteria on the skin breaking down sweat. A 2006 study traced foot odour to isovaleric acid, produced when Staphylococcus epidermidis, a normal skin bacterium, breaks down leucine in sweat. The soles have about 700 sweat glands per square centimetre.',
 				'Damp, enclosed shoes and synthetic socks make it worse. A fungal infection, pitted keratolysis or excessive sweating can add to it, and each is treated differently, so finding the cause comes before products. Persistent odour with skin changes is worth a podiatrist\'s assessment.',
 				'A podiatrist examines the skin of the soles, toes and nails, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
@@ -57,7 +57,7 @@ const page: DesignedPage = {
 			cards: [
 				{ icon: 'search', title: 'Finding the cause', text: 'Fungal infection, pitted skin, sweating or footwear are checked in turn.' },
 				{ icon: 'drop', title: 'Skin and nail care', text: 'Infected or macerated skin, and any fungal nail, are assessed and treated.', href: '/fungal-nail-treatment' },
-				{ icon: 'shield', title: 'Sweat management', text: 'NHS lists absorbent socks changed at least twice a day, and stronger antiperspirants from a doctor.' },
+				{ icon: 'shield', title: 'Sweat management', text: 'Absorbent socks changed at least twice a day, and stronger antiperspirants from a doctor.' },
 				{ icon: 'shoe', title: 'Footwear changes', text: 'Leather or breathable shoes, rotated daily, let shoes dry out.' },
 				{ icon: 'heart', title: 'Daily foot care', text: 'Washing and drying well between the toes every day lowers bacteria.' },
 				{ icon: 'cross', title: 'Medical referral', text: 'Persistent sweating or infection that is not clearing goes to your doctor.' },
@@ -79,7 +79,7 @@ const page: DesignedPage = {
 				{ label: 'Medicines', left: 'Stronger antiperspirant from a doctor', right: 'Antifungal or antibacterial from a doctor' },
 				{ label: 'Referral', left: 'Not needed to book', right: 'Not needed to book' },
 			],
-			note: 'General information only. DermNet says pitted keratolysis is a superficial bacterial skin infection characterised by crater-like pits and bad odour, and that it is very treatable.',
+			note: 'General information only. Pitted keratolysis is a superficial bacterial skin infection characterised by crater-like pits and bad odour, and it is very treatable.',
 		},
 		{
 			type: 'band',
@@ -149,8 +149,8 @@ const page: DesignedPage = {
 			intro: 'Smelly feet facts worth knowing before you book show what causes foot odour and what helps, and your own plan depends on your assessment.',
 			tiles: [
 				{ icon: 'drop', visual: 'check', value: 'Isovaleric acid', label: 'Source of the smell', text: 'A 2006 study found foot odour is derived from isovaleric acid made by skin bacteria breaking down sweat.' },
-				{ icon: 'people', visual: 'range', range: { from: 1, to: 3, max: 100, unit: '%' }, value: '1 to 3%', label: 'Primary hyperhidrosis', text: 'DermNet says primary hyperhidrosis is reported to affect 1 to 3% of the US population.' },
-				{ icon: 'shield', visual: 'steps', value: 'Twice a day', label: 'Sock changes', text: 'NHS suggests changing absorbent socks at least twice a day if possible.' },
+				{ icon: 'people', visual: 'range', range: { from: 1, to: 3, max: 100, unit: '%' }, value: '1 to 3%', label: 'Primary hyperhidrosis', text: 'Primary hyperhidrosis is reported to affect 1 to 3% of the US population.' },
+				{ icon: 'shield', visual: 'steps', value: 'Twice a day', label: 'Sock changes', text: 'Changing absorbent socks at least twice a day if possible.' },
 			],
 		},
 		{
@@ -164,7 +164,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and treatment products, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether foot odour care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

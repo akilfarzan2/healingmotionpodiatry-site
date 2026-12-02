@@ -13,7 +13,7 @@ const page: DesignedPage = {
 			eyebrow: 'Craigieburn podiatry',
 			art: 'orthotic',
 			artSrc: '/images/hero/custom-orthotics-craigieburn.webp',
-			artAlt: "Custom orthotics in Craigieburn: pair of blue custom orthotic insoles",
+			artAlt: "Custom orthotics in Craigieburn: podiatrist fitting blue custom orthotic insoles beside a foot pressure scan",
 			chips: [
 				{ icon: 'scan', text: 'Assessment first' },
 				{ icon: 'clock', text: 'Open Monday to Saturday, 9 to 5' },
@@ -104,7 +104,7 @@ const page: DesignedPage = {
 				{ label: 'Review', left: 'Not usually included', right: 'Comfort and fit reviewed after you start wearing them' },
 				{ label: 'Cost', left: 'Lower upfront', right: 'Higher upfront, see the cost guide below' },
 			],
-			note: 'Research is mixed. A 2018 review of 19 trials in the British Journal of Sports Medicine found no difference between custom and prefabricated orthoses for plantar heel pain at any time point. Custom devices make the most sense when your assessment finds a specific need that a standard shape cannot meet.',
+			note: 'Research is mixed. A 2018 review of 19 trials found no difference between custom and prefabricated orthoses for plantar heel pain at any time point. Custom devices make the most sense when your assessment finds a specific need that a standard shape cannot meet.',
 		},
 		{
 			type: 'facts',
@@ -167,7 +167,7 @@ const page: DesignedPage = {
 					{ label: 'Our custom foot orthotics price', value: '{{fee_orthotics}}', text: 'Confirmed after your assessment, before anything is made.' },
 				],
 			},
-			note: 'Guide only, not a quote or a fixed price: the cost for custom orthotics depends on your assessment, the type prescribed and your funding. Sources, read November 2026: price guides published by Australian podiatry clinics, and the Medicare Benefits Schedule, item 10962.',
+			note: 'Guide only, not a quote or a fixed price: the cost for custom orthotics depends on your assessment, the type prescribed and your funding.',
 		},
 		{
 			type: 'profile',

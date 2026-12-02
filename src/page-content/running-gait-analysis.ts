@@ -178,7 +178,7 @@ const page: DesignedPage = {
 					{ label: 'Our running assessment fee', value: '{{fee_running}}', text: 'Confirmed when you book, before anything starts.' },
 				],
 			},
-			note: 'Guide only, not a quote or a fixed price: the cost of a running assessment depends on the session, what it includes and your funding. Sources, read November 2026: fees published by Australian podiatry and physiotherapy clinics, and the Medicare Benefits Schedule, item 10962.',
+			note: 'Guide only, not a quote or a fixed price: the cost of a running assessment depends on the session, what it includes and your funding.',
 		},
 		{
 			type: 'profile',

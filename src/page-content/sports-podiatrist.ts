@@ -34,8 +34,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What does a sports podiatrist do?',
 			paragraphs: [
-				'A sports podiatrist is a podiatrist who works with foot, ankle and lower leg problems caused by sport and exercise. Better Health Channel says sports injuries are commonly caused by overuse, direct impact, or force greater than the body part can withstand.',
-				'Some sports injuries are sudden, such as a rolled ankle, and others build from repeated load, such as heel or shin pain. Better Health Channel also warns that what seems like an ankle sprain may actually be a bone fracture, so an assessment checks for signs that need imaging or a doctor first.',
+				'A sports podiatrist is a podiatrist who works with foot, ankle and lower leg problems caused by sport and exercise. Sports injuries are commonly caused by overuse, direct impact, or force greater than the body part can withstand.',
+				'Some sports injuries are sudden, such as a rolled ankle, and others build from repeated load, such as heel or shin pain. What seems like an ankle sprain may actually be a bone fracture, so an assessment checks for signs that need imaging or a doctor first.',
 				'Healing Motion Podiatry in Craigieburn offers sports podiatry as a sports injury clinic for the foot, ankle and lower leg, and as a podiatrist for athletes of every level.',
 			],
 			aside: {
@@ -97,7 +97,7 @@ const page: DesignedPage = {
 				{ label: 'Footwear and orthotics', left: 'Assessed and prescribed where needed', right: 'May refer to a podiatrist' },
 				{ label: 'Funding', left: 'Medicare with a GP plan, private extras', right: 'Medicare with a GP plan, private extras' },
 			],
-			note: 'General information only. Better Health Channel says returning to sport after injury depends on your doctor’s or physiotherapist’s assessment, so your podiatrist works alongside them and refers on when that suits you better.',
+			note: 'General information only. Returning to sport after injury depends on your doctor’s or physiotherapist’s assessment, so your podiatrist works alongside them and refers on when that suits you better.',
 		},
 		{
 			type: 'steps',
@@ -151,9 +151,9 @@ const page: DesignedPage = {
 			h2: 'Sports injury facts worth knowing before you book',
 			intro: 'These three published points explain why an assessment comes first. Your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'sport', visual: 'steps', value: 'Overuse or impact', label: 'Why they happen', text: 'Better Health Channel says sports injuries are commonly caused by overuse, direct impact, or force greater than the body part can withstand.' },
-				{ icon: 'clock', visual: 'range', range: { from: 48, to: 72, max: 96, unit: 'hours' }, value: '48 to 72 hours', label: 'First-aid rest', text: 'For sprains, strains and joint injuries, Better Health Channel advises rest for 48 to 72 hours and seeing a doctor as soon as possible.' },
-				{ icon: 'search', visual: 'check', value: 'Previous injury', label: 'Biggest risk', text: 'Better Health Channel names a previous injury as the biggest single risk factor for soft tissue injury, so your history matters.' },
+				{ icon: 'sport', visual: 'steps', value: 'Overuse or impact', label: 'Why they happen', text: 'Sports injuries are commonly caused by overuse, direct impact, or force greater than the body part can withstand.' },
+				{ icon: 'clock', visual: 'range', range: { from: 48, to: 72, max: 96, unit: 'hours' }, value: '48 to 72 hours', label: 'First-aid rest', text: 'For sprains, strains and joint injuries, rest for 48 to 72 hours and seeing a doctor as soon as possible.' },
+				{ icon: 'search', visual: 'check', value: 'Previous injury', label: 'Biggest risk', text: 'A previous injury is the biggest single risk factor for soft tissue injury, so your history matters.' },
 			],
 		},
 		{
@@ -167,7 +167,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras cover includes podiatry and orthotics, and how much of your annual limit remains. Cover and limits differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether care fits within your plan. DVA and compensable patients should ask about referral requirements first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

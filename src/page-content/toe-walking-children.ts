@@ -32,7 +32,7 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is toe walking in children?',
 			paragraphs: [
-				'Toe walking is when a child walks on the balls of the feet without the heels touching the ground. AboutKidsHealth says most children begin walking at 12 to 14 months with their feet flat, but some start on their tiptoes, a pattern that normally disappears within three to six months of learning to walk.',
+				'Toe walking is when a child walks on the balls of the feet without the heels touching the ground. Most children begin walking at 12 to 14 months with their feet flat, but some start on their tiptoes, a pattern that normally disappears within three to six months of learning to walk.',
 				'Idiopathic toe walking is when a child continues to walk on their toes beyond five years of age with no medical cause found. A 2016 review found it in 2% of normally developing children at age 5.5 years. Tight calves and Achilles tendons are a common finding, and an assessment looks for the cause.',
 				'A podiatrist examines the child\'s calves, ankles and walking pattern, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
@@ -56,7 +56,7 @@ const page: DesignedPage = {
 			intro: 'Toe walking in children is treated by finding the cause, then using stretches, exercises and, where needed, other care, and your podiatrist matches it to your child\'s age and flexibility.',
 			cards: [
 				{ icon: 'search', title: 'Assessment', text: 'Calf, ankle and hip movement, and how your child walks and runs, are examined.' },
-				{ icon: 'prints', title: 'Calf and Achilles stretches', text: 'Daily stretches, which AboutKidsHealth lists for children younger than six.' },
+				{ icon: 'prints', title: 'Calf and Achilles stretches', text: 'Daily stretches for children younger than six.' },
 				{ icon: 'people', title: 'Exercises', text: 'Sit-to-stand, heel walking, squats and uphill walking build strength and heel contact.' },
 				{ icon: 'shoe', title: 'Footwear advice', text: 'Shoes that allow the ankle to flex and heels to contact the ground.' },
 				{ icon: 'insole', title: 'Orthoses or splints', text: 'Considered where tight tissues limit the ankle, and agreed with you.', href: '/kids-podiatrist' },
@@ -79,7 +79,7 @@ const page: DesignedPage = {
 				{ label: 'Sides', left: 'Both sides', right: 'Only one side' },
 				{ label: 'Care', left: 'Watch and encourage', right: 'Podiatry assessment' },
 			],
-			note: 'General information only. AboutKidsHealth says about 80% of toe walkers resolve without treatment by age 10. Toe walking with weakness, stiffness or loss of skills needs a doctor.',
+			note: 'General information only. About 80% of toe walkers resolve without treatment by age 10. Toe walking with weakness, stiffness or loss of skills needs a doctor.',
 		},
 		{
 			type: 'band',
@@ -148,9 +148,9 @@ const page: DesignedPage = {
 			h2: 'Toe walking facts worth knowing before you book',
 			intro: 'Toe walking facts worth knowing before you book show how common toe walking is and how often it settles, and your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'people', visual: 'range', range: { from: 0, to: 80, max: 100, unit: '%' }, value: 'About 80%', label: 'Resolve by age 10', text: 'AboutKidsHealth says about 80% of toe walkers resolve without treatment by age 10.' },
+				{ icon: 'people', visual: 'range', range: { from: 0, to: 80, max: 100, unit: '%' }, value: 'About 80%', label: 'Resolve by age 10', text: 'About 80% of toe walkers resolve without treatment by age 10.' },
 				{ icon: 'foot', visual: 'check', value: '2%', label: 'At age 5.5', text: 'A 2016 review found toe walking in 2% of normally developing children at age 5.5 years.' },
-				{ icon: 'prints', visual: 'steps', value: 'Calf stretches', label: 'First-line care', text: 'AboutKidsHealth lists calf stretches for children of all ages, with exercises added by age.' },
+				{ icon: 'prints', visual: 'steps', value: 'Calf stretches', label: 'First-line care', text: 'Calf stretches suit children of all ages, with exercises added by age.' },
 			],
 		},
 		{
@@ -164,7 +164,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and orthoses, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether toe walking care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

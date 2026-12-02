@@ -32,8 +32,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is Sever\'s disease?',
 			paragraphs: [
-				'Sever\'s disease is irritation and swelling of the growth plate at the back of the heel bone in growing children. KidsHealth says the growth plate is weaker and more at risk for injury than the rest of the bone, and Cleveland Clinic says an overly tight Achilles tendon often contributes by pulling on the bone.',
-				'Healthdirect lists heel pain, tenderness, swelling and limping, especially during or after exercise. It is a common cause of heel pain in children, especially active ones. Most children recover, and the condition does not usually cause long-term problems.',
+				'Sever\'s disease is irritation and swelling of the growth plate at the back of the heel bone in growing children. The growth plate is weaker and more at risk for injury than the rest of the bone, and an overly tight Achilles tendon often contributes by pulling on the bone.',
+				'Signs are heel pain, tenderness, swelling and limping, especially during or after exercise. It is a common cause of heel pain in children, especially active ones. Most children recover, and the condition does not usually cause long-term problems.',
 				'Looking for a podiatrist for Sever\'s disease? A podiatrist examines the heel, calf and walking pattern, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
 			aside: {
@@ -55,11 +55,11 @@ const page: DesignedPage = {
 			h2: 'How is Sever\'s disease treated?',
 			intro: 'Sever\'s disease treatment eases load on the heel growth plate through activity changes, stretches, shoes and heel support, and your podiatrist tailors it to your child\'s age and sport.',
 			cards: [
-				{ icon: 'clock', title: 'Activity changes', text: 'Healthdirect says treatment includes temporarily stopping the activities that cause the heel pain.' },
+				{ icon: 'clock', title: 'Activity changes', text: 'Treatment includes temporarily stopping the activities that cause the heel pain.' },
 				{ icon: 'prints', title: 'Calf stretches', text: 'Daily calf stretches reduce the pull of the Achilles tendon on the heel.' },
 				{ icon: 'shoe', title: 'Supportive shoes', text: 'Comfortable, supportive shoes with a cushioned heel reduce load.' },
-				{ icon: 'insole', title: 'Heel inserts', text: 'KidsHealth says shoe inserts may help children feel better.', href: '/custom-orthotics' },
-				{ icon: 'drop', title: 'Ice after activity', text: 'Ice packs after activity ease soreness, as healthdirect and KidsHealth advise.' },
+				{ icon: 'insole', title: 'Heel inserts', text: 'Shoe inserts may help children feel better.', href: '/custom-orthotics' },
+				{ icon: 'drop', title: 'Ice after activity', text: 'Ice packs after activity ease soreness.' },
 				{ icon: 'check', title: 'Review plan', text: 'The heel is rechecked, and sport is built back up gradually.' },
 			],
 		},
@@ -79,7 +79,7 @@ const page: DesignedPage = {
 				{ label: 'Age', left: 'Growing, active children', right: 'Any age' },
 				{ label: 'Care', left: 'Podiatry assessment', right: 'GP, urgent care or imaging first' },
 			],
-			note: 'General information only. KidsHealth lists heel pain, swelling, redness, stiffness and limping as symptoms. Persistent, severe or night pain, or pain after an injury, should be examined by a doctor.',
+			note: 'General information only. Symptoms are heel pain, swelling, redness, stiffness and limping. Persistent, severe or night pain, or pain after an injury, should be examined by a doctor.',
 		},
 		{
 			type: 'band',
@@ -148,9 +148,9 @@ const page: DesignedPage = {
 			h2: 'Sever\'s disease facts worth knowing before you book',
 			intro: 'Sever\'s disease facts worth knowing before you book show how it behaves and how long it lasts, and your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'clock', visual: 'steps', value: '2 to 3 years', label: 'Usual recovery', text: 'Healthdirect says most children recover after 2 to 3 years, and it does not usually cause long-term problems.' },
-				{ icon: 'heel', visual: 'check', value: 'Growth plate', label: 'Where it hurts', text: 'KidsHealth says the heel growth plate becomes swollen and sore.' },
-				{ icon: 'prints', visual: 'check', value: 'Daily', label: 'Calf stretches', text: 'Healthdirect lists daily calf stretches as part of treatment.' },
+				{ icon: 'clock', visual: 'steps', value: '2 to 3 years', label: 'Usual recovery', text: 'Most children recover after 2 to 3 years, and it does not usually cause long-term problems.' },
+				{ icon: 'heel', visual: 'check', value: 'Growth plate', label: 'Where it hurts', text: 'The heel growth plate becomes swollen and sore.' },
+				{ icon: 'prints', visual: 'check', value: 'Daily', label: 'Calf stretches', text: 'Daily calf stretches are part of treatment.' },
 			],
 		},
 		{
@@ -164,7 +164,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and heel inserts, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether heel care for children fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

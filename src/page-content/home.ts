@@ -15,13 +15,22 @@ const page: DesignedPage = {
 			eyebrow: 'Craigieburn podiatry',
 			artAlt: 'Podiatrist in Craigieburn: podiatrist treating a patient\'s foot in the clinic',
 			chips: [
-				{ icon: 'foot', text: 'Heel, toe, nail and skin care' },
-				{ icon: 'child', text: 'Children, sports and diabetic feet' },
+				{ icon: 'check', text: 'Bulk billed consultations with a valid care plan' },
 				{ icon: 'pin', text: '70 Central Park Avenue, Craigieburn' },
 			],
 			ctas: [
 				{ label: 'Book online', kind: 'book' },
 				{ label: '', kind: 'call' },
+			],
+		},
+		{
+			type: 'trust',
+			items: [
+				{ icon: 'check', title: 'Bulk billed', text: 'Consultations with a valid care plan' },
+				{ icon: 'people', title: 'NDIS friendly', text: 'Podiatry for NDIS participants' },
+				{ icon: 'card', title: 'No referral needed', text: 'Book online directly' },
+				{ icon: 'calendar', title: 'Monday to Saturday', text: 'Appointments 9am to 5pm' },
+				{ icon: 'doctor', title: 'Bachelor of Podiatry', text: 'Husein Al Zurifi, University of South Australia' },
 			],
 		},
 		{
@@ -222,7 +231,7 @@ const page: DesignedPage = {
 				{ label: 'Bulk billing podiatrist', href: '/bulk-billing-podiatrist' },
 				{ label: 'NDIS podiatrist', href: '/ndis-podiatrist' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'location',

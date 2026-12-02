@@ -37,8 +37,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is foot neuropathy?',
 			paragraphs: [
-				'Foot neuropathy, also called peripheral neuropathy of the feet or neuropathy of the feet, is damage to the nerves that carry feeling and movement signals to the feet. Healthdirect says the damage may come from disease, infection, injury, medicines or long-term heavy alcohol use, and sometimes no cause is found. Mayo Clinic names diabetes as one of the most common causes.',
-				'Foot numbness, tingling feet and burning feet are the usual first complaints, and Mayo Clinic also lists sharp pain and extreme sensitivity to touch. NIDDK says that when feeling is lost you may not notice pressure or injuries that lead to blisters and sores.',
+				'Foot neuropathy, also called peripheral neuropathy of the feet or neuropathy of the feet, is damage to the nerves that carry feeling and movement signals to the feet. The damage may come from disease, infection, injury, medicines or long-term heavy alcohol use, and sometimes no cause is found. Diabetes is one of the most common causes.',
+				'Foot numbness, tingling feet and burning feet are the usual first complaints, and sharp pain and extreme sensitivity to touch can also occur. When feeling is lost you may not notice pressure or injuries that lead to blisters and sores.',
 				'Healing Motion Podiatry in Craigieburn provides foot care for people with neuropathy in Melbourne’s north. Finding and treating the cause stays with your GP or specialist, and your podiatrist works alongside them.',
 			],
 			aside: {
@@ -61,7 +61,7 @@ const page: DesignedPage = {
 			intro: 'Foot neuropathy treatment from a podiatrist focuses on protecting feet that cannot feel well. These are the ways your podiatrist helps, and what is passed to your doctor.',
 			cards: [
 				{ icon: 'search', title: 'Feeling and circulation checks', text: 'Sensation, pulses, skin and foot shape are checked, so changes are caught early.', href: '/diabetic-foot-check' },
-				{ icon: 'scissors', title: 'Skin and nail care', text: 'Cancer Council says a podiatrist can trim toenails, treat skin problems such as corns and blisters, and check for injuries you may not have noticed.', href: '/toenail-cutting' },
+				{ icon: 'scissors', title: 'Skin and nail care', text: 'A podiatrist can trim toenails, treat skin problems such as corns and blisters, and check for injuries you may not have noticed.', href: '/toenail-cutting' },
 				{ icon: 'shoe', title: 'Footwear advice', text: 'Shoes that fit well and do not rub protect feet that cannot feel pressure, and padded shoes and soft socks are often advised.' },
 				{ icon: 'insole', title: 'Orthotics and padding', text: 'When your assessment finds a pressure point, orthotics or padding can spread the load away from it.', href: '/custom-orthotics' },
 				{ icon: 'people', title: 'Falls and balance advice', text: 'Numb feet raise the risk of falls, so footwear is reviewed and a falls program is suggested through your GP when needed.' },
@@ -83,7 +83,7 @@ const page: DesignedPage = {
 				{ label: 'Foot care focus', left: 'Protect the skin, check daily, wear protective footwear', right: 'Stay active, avoid tight socks, check circulation' },
 				{ label: 'Who investigates', left: 'Your GP, with examination and tests', right: 'Your GP, with pulse and circulation tests' },
 			],
-			note: 'General information only. The NDSS lists tingling under blood vessel damage, while Mayo Clinic and NIDDK list it as a nerve symptom, and the two often occur together, so your own signs are judged in your assessment.',
+			note: 'General information only. Tingling can come from blood vessel damage or from the nerves, and the two often occur together, so your own signs are judged in your assessment.',
 		},
 		{
 			type: 'band',
@@ -153,9 +153,9 @@ const page: DesignedPage = {
 			h2: 'Foot neuropathy facts worth knowing before you book',
 			intro: 'These three published points show why foot protection matters. Your own plan depends on your assessment and your doctor’s advice.',
 			tiles: [
-				{ icon: 'heart', visual: 'check', value: 'More than half', label: 'People with diabetes', text: 'Mayo Clinic says more than half of people with diabetes develop some type of neuropathy.' },
-				{ icon: 'steps', visual: 'range', range: { from: 0, to: 3, max: 7, unit: 'times a week' }, value: '3 times a week', label: 'Walking', text: 'Mayo Clinic says regular exercise, such as walking three times a week, can lower neuropathy pain. Check with your doctor first.' },
-				{ icon: 'search', visual: 'steps', value: 'Every day', label: 'Foot checks', text: 'The NDSS advises checking your feet every day for cuts, blisters, redness or swelling when feeling is reduced.' },
+				{ icon: 'heart', visual: 'check', value: 'More than half', label: 'People with diabetes', text: 'More than half of people with diabetes develop some type of neuropathy.' },
+				{ icon: 'steps', visual: 'range', range: { from: 0, to: 3, max: 7, unit: 'times a week' }, value: '3 times a week', label: 'Walking', text: 'Regular exercise, such as walking three times a week, can lower neuropathy pain. Check with your doctor first.' },
+				{ icon: 'search', visual: 'steps', value: 'Every day', label: 'Foot checks', text: 'Checking your feet every day for cuts, blisters, redness or swelling when feeling is reduced.' },
 			],
 		},
 		{
@@ -169,7 +169,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras cover includes podiatry and orthotics, and how much of your annual limit remains. Cover and limits differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether care fits within your plan. DVA and compensable patients should ask about referral requirements first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

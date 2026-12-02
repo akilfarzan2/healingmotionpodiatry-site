@@ -36,8 +36,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is pain in the ball of the foot?',
 			paragraphs: [
-				'Pain in the ball of the foot, called metatarsalgia, is pain and inflammation in the padded area under the base of your toes. Cleveland Clinic says it centres under one or more of the five metatarsal heads. Ball of foot pain is a location, not a diagnosis, so treatment starts by finding what is overloading that area.',
-				'NHS Lanarkshire says metatarsalgia affects around 80% of people at some point, and that a sudden rise in pressure or activity is the most common trigger. Tight or thin-soled shoes, high arches, bunions, hammer toes and a thinning fat pad all add load to the forefoot.',
+				'Pain in the ball of the foot, called metatarsalgia, is pain and inflammation in the padded area under the base of your toes. It centres under one or more of the five metatarsal heads. Ball of foot pain is a location, not a diagnosis, so treatment starts by finding what is overloading that area.',
+				'Metatarsalgia affects around 80% of people at some point, and a sudden rise in pressure or activity is the most common trigger. Tight or thin-soled shoes, high arches, bunions, hammer toes and a thinning fat pad all add load to the forefoot.',
 				'A podiatrist for ball of foot pain examines your foot, reviews your shoes and activity, and refers for imaging when it will change the plan.',
 			],
 			aside: {
@@ -63,7 +63,7 @@ const page: DesignedPage = {
 				{ icon: 'bunion', title: 'Foot shape', text: 'High arches, bunions, hammer toes and a longer second toe shift pressure under the metatarsal heads.' },
 				{ icon: 'pain', title: 'Nerve irritation', text: 'Morton’s neuroma gives burning pain and a stone feeling between the toes.', href: '/mortons-neuroma-treatment' },
 				{ icon: 'bone', title: 'Sesamoid and joint', text: 'Inflamed sesamoids, joint capsules and plantar plates hurt under the big toe joint.', href: '/sesamoiditis-treatment' },
-				{ icon: 'foot', title: 'Fat pad thinning', text: 'NHS Lanarkshire says the forefoot fat pad thins from about age 30, so cushioning drops.' },
+				{ icon: 'foot', title: 'Fat pad thinning', text: 'The forefoot fat pad thins from about age 30, so cushioning drops.' },
 				{ icon: 'heart', title: 'Medical conditions', text: 'Gout, arthritis and diabetes can add forefoot pain, and need a medical review.' },
 			],
 		},
@@ -110,14 +110,14 @@ const page: DesignedPage = {
 				{ label: 'Care starts with', left: 'Load, footwear, padding, orthotics', right: 'Wider footwear, padding, orthotics' },
 				{ label: 'Imaging', left: 'X-ray to rule out a fracture', right: 'Ultrasound or MRI when needed' },
 			],
-			note: 'General information only. NHS describes Morton’s neuroma as sharp, burning or shooting pain near the toes that feels like a lump or small stone. Many forefoot problems overlap, so your assessment decides.',
+			note: 'General information only. Morton’s neuroma is sharp, burning or shooting pain near the toes that feels like a lump or small stone. Many forefoot problems overlap, so your assessment decides.',
 		},
 		{
 			type: 'panels',
 			id: 'when-ball-of-foot-pain-treatment-is-not-next',
 			eyebrow: 'Honest advice',
 			h2: 'When ball of foot pain treatment is not the next step',
-			intro: 'It is not the next step when the pain follows an injury, or you cannot walk. Cleveland Clinic says severe pain, a change in foot shape or a snap at the time of injury needs urgent care.',
+			intro: 'It is not the next step when the pain follows an injury, or you cannot walk. Severe pain, a change in foot shape or a snap at the time of injury needs urgent care.',
 			yes: {
 				title: 'Book a podiatry assessment when',
 				items: [
@@ -151,8 +151,8 @@ const page: DesignedPage = {
 			h2: 'Ball of foot pain facts worth knowing before you book',
 			intro: 'Three published facts show why the cause of ball of foot pain matters more than the label, and your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'people', visual: 'range', range: { from: 0, to: 80, max: 100, unit: '%' }, value: 'Around 80%', label: 'Of people', text: 'NHS Lanarkshire says metatarsalgia affects around 80% of the population at some point in life.' },
-				{ icon: 'clock', visual: 'steps', value: 'Two weeks', label: 'Self-care window', text: 'Cleveland Clinic advises seeing a provider if metatarsalgia has not improved after two weeks of home treatment.' },
+				{ icon: 'people', visual: 'range', range: { from: 0, to: 80, max: 100, unit: '%' }, value: 'Around 80%', label: 'Of people', text: 'Metatarsalgia affects around 80% of the population at some point in life.' },
+				{ icon: 'clock', visual: 'steps', value: 'Two weeks', label: 'Self-care window', text: 'Seeing a provider if metatarsalgia has not improved after two weeks of home treatment.' },
 				{ icon: 'insole', visual: 'check', value: '9 trials', label: 'Orthoses review', text: 'A 2018 review of 487 participants found custom-made orthoses reduced forefoot pain most in most studies.' },
 			],
 		},
@@ -167,7 +167,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy includes podiatry and orthotics, and how much of the annual limit is left. Funds differ on cover and caps.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether forefoot care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

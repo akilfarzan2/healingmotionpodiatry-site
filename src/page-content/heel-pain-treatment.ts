@@ -36,8 +36,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is heel pain?',
 			paragraphs: [
-				'Heel pain is pain under or around the heel bone, and it has many possible causes. Healthdirect lists plantar fasciitis, Achilles tendinopathy and Sever’s disease as the most common. Heel pain treatment starts by finding which one you have, because each needs a different plan.',
-				'Where it hurts, and when, points to the cause. Under the heel on your first steps suggests the plantar fascia. The back of the heel suggests the Achilles tendon. A deep bruised ache suggests the fat pad. An Australian Family Physician review notes that tender spots and scans alone do not identify the painful structure.',
+				'Heel pain is pain under or around the heel bone, and it has many possible causes. Plantar fasciitis, Achilles tendinopathy and Sever’s disease are the most common. Heel pain treatment starts by finding which one you have, because each needs a different plan.',
+				'Where it hurts, and when, points to the cause. Under the heel on your first steps suggests the plantar fascia. The back of the heel suggests the Achilles tendon. A deep bruised ache suggests the fat pad. Tender spots and scans alone do not identify the painful structure.',
 				'A podiatrist for heel pain examines your heel and foot, checks your shoes, work and training, and explains the cause before planning treatment.',
 			],
 			aside: {
@@ -124,7 +124,7 @@ const page: DesignedPage = {
 				{ label: 'Medicines and injections', left: 'Pain relief medicines, checked with your pharmacist or GP', right: 'Injections are a GP or specialist decision, so we refer on' },
 				{ label: 'Review', left: 'Pain and walking checked at follow-up', right: 'Plan changed, or referral on, if it is not settling' },
 			],
-			note: 'General information only. An Australian Family Physician review of heel pain notes that evidence for the usual ways of treating heel pain is limited, so your plan follows your assessment and is reviewed as you progress.',
+			note: 'General information only. Evidence for the usual ways of treating heel pain is limited, so your plan follows your assessment and is reviewed as you progress.',
 		},
 		{
 			type: 'panels',
@@ -165,9 +165,9 @@ const page: DesignedPage = {
 			h2: 'Heel pain facts worth knowing before you book',
 			intro: 'Three published figures help you decide when to get heel pain checked: 2 weeks, 1 in 10 and ages 8 to 16. Your own situation depends on the cause, your load and your footwear.',
 			tiles: [
-				{ icon: 'calendar', visual: 'check', value: '2 weeks', label: 'When to get it checked', text: 'The UK National Health Service advises seeing a GP if heel pain has not improved after treating it at home for 2 weeks.' },
-				{ icon: 'bone', visual: 'range', range: { from: 0, to: 10, max: 100, unit: '%' }, value: 'About 1 in 10', label: 'Spurs without pain', text: 'Better Health Channel estimates about 1 in 10 Australians have heel spurs without symptoms, so a spur on a scan may not be your cause.' },
-				{ icon: 'child', visual: 'steps', value: 'Ages 8 to 16', label: 'Sever’s disease', text: 'Better Health Channel names Sever’s disease as the most common cause of heel pain in children aged 8 to 16.' },
+				{ icon: 'calendar', visual: 'check', value: '2 weeks', label: 'When to get it checked', text: 'Seeing a GP if heel pain has not improved after treating it at home for 2 weeks.' },
+				{ icon: 'bone', visual: 'range', range: { from: 0, to: 10, max: 100, unit: '%' }, value: 'About 1 in 10', label: 'Spurs without pain', text: 'About 1 in 10 Australians have heel spurs without symptoms, so a spur on a scan may not be your cause.' },
+				{ icon: 'child', visual: 'steps', value: 'Ages 8 to 16', label: 'Sever’s disease', text: 'Sever’s disease is the most common cause of heel pain in children aged 8 to 16.' },
 			],
 		},
 		{
@@ -181,7 +181,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Many extras policies rebate podiatry consultations. Orthotics, if prescribed, depend on your fund and cover, so check your limit first.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether care sits within your plan. DVA and compensable patients should ask us about referral requirements first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

@@ -32,8 +32,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is gout in the foot?',
 			paragraphs: [
-				'Gout is a type of arthritis caused by uric acid building up in the blood and forming urate crystals in a joint. Better Health Channel says the big toe is the most commonly affected joint, and that an attack usually happens suddenly, often overnight, with extreme pain, swelling and redness.',
-				'Healthdirect says gout is more common in males and in older people, and that repeated attacks can permanently damage the joints. Gout is diagnosed and treated by your doctor. Podiatry has a supporting role in footwear, foot protection and checking the rest of the foot.',
+				'Gout is a type of arthritis caused by uric acid building up in the blood and forming urate crystals in a joint. The big toe is the most commonly affected joint, and an attack usually happens suddenly, often overnight, with extreme pain, swelling and redness.',
+				'Gout is more common in males and in older people, and repeated attacks can permanently damage the joints. Gout is diagnosed and treated by your doctor. Podiatry has a supporting role in footwear, foot protection and checking the rest of the foot.',
 				'A podiatrist examines the painful joint, foot and walking pattern, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
 			aside: {
@@ -79,7 +79,7 @@ const page: DesignedPage = {
 				{ label: 'Fever or feeling unwell', left: 'See a doctor first', right: 'Refers you to a doctor' },
 				{ label: 'Referral', left: 'Not needed to see a GP', right: 'Not needed to book' },
 			],
-			note: 'General information only. Healthdirect says to see a doctor if a joint suddenly becomes painful, swollen, stiff or inflamed, or if you have a fever or feel generally unwell.',
+			note: 'General information only. See a doctor if a joint suddenly becomes painful, swollen, stiff or inflamed, or if you have a fever or feel generally unwell.',
 		},
 		{
 			type: 'band',
@@ -148,9 +148,9 @@ const page: DesignedPage = {
 			h2: 'Gout facts worth knowing before you book',
 			intro: 'Gout facts worth knowing before you book show how gout behaves in the foot and where podiatry fits, and your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'foot', visual: 'check', value: 'Big toe joint', label: 'Most affected', text: 'Healthdirect says the big toe is the joint most affected by gout.' },
-				{ icon: 'clock', visual: 'steps', value: 'Overnight', label: 'Typical onset', text: 'Better Health Channel says an attack of gout usually happens suddenly, often overnight.' },
-				{ icon: 'cross', visual: 'check', value: 'Permanent damage', label: 'Repeated attacks', text: 'Healthdirect says over time, repeated attacks of gout can cause permanent damage to your joints.' },
+				{ icon: 'foot', visual: 'check', value: 'Big toe joint', label: 'Most affected', text: 'The big toe is the joint most affected by gout.' },
+				{ icon: 'clock', visual: 'steps', value: 'Overnight', label: 'Typical onset', text: 'An attack of gout usually happens suddenly, often overnight.' },
+				{ icon: 'cross', visual: 'check', value: 'Permanent damage', label: 'Repeated attacks', text: 'Over time, repeated attacks of gout can cause permanent damage to your joints.' },
 			],
 		},
 		{
@@ -164,7 +164,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and orthotics, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether gout foot care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

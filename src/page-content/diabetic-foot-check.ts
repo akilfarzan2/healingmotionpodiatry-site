@@ -19,7 +19,7 @@ const page: DesignedPage = {
 			eyebrow: 'Craigieburn podiatry',
 			art: 'generic',
 			artSrc: '/images/hero/diabetic-foot-check-craigieburn.webp',
-			artAlt: "Diabetic foot check in Craigieburn: hand holding a blood glucose meter",
+			artAlt: "Diabetic foot check in Craigieburn: podiatrist testing foot sensation during a diabetic foot assessment",
 			chips: [
 				{ icon: 'pulse', text: 'Nerves, blood flow and skin checked' },
 				{ icon: 'clock', text: 'Open Monday to Saturday, 9 to 5' },
@@ -36,8 +36,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is a diabetic foot check?',
 			paragraphs: [
-				'A diabetic foot check, also called a diabetic foot assessment, diabetic foot exam or diabetes foot screening, is a structured check of your feet for the problems diabetes can cause. The NDSS says diabetes can damage the nerves in your feet, causing loss of feeling, and can narrow blood vessels, reducing blood flow.',
-				'Your podiatrist checks your nerves, your blood supply and the general health of your feet, then tells you your foot risk. That risk level sets how often you need a check. Diabetes Australia says amputations are 15 times more common in people with diabetes, which is why early checks matter.',
+				'A diabetic foot check, also called a diabetic foot assessment, diabetic foot exam or diabetes foot screening, is a structured check of your feet for the problems diabetes can cause. Diabetes can damage the nerves in your feet, causing loss of feeling, and can narrow blood vessels, reducing blood flow.',
+				'Your podiatrist checks your nerves, your blood supply and the general health of your feet, then tells you your foot risk. That risk level sets how often you need a check. Amputations are 15 times more common in people with diabetes, which is why early checks matter.',
 				'Healing Motion Podiatry in Craigieburn provides diabetic foot care in Melbourne’s north. A podiatrist for diabetes can check your feet, explain your risk and keep your skin, nails and shoes under review.',
 			],
 			aside: {
@@ -65,7 +65,7 @@ const page: DesignedPage = {
 				{ label: 'Moderate risk', left: 'Reduced feeling, reduced blood flow or a change in shape or colour', right: 'Every 3 to 6 months' },
 				{ label: 'High risk', left: 'Reduced feeling or blood flow, plus an ulcer, amputation or kidney disease history', right: 'Every 1 to 3 months' },
 			],
-			note: 'Source: the NDSS fact sheet Foot health and diabetes, version 1.0.0, June 2026. An Australian diabetes educator guide gives every 1 to 2 months for high risk, so your own schedule is set by your podiatrist or GP.',
+			note: 'An Australian diabetes educator guide gives every 1 to 2 months for high risk, so your own schedule is set by your podiatrist or GP.',
 		},
 		{
 			type: 'steps',
@@ -89,7 +89,7 @@ const page: DesignedPage = {
 			h2: 'Foot problems a diabetic foot check helps catch early',
 			intro: 'A diabetic foot check aims to find small problems before they become serious ones. These are the foot problems it looks for, and each has its own page where one exists.',
 			cards: [
-				{ icon: 'foot', title: 'Calluses and corns', text: 'Diabetes Australia says a podiatrist can remove calluses or corns before they become ulcers.', href: '/corn-removal' },
+				{ icon: 'foot', title: 'Calluses and corns', text: 'A podiatrist can remove calluses or corns before they become ulcers.', href: '/corn-removal' },
 				{ icon: 'toenail', title: 'Thick or ingrown nails', text: 'Diabetic toenail care matters because thick or poorly cut nails can injure the skin when feeling is reduced.', href: '/toenail-cutting' },
 				{ icon: 'heel', title: 'Cracked heels and dry skin', text: 'Dry skin can crack and become infected, so skin care is part of every check.', href: '/cracked-heels-treatment' },
 				{ icon: 'pain', title: 'Numbness, burning or tingling', text: 'These can signal nerve damage, which is assessed and managed with foot protection.', href: '/foot-neuropathy-treatment' },
@@ -102,7 +102,7 @@ const page: DesignedPage = {
 			id: 'urgent-diabetic-foot-signs',
 			eyebrow: 'Do not wait',
 			h2: 'When should you get a diabetic foot problem checked straight away?',
-			text: 'Do not wait for your next regular check. The NDSS says to contact your health professional urgently, even if an injury seems minor. For signs of infection, see your doctor straight away.',
+			text: 'Do not wait for your next regular check. Contact your health professional urgently, even if an injury seems minor. For signs of infection, see your doctor straight away.',
 			items: [
 				'Signs of diabetic foot infection: discharge, heat, pain',
 				'An ulcer, bleeding or deeply cracked skin',
@@ -151,9 +151,9 @@ const page: DesignedPage = {
 			h2: 'Diabetic foot facts worth knowing before you book',
 			intro: 'These three published points show why regular foot checks are part of diabetes care. Your own schedule depends on your foot risk.',
 			tiles: [
-				{ icon: 'foot', visual: 'steps', value: '15 times', label: 'Amputations', text: 'Diabetes Australia says amputations are 15 times more common in people with diabetes, which is why foot checks are part of diabetes care.' },
-				{ icon: 'calendar', visual: 'check', value: 'At least yearly', label: 'Thorough foot exam', text: 'Diabetes Australia advises a thorough foot exam by your doctor or podiatrist at least once a year, and more often if your risk is higher.' },
-				{ icon: 'search', visual: 'range', range: { from: 0, to: 12, max: 100, unit: '%' }, value: 'About 12%', label: 'Lifetime ulcer risk', text: 'The US Centers for Disease Control reports about 12% of people with diabetes develop a foot ulcer during their lifetime.' },
+				{ icon: 'foot', visual: 'steps', value: '15 times', label: 'Amputations', text: 'Amputations are 15 times more common in people with diabetes, which is why foot checks are part of diabetes care.' },
+				{ icon: 'calendar', visual: 'check', value: 'At least yearly', label: 'Thorough foot exam', text: 'A thorough foot exam by your doctor or podiatrist at least once a year, and more often if your risk is higher.' },
+				{ icon: 'search', visual: 'range', range: { from: 0, to: 12, max: 100, unit: '%' }, value: 'About 12%', label: 'Lifetime ulcer risk', text: 'About 12% of people with diabetes develop a foot ulcer during their lifetime.' },
 			],
 		},
 		{
@@ -163,11 +163,11 @@ const page: DesignedPage = {
 			h2: 'Diabetic foot check cost, Medicare and rebates',
 			intro: 'How much does a diabetic foot check cost, and is it covered? Medicare may rebate podiatry for people with diabetes through a GP plan. Your fee is confirmed when you book, before the check starts.',
 			cols: [
-				{ icon: 'card', title: 'Medicare', text: 'Rebates need a GP chronic condition management plan, which covers up to 5 allied health visits a year. Diabetes Australia says Medicare may rebate podiatrists’ fees for people with a chronic condition who are referred by their doctor.' },
+				{ icon: 'card', title: 'Medicare', text: 'Rebates need a GP chronic condition management plan, which covers up to 5 allied health visits a year. Medicare may rebate podiatrists’ fees for people with a chronic condition who are referred by their doctor.' },
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras cover includes podiatry, and how much of your annual limit remains. Cover and limits differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether care fits within your plan. DVA and compensable patients should ask about referral requirements first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Sources, read November 2026: Diabetes Australia, the NDSS, and the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

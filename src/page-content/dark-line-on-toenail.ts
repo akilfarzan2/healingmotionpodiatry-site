@@ -32,8 +32,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is a dark line on a toenail?',
 			paragraphs: [
-				'A dark line on a toenail is a streak of brown or black running along the length of the nail. Cleveland Clinic calls this melanonychia and says it is caused by a deposit of melanin in the nail plate. It can affect one toe or several, and it has many causes.',
-				'Most causes are harmless, such as a knock or a normal pigment band. Cleveland Clinic says subungual melanoma is rare but serious, and usually appears as a dark vertical streak. Because you cannot tell the difference by eye, any new or changing line should be examined promptly.',
+				'A dark line on a toenail is a streak of brown or black running along the length of the nail. This is called melanonychia and is caused by a deposit of melanin in the nail plate. It can affect one toe or several, and it has many causes.',
+				'Most causes are harmless, such as a knock or a normal pigment band. Subungual melanoma is rare but serious, and usually appears as a dark vertical streak. Because you cannot tell the difference by eye, any new or changing line should be examined promptly.',
 				'A podiatrist examines the nail, skin and toe, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
 			aside: {
@@ -149,7 +149,7 @@ const page: DesignedPage = {
 			intro: 'Dark nail line facts worth knowing before you book show why a new dark nail line is checked and how rare nail melanoma is, and your own plan depends on your assessment.',
 			tiles: [
 				{ icon: 'search', visual: 'range', range: { from: 0, to: 4, max: 100, unit: '%' }, value: '0.7% to 3.5%', label: 'Of all melanoma', text: 'A 2000 study says subungual melanoma accounts for between 0.7% and 3.5% of all melanoma cases.' },
-				{ icon: 'cross', visual: 'check', value: 'Vertical streak', label: 'Typical look', text: 'Cleveland Clinic says subungual melanoma usually appears as a dark, vertical streak on the nail.' },
+				{ icon: 'cross', visual: 'check', value: 'Vertical streak', label: 'Typical look', text: 'Subungual melanoma usually appears as a dark, vertical streak on the nail.' },
 				{ icon: 'people', visual: 'steps', value: '148 cases', label: 'Dermoscopy study', text: 'A 2002 study of 148 cases of nail pigmentation found 20 melanomas, 37 naevi and 16 drug-induced cases among them.' },
 			],
 		},
@@ -164,7 +164,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and dressings, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether nail checks fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

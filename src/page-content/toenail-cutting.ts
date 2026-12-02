@@ -39,7 +39,7 @@ const page: DesignedPage = {
 			intro: 'Anyone can book toenail cutting with a podiatrist, and most people come because cutting their own nails has become hard or risky, so these are the people a podiatrist sees most for nail care.',
 			cards: [
 				{ icon: 'people', title: 'Older adults', text: 'Reaching, seeing and holding clippers get harder, and nails thicken with age.' },
-				{ icon: 'drop', title: 'People with diabetes', text: 'Healthdirect advises regular care from a health professional when feeling or circulation is affected.', href: '/diabetic-foot-check' },
+				{ icon: 'drop', title: 'People with diabetes', text: 'Regular care from a health professional when feeling or circulation is affected.', href: '/diabetic-foot-check' },
 				{ icon: 'toenail', title: 'Thick or hard nails', text: 'Nails that clippers cannot cut, or that look yellow, crumbly or changed in colour.' },
 				{ icon: 'scissors', title: 'Curved or ingrown nails', text: 'Nails that curl or dig in need careful shaping, and sometimes more care.', href: '/ingrown-toenail-treatment' },
 				{ icon: 'heart', title: 'Limited mobility', text: 'People with stiff hips, poor vision or tremor, or who cannot bend to reach their feet.' },
@@ -90,7 +90,7 @@ const page: DesignedPage = {
 				{ label: 'Problems found', left: 'Only if you spot them', right: 'Corns, ingrown edges and skin changes checked' },
 				{ label: 'Risk', left: 'Cutting too short can cause ingrown nails', right: 'Lower risk of cuts and infection' },
 			],
-			note: 'General information only. Healthdirect advises cutting straight across without rounding the corners, and lists cutting nails too short or not straight across as a cause of ingrown toenails.',
+			note: 'General information only. Cut straight across without rounding the corners, because cutting nails too short or not straight across is a cause of ingrown toenails.',
 		},
 		{
 			type: 'facts',
@@ -100,8 +100,8 @@ const page: DesignedPage = {
 			intro: 'Toenail facts worth knowing before you book show why nail care is a common reason to see a podiatrist, and your own plan depends on your visit.',
 			tiles: [
 				{ icon: 'people', visual: 'range', range: { from: 0, to: 75, max: 100, unit: '%' }, value: '74.9%', label: 'Of adults 65 plus', text: 'In a study of 784 older adults, toenail disorders were the most common foot condition, found in 74.9%.' },
-				{ icon: 'scissors', visual: 'check', value: 'Straight across', label: 'Home cutting', text: 'Healthdirect says to cut straight across, not taper or round the corners, and not to cut toenails too short.' },
-				{ icon: 'drop', visual: 'steps', value: 'Regular care', label: 'With diabetes', text: 'Healthdirect says people with diabetes or ongoing foot problems should see a health professional regularly.' },
+				{ icon: 'scissors', visual: 'check', value: 'Straight across', label: 'Home cutting', text: 'Cut straight across, not taper or round the corners, and do not cut toenails too short.' },
+				{ icon: 'drop', visual: 'steps', value: 'Regular care', label: 'With diabetes', text: 'People with diabetes or ongoing foot problems should see a health professional regularly.' },
 			],
 		},
 		{
@@ -146,7 +146,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy includes podiatry, and how much of the annual limit is left. Funds differ on cover and caps.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether nail care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

@@ -32,8 +32,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is a callus?',
 			paragraphs: [
-				'A callus is a broad area of thick, hard skin that builds up where the skin is under repeated pressure or friction, most often on the heels, the balls of the feet and the sides of the toes. Cleveland Clinic says corns and calluses are a buildup of hard, thick areas of skin, usually seen on the feet or hands.',
-				'Podiatry Australia says calluses are part of the body\'s defence system, and can be early warnings of more complex foot disorders or bone shape problems. A callus that is thick, painful or cracking is worth having treated, and the pressure that caused it assessed.',
+				'A callus is a broad area of thick, hard skin that builds up where the skin is under repeated pressure or friction, most often on the heels, the balls of the feet and the sides of the toes. Corns and calluses are a buildup of hard, thick areas of skin, usually seen on the feet or hands.',
+				'Calluses are part of the body\'s defence system, and can be early warnings of more complex foot disorders or bone shape problems. A callus that is thick, painful or cracking is worth having treated, and the pressure that caused it assessed.',
 				'A podiatrist examines the callus, foot pressure and walking pattern, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
 			aside: {
@@ -59,7 +59,7 @@ const page: DesignedPage = {
 				{ icon: 'heart', title: 'Padding and strapping', text: 'Soft padding spreads load away from the callus and protects the skin.' },
 				{ icon: 'insole', title: 'Orthotics', text: 'Orthoses that fit into your shoes redistribute pressure on the foot.', href: '/custom-orthotics' },
 				{ icon: 'shoe', title: 'Footwear review', text: 'Shoe fit, heel height and room for the forefoot are checked.' },
-				{ icon: 'drop', title: 'Skin care', text: 'Moisturising keeps the skin supple between visits, as Podiatry Australia advises.' },
+				{ icon: 'drop', title: 'Skin care', text: 'Moisturising keeps the skin supple between visits.' },
 				{ icon: 'prints', title: 'Walking check', text: 'How you load the foot is assessed to find where pressure builds.', href: '/gait-analysis' },
 			],
 		},
@@ -79,7 +79,7 @@ const page: DesignedPage = {
 				{ label: 'Care', left: 'Reduce skin, relieve pressure', right: 'Remove core, relieve pressure' },
 				{ label: 'Referral', left: 'Not needed to book', right: 'Not needed to book' },
 			],
-			note: 'General information only. NHS covers corns and calluses together and says both are caused by pressure or rubbing of the skin. A podiatrist can tell which you have and why.',
+			note: 'General information only. Corns and calluses are both caused by pressure or rubbing of the skin. A podiatrist can tell which you have and why.',
 		},
 		{
 			type: 'band',
@@ -114,7 +114,7 @@ const page: DesignedPage = {
 			id: 'when-callus-treatment-is-not-next',
 			eyebrow: 'Honest advice',
 			h2: 'When callus treatment is not the next step',
-			intro: 'It is not the next step when the callus is hot, red, swollen or oozing, or has a wound underneath, especially with diabetes. NHS says a GP can give antibiotics if one is infected.',
+			intro: 'It is not the next step when the callus is hot, red, swollen or oozing, or has a wound underneath, especially with diabetes. A GP can give antibiotics if one is infected.',
 			yes: {
 				title: 'Book a podiatry assessment when',
 				items: [
@@ -148,8 +148,8 @@ const page: DesignedPage = {
 			h2: 'Callus facts worth knowing before you book',
 			intro: 'Callus facts worth knowing before you book show why calluses form and what podiatry care involves, and your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'foot', visual: 'check', value: 'Early warning', label: 'Underlying problems', text: 'Podiatry Australia says calluses can be early warnings of more complex foot disorders.' },
-				{ icon: 'insole', visual: 'steps', value: 'Pressure relief', label: 'Padding and orthoses', text: 'Podiatry Australia says a podiatrist may redistribute pressure with padding, strapping or orthoses.' },
+				{ icon: 'foot', visual: 'check', value: 'Early warning', label: 'Underlying problems', text: 'Calluses can be early warnings of more complex foot disorders.' },
+				{ icon: 'insole', visual: 'steps', value: 'Pressure relief', label: 'Padding and orthoses', text: 'A podiatrist may redistribute pressure with padding, strapping or orthoses.' },
 				{ icon: 'people', visual: 'check', value: '292 people', label: 'Pressure study', text: 'A 2007 study of 292 older people found plantar pressures were higher under callused regions of the foot.' },
 			],
 		},
@@ -164,7 +164,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and insoles, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether callus care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

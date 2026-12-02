@@ -32,7 +32,7 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is arthritis in the foot?',
 			paragraphs: [
-				'Arthritis in the foot is inflammation or wear in one or more of the many joints of the foot and ankle. CreakyJoints says each foot contains more than 30 joints, so arthritis often shows up there. The three main types are osteoarthritis, rheumatoid arthritis and gout, and each behaves differently.',
+				'Arthritis in the foot is inflammation or wear in one or more of the many joints of the foot and ankle. Each foot contains more than 30 joints, so arthritis often shows up there. The three main types are osteoarthritis, rheumatoid arthritis and gout, and each behaves differently.',
 				'Typical signs are joint pain, swelling, stiffness, changes in the way you walk and difficulty fitting shoes. A 2018 review says the big toe joint is the most commonly affected in foot osteoarthritis. Early assessment helps you protect movement and plan care.',
 				'A podiatrist examines the foot joints, ankle and walking pattern, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
@@ -58,7 +58,7 @@ const page: DesignedPage = {
 				{ icon: 'shoe', title: 'Supportive footwear', text: 'Shoes with room, cushioning and a firm sole reduce load on painful joints.' },
 				{ icon: 'insole', title: 'Orthotics', text: 'Inserts and toe supports change how load passes through the sore joints.', href: '/custom-orthotics' },
 				{ icon: 'heart', title: 'Padding and protection', text: 'Cushioning protects corns, calluses and prominent joints from rubbing.' },
-				{ icon: 'people', title: 'Activity advice', text: 'NYU Langone says limiting force on the foot, for example with low-impact activity, may relieve pain early on.' },
+				{ icon: 'people', title: 'Activity advice', text: 'Limiting force on the foot, for example with low-impact activity, may relieve pain early on.' },
 				{ icon: 'prints', title: 'Movement and exercise', text: 'Gentle exercises keep the joints moving, matched to your type of arthritis.' },
 				{ icon: 'cross', title: 'Medical care', text: 'Medication, injections and surgery are discussed with your doctor or a specialist.' },
 			],
@@ -79,7 +79,7 @@ const page: DesignedPage = {
 				{ label: 'Medical care', left: 'Pain relief, injections, surgery', right: 'Disease-modifying medicines from a specialist' },
 				{ label: 'Referral', left: 'Not needed to book', right: 'Your doctor manages the medicines' },
 			],
-			note: 'General information only. Arthritis Australia says podiatrists can help people with osteoarthritis, rheumatoid arthritis, psoriatic arthritis and gout. Your doctor decides on medicines and tests.',
+			note: 'General information only. Podiatrists can help people with osteoarthritis, rheumatoid arthritis, psoriatic arthritis and gout. Your doctor decides on medicines and tests.',
 		},
 		{
 			type: 'band',
@@ -164,7 +164,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and orthotics, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether arthritis care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

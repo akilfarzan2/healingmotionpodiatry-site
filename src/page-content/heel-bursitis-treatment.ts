@@ -35,7 +35,7 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is heel bursitis?',
 			paragraphs: [
-				'Heel bursitis is inflammation of a bursa near the heel, a small fluid-filled sac that cushions moving parts. Cleveland Clinic says it causes pain and swelling in or behind the heel. Heel bursitis treatment starts with working out which bursa is sore and which structures around it are involved.',
+				'Heel bursitis is inflammation of a bursa near the heel, a small fluid-filled sac that cushions moving parts. It causes pain and swelling in or behind the heel. Heel bursitis treatment starts with working out which bursa is sore and which structures around it are involved.',
 				'The usual site is the back of the heel, where the Achilles tendon meets the bone, and bursitis there is called retrocalcaneal bursitis. Pain builds with walking, running or tight shoes, and a swollen, tender spot can appear beside the tendon. A bump on the heel bone can add to the rubbing.',
 				'A podiatrist examines your heel, ankle and calf, checks your shoes and explains the cause before planning treatment.',
 			],
@@ -56,7 +56,7 @@ const page: DesignedPage = {
 			tone: 'soft',
 			eyebrow: 'Types',
 			h2: 'The two types of bursitis at the back of the heel',
-			intro: 'Cleveland Clinic names two main types of bursitis in the heel, retrocalcaneal and subcutaneous calcaneal, depending on which bursa is inflamed. Both sit beside the Achilles tendon, and a bony bump on the heel can irritate either.',
+			intro: 'There are two main types of bursitis in the heel, retrocalcaneal and subcutaneous calcaneal, depending on which bursa is inflamed. Both sit beside the Achilles tendon, and a bony bump on the heel can irritate either.',
 			cards: [
 				{ icon: 'drop', title: 'Retrocalcaneal bursitis', text: 'This bursa sits between the Achilles tendon and the heel bone, so it can be squeezed when the ankle bends, especially with a bony bump.' },
 				{ icon: 'shoe', title: 'Subcutaneous calcaneal bursitis', text: 'This bursa sits between the skin and the back of the tendon. Tight shoes pressing on the back of the heel can inflame it.' },
@@ -106,7 +106,7 @@ const page: DesignedPage = {
 				{ label: 'On its own', left: 'Rarely the only problem at the tendon insertion', right: 'Often the main problem at the insertion' },
 				{ label: 'Treatment focus', left: 'Reduce pressure and friction, then rebuild', right: 'Progressive loading of the tendon' },
 			],
-			note: 'General information only. An Australian Family Physician review of heel pain says insertional pain should be treated holistically as a tendinopathy, because the bursa is rarely affected in isolation. Your assessment decides which applies to you.',
+			note: 'General information only. Insertional heel pain should be treated holistically as a tendinopathy, because the bursa is rarely affected in isolation. Your assessment decides which applies to you.',
 		},
 		{
 			type: 'panels',
@@ -147,9 +147,9 @@ const page: DesignedPage = {
 			h2: 'Recovery facts worth knowing before you book',
 			intro: 'Recovery from bursitis ranges from a few weeks to many months, according to these published figures. Your own timeline depends on the cause, your shoes and how long the heel has been sore.',
 			tiles: [
-				{ icon: 'calendar', visual: 'check', value: '2 to 3 weeks', label: 'Mild cases', text: 'Cleveland Clinic says most people feel better after two to three weeks of home treatment.' },
-				{ icon: 'clock', visual: 'steps', value: '6 to 12 months', label: 'Serious cases', text: 'Cleveland Clinic says more serious cases may take six to 12 months, and a foot and ankle surgeon may be involved if pain has not improved by then.' },
-				{ icon: 'doctor', visual: 'check', value: 'Rarely', label: 'Steroid injection', text: 'Cleveland Clinic says a steroid injection is used only in rare cases, and it is a decision for your GP or a specialist.' },
+				{ icon: 'calendar', visual: 'check', value: '2 to 3 weeks', label: 'Mild cases', text: 'Most people feel better after two to three weeks of home treatment.' },
+				{ icon: 'clock', visual: 'steps', value: '6 to 12 months', label: 'Serious cases', text: 'More serious cases may take six to 12 months, and a foot and ankle surgeon may be involved if pain has not improved by then.' },
+				{ icon: 'doctor', visual: 'check', value: 'Rarely', label: 'Steroid injection', text: 'A steroid injection is used only in rare cases, and it is a decision for your GP or a specialist.' },
 			],
 		},
 		{
@@ -163,7 +163,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Extras policies often rebate podiatry consultations up to an annual limit, and some rebate orthotics. Check your fund before you book.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether care fits within your plan. DVA and compensable patients should ask about referral requirements first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

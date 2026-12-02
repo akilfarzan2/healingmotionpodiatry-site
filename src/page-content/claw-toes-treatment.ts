@@ -32,8 +32,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What are claw toes?',
 			paragraphs: [
-				'Claw toes are toes that curl into a claw-like shape, bent upwards at the joint at the ball of the foot and downwards at the middle joints. Cleveland Clinic says they can happen in any toe but are most common in the middle three, and that the joints can stick in the bent position over time.',
-				'FootCareMD says the toes dig into the soles of shoes and cause painful calluses on top of or at the tips of the toes. Symptoms may include stiff toes, corns and difficulty fitting shoes. The cause is often nerve or muscle weakness, so the toes need an assessment and not only a roomier shoe.',
+				'Claw toes are toes that curl into a claw-like shape, bent upwards at the joint at the ball of the foot and downwards at the middle joints. They can happen in any toe but are most common in the middle three, and the joints can stick in the bent position over time.',
+				'The toes dig into the soles of shoes and cause painful calluses on top of or at the tips of the toes. Symptoms may include stiff toes, corns and difficulty fitting shoes. The cause is often nerve or muscle weakness, so the toes need an assessment and not only a roomier shoe.',
 				'A podiatrist examines the toes, foot and walking pattern, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
 			aside: {
@@ -79,7 +79,7 @@ const page: DesignedPage = {
 				{ label: 'Early care', left: 'Footwear, padding, orthotics', right: 'Footwear, padding, orthotics' },
 				{ label: 'Cause check', left: 'Nerve and muscle causes ruled out', right: 'Joint flexibility checked' },
 			],
-			note: 'General information only. OrthoInfo says it is important to determine whether the clawing is flexible or rigid, and that understanding the underlying cause will affect treatment options.',
+			note: 'General information only. It is important to determine whether the clawing is flexible or rigid, and understanding the underlying cause will affect treatment options.',
 		},
 		{
 			type: 'band',
@@ -148,8 +148,8 @@ const page: DesignedPage = {
 			h2: 'Claw toe facts worth knowing before you book',
 			intro: 'Claw toe facts worth knowing before you book show what causes claw toes and what conservative care can do, and your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'pulse', visual: 'check', value: 'Often nerve damage', label: 'Common cause', text: 'FootCareMD says claw toes are often the result of nerve damage from diseases such as diabetes.' },
-				{ icon: 'foot', visual: 'steps', value: 'Middle three toes', label: 'Most affected', text: 'Cleveland Clinic says claw toes are most common in the middle three toes.' },
+				{ icon: 'pulse', visual: 'check', value: 'Often nerve damage', label: 'Common cause', text: 'Claw toes are often the result of nerve damage from diseases such as diabetes.' },
+				{ icon: 'foot', visual: 'steps', value: 'Middle three toes', label: 'Most affected', text: 'Claw toes are most common in the middle three toes.' },
 				{ icon: 'shoe', visual: 'check', value: 'Shoes and orthoses', label: 'Conservative care', text: 'A 2025 review says shoe modifications and orthoses may alleviate symptoms in lesser toe deformities.' },
 			],
 		},
@@ -164,7 +164,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and orthotics, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether claw toe care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

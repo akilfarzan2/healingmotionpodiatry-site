@@ -34,8 +34,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is sesamoiditis?',
 			paragraphs: [
-				'Sesamoiditis means one or both of the two tiny sesamoid bones under your big toe joint are irritated and inflamed along with their tendons, and Cleveland Clinic calls it a common cause of pain in the ball of the foot. The bones sit inside the tendons and absorb shock each time you push off.',
-				'It usually builds slowly from repeated strain. Runners, ballet dancers and people who wear high heels often get it, and NHS Lanarkshire says young active people are most commonly affected and that the inner sesamoid is usually the one that hurts. High arches and bunions add load to the area.',
+				'Sesamoiditis means one or both of the two tiny sesamoid bones under your big toe joint are irritated and inflamed along with their tendons, and it is a common cause of pain in the ball of the foot. The bones sit inside the tendons and absorb shock each time you push off.',
+				'It usually builds slowly from repeated strain. Runners, ballet dancers and people who wear high heels often get it, and young active people are most commonly affected and that the inner sesamoid is usually the one that hurts. High arches and bunions add load to the area.',
 				'A podiatrist for sesamoid pain examines the joint, reviews your shoes and activity, and refers for X-ray when it will change the plan.',
 			],
 			aside: {
@@ -65,7 +65,7 @@ const page: DesignedPage = {
 				{ label: 'X-ray', left: 'Normal, or used to rule out a break', right: 'Jagged edges show a fracture' },
 				{ label: 'Recovery', left: 'Settles as load is reduced', right: 'May take several months' },
 			],
-			note: 'General information only. OrthoInfo notes that some people have a sesamoid in two parts with smooth edges, which can look like a fracture, so your examination and imaging decide.',
+			note: 'General information only. Some people have a sesamoid in two parts with smooth edges, which can look like a fracture, so your examination and imaging decide.',
 		},
 		{
 			type: 'band',
@@ -151,8 +151,8 @@ const page: DesignedPage = {
 			intro: 'Sesamoiditis facts worth knowing before you book explain why the care is about load and patience, and your own plan depends on your assessment.',
 			tiles: [
 				{ icon: 'bone', value: '2 bones', label: 'The sesamoids', text: 'Two tiny bones sit in the tendon under the big toe joint, and the inner one more often causes pain.' },
-				{ icon: 'clock', visual: 'steps', value: 'No quick fix', label: 'Recovery', text: 'NHS Lanarkshire says symptoms will not improve overnight, so care is about steady load changes.' },
-				{ icon: 'scan', visual: 'check', value: 'X-ray', label: 'Rules out a break', text: 'OrthoInfo says X-rays of the forefoot help tell sesamoiditis from a fracture or a two-part sesamoid.' },
+				{ icon: 'clock', visual: 'steps', value: 'No quick fix', label: 'Recovery', text: 'Symptoms will not improve overnight, so care is about steady load changes.' },
+				{ icon: 'scan', visual: 'check', value: 'X-ray', label: 'Rules out a break', text: 'X-rays of the forefoot help tell sesamoiditis from a fracture or a two-part sesamoid.' },
 			],
 		},
 		{
@@ -166,7 +166,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'See whether your extras policy covers podiatry and orthotics, and how much of the yearly limit remains. Funds differ on cover and caps.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask if big toe joint care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

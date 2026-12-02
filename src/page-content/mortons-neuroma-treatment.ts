@@ -35,8 +35,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is Morton’s neuroma?',
 			paragraphs: [
-				'Morton’s neuroma is a damaged, enlarged nerve in the forefoot, usually behind and between the third and fourth toes, that causes sharp or burning pain, according to Mayo Clinic. Despite the name, it is thickened nerve tissue, not a tumour.',
-				'The exact cause is not known, but Mayo Clinic says it is likely related to pressure on the nerve, and high-heeled or narrow shoes can worsen it. Cleveland Clinic says it can feel like a stone in your shoe or like stepping on a marble.',
+				'Morton’s neuroma is a damaged, enlarged nerve in the forefoot, usually behind and between the third and fourth toes, that causes sharp or burning pain. Despite the name, it is thickened nerve tissue, not a tumour.',
+				'The exact cause is not known, but it is likely related to pressure on the nerve, and high-heeled or narrow shoes can worsen it. It can feel like a stone in your shoe or like stepping on a marble.',
 				'A podiatrist for Morton’s neuroma examines the forefoot, checks your shoes and activity, and refers for imaging when it will change the plan.',
 			],
 			aside: {
@@ -56,14 +56,14 @@ const page: DesignedPage = {
 			tone: 'soft',
 			eyebrow: 'Treatment options',
 			h2: 'Treatment for Morton’s neuroma: what can help',
-			intro: 'Treatment for Morton’s neuroma starts with avoiding aggravating activity and changing footwear, Mayo Clinic says, and your podiatrist chooses from these options after your assessment.',
+			intro: 'Treatment for Morton’s neuroma starts with avoiding aggravating activity and changing footwear, and your podiatrist chooses from these options after your assessment.',
 			cards: [
 				{ icon: 'shoe', title: 'Wider footwear', text: 'Shoes with a wide toe box and a low heel stop the toes squeezing the nerve.' },
 				{ icon: 'insole', title: 'Padding and inserts', text: 'A padded insert cushions and supports the forefoot, easing pressure on the nerve.' },
 				{ icon: 'ruler', title: 'Orthotics', text: 'Custom orthotics can shift load away from the sore space for longer-term care.', href: '/custom-orthotics' },
 				{ icon: 'sport', title: 'Activity changes', text: 'Cutting back running, jumping and dancing for a few weeks lets the nerve settle.' },
 				{ icon: 'bandage', title: 'Injection referral', text: 'A guided corticosteroid injection is a GP or specialist decision, and you are referred when it is suitable.' },
-				{ icon: 'doctor', title: 'Surgery referral', text: 'Mayo Clinic says surgery is for when other treatments fail, and it can leave permanent numbness in the toes.' },
+				{ icon: 'doctor', title: 'Surgery referral', text: 'Surgery is for when other treatments fail, and it can leave permanent numbness in the toes.' },
 			],
 		},
 		{
@@ -95,7 +95,7 @@ const page: DesignedPage = {
 				{ label: 'Relief', left: 'Rest or taking shoes off', right: 'Rest and softer, roomier shoes' },
 				{ label: 'Imaging', left: 'Ultrasound or MRI when needed', right: 'X-ray to rule out a fracture' },
 			],
-			note: 'General information only. Mayo Clinic and Cleveland Clinic describe the nerve pattern above, and NHS lists a neuroma among several causes of ball of foot pain, so your examination decides.',
+			note: 'General information only. A neuroma is one of several causes of ball of foot pain, so your examination decides.',
 		},
 		{
 			type: 'band',
@@ -167,7 +167,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check if your extras policy includes podiatry and orthotics and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether forefoot care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

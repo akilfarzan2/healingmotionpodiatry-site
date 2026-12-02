@@ -38,8 +38,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is Achilles tendon pain?',
 			paragraphs: [
-				'The Achilles tendon is the band of tissue that joins your calf muscles to your heel bone, and Achilles tendon pain means that tendon is overloaded or irritated. Healthdirect names Achilles tendinopathy, often called Achilles tendonitis, as one of the most common causes of heel pain. Achilles tendon pain treatment begins with finding where in the tendon the pain sits.',
-				'Pain, stiffness and swelling are the usual signs. Sports Medicine Australia describes morning pain and stiffness that eases as the tendon warms up. Mid-portion pain sits in the body of the tendon, and insertional pain sits where it meets the heel bone.',
+				'The Achilles tendon is the band of tissue that joins your calf muscles to your heel bone, and Achilles tendon pain means that tendon is overloaded or irritated. Achilles tendinopathy, often called Achilles tendonitis, is one of the most common causes of heel pain. Achilles tendon pain treatment begins with finding where in the tendon the pain sits.',
+				'Pain, stiffness and swelling are the usual signs. Morning pain and stiffness that eases as the tendon warms up is typical. Mid-portion pain sits in the body of the tendon, and insertional pain sits where it meets the heel bone.',
 				'A podiatrist for Achilles tendon pain examines the tendon, calf and foot, reviews your shoes and training, and builds a plan around how you load the tendon.',
 			],
 			aside: {
@@ -67,7 +67,7 @@ const page: DesignedPage = {
 				{ label: 'Common trigger', left: 'Overload after a sudden change in activity', right: 'Calf tightness and compression at the attachment' },
 				{ label: 'Treatment focus', left: 'Progressive loading of the tendon', right: 'Progressive loading, plus shoes and heel lifts' },
 			],
-			note: 'General information only. Insertional Achilles pain and heel bursitis often overlap, so both are assessed. Physiopedia places insertional pain within 2 cm of the heel bone.',
+			note: 'General information only. Insertional Achilles pain and heel bursitis often overlap, so both are assessed. Insertional pain sits within 2 cm of the heel bone.',
 		},
 		{
 			type: 'band',
@@ -153,9 +153,9 @@ const page: DesignedPage = {
 			h2: 'Achilles tendon facts worth knowing before you book',
 			intro: 'Achilles tendon pain is common, needs checking when it lingers and can take months to settle, according to these three published figures. Your own timeline depends on the tendon, your load and your footwear.',
 			tiles: [
-				{ icon: 'sport', visual: 'range', range: { from: 0, to: 24, max: 100, unit: '%' }, value: 'About 24%', label: 'Athletes affected', text: 'Cleveland Clinic says about 24% of athletes will develop an Achilles tendon injury in their lifetimes.' },
-				{ icon: 'clock', visual: 'check', value: '30 minutes', label: 'When to get it checked', text: 'Sports Medicine Australia advises seeing a health practitioner if stiffness lasts longer than 30 minutes or pain does not improve with activity.' },
-				{ icon: 'calendar', visual: 'steps', value: 'A few months', label: 'Time to improve', text: 'Cleveland Clinic says it may take a few months for pain to improve, especially if symptoms have already lasted for months.' },
+				{ icon: 'sport', visual: 'range', range: { from: 0, to: 24, max: 100, unit: '%' }, value: 'About 24%', label: 'Athletes affected', text: 'About 24% of athletes will develop an Achilles tendon injury in their lifetimes.' },
+				{ icon: 'clock', visual: 'check', value: '30 minutes', label: 'When to get it checked', text: 'Seeing a health practitioner if stiffness lasts longer than 30 minutes or pain does not improve with activity.' },
+				{ icon: 'calendar', visual: 'steps', value: 'A few months', label: 'Time to improve', text: 'It may take a few months for pain to improve, especially if symptoms have already lasted for months.' },
 			],
 		},
 		{
@@ -169,7 +169,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Many extras policies rebate podiatry visits up to an annual limit, and some rebate orthotics. Check your cover and remaining limit first.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether care fits within your plan. DVA and compensable patients should ask about referral requirements first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

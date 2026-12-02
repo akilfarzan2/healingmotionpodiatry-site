@@ -37,8 +37,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is an ankle sprain?',
 			paragraphs: [
-				'A sprained ankle happens when you roll the ankle and overstretch or tear one or more ligaments, the bands that hold the joint together. Healthdirect says it most often happens when the foot points down and twists inwards, such as stepping into a hole or changing direction while running.',
-				'Better Health Channel calls ankle sprains one of the most common sports injuries. Swelling, bruising, pain and difficulty putting weight on the ankle are the usual signs. You are more likely to sprain an ankle if you play sport, have sprained it before or wear shoes that do not suit the activity.',
+				'A sprained ankle happens when you roll the ankle and overstretch or tear one or more ligaments, the bands that hold the joint together. It most often happens when the foot points down and twists inwards, such as stepping into a hole or changing direction while running.',
+				'Ankle sprains are one of the most common sports injuries. Swelling, bruising, pain and difficulty putting weight on the ankle are the usual signs. You are more likely to sprain an ankle if you play sport, have sprained it before or wear shoes that do not suit the activity.',
 				'A podiatrist examines the ankle, foot and walking pattern, checks your shoes, and refers for imaging or medical care when the injury needs it.',
 			],
 			aside: {
@@ -61,9 +61,9 @@ const page: DesignedPage = {
 			intro: 'Ankles sprain from sport, uneven ground, footwear and an earlier sprain that never fully recovered, and a podiatrist looks at the foot and the way you walk as well as the ankle.',
 			cards: [
 				{ icon: 'people', title: 'Sport and sudden turns', text: 'Netball, basketball, tennis and running all involve landing, jumping and changing direction.' },
-				{ icon: 'pin', title: 'Uneven ground', text: 'Healthdirect lists stepping unexpectedly into a hole as a common cause.' },
-				{ icon: 'pulse', title: 'A previous sprain', text: 'Healthdirect says an earlier sprain makes another more likely, and an ankle that does not heal properly can stay unstable.' },
-				{ icon: 'shoe', title: 'Unsuitable shoes', text: 'Shoes that do not suit the activity add to the risk, as healthdirect notes.' },
+				{ icon: 'pin', title: 'Uneven ground', text: 'Stepping unexpectedly into a hole is a common cause.' },
+				{ icon: 'pulse', title: 'A previous sprain', text: 'An earlier sprain makes another more likely, and an ankle that does not heal properly can stay unstable.' },
+				{ icon: 'shoe', title: 'Unsuitable shoes', text: 'Shoes that do not suit the activity add to the risk.' },
 				{ icon: 'arch', title: 'Foot position', text: 'A foot that rolls out or in changes how load reaches the ankle, which an assessment can show.' },
 				{ icon: 'heart', title: 'Weak or stiff ankles', text: 'Limited movement and poor balance after an injury are what rehabilitation works on.' },
 			],
@@ -73,7 +73,7 @@ const page: DesignedPage = {
 			id: 'sprain-or-broken-bone',
 			eyebrow: 'Sprain or something more?',
 			h2: 'Sprained ankle or a broken bone: who to see first',
-			intro: 'A sprained ankle can usually start with a podiatrist, and this table shows the signs that mean a doctor comes first, because healthdirect says an x-ray may be needed to rule out broken bones.',
+			intro: 'A sprained ankle can usually start with a podiatrist, and this table shows the signs that mean a doctor comes first, because an x-ray may be needed to rule out broken bones.',
 			left: { title: 'Podiatry assessment', tag: 'Sprain, stiffness, recurring rolls' },
 			right: { title: 'Doctor first', tag: 'Possible break or serious injury' },
 			rows: [
@@ -84,7 +84,7 @@ const page: DesignedPage = {
 				{ label: 'Care', left: 'Taping, bracing, exercises, footwear', right: 'Medical treatment as directed' },
 				{ label: 'Referral', left: 'Not needed to book', right: 'GP or urgent care' },
 			],
-			note: 'General information only. Healthdirect says to see a doctor if you cannot put weight on your ankle, it looks deformed, or pain, swelling or stiffness are not getting better or are getting worse.',
+			note: 'General information only. See a doctor if you cannot put weight on your ankle, it looks deformed, or pain, swelling or stiffness are not getting better or are getting worse.',
 		},
 		{
 			type: 'band',
@@ -119,7 +119,7 @@ const page: DesignedPage = {
 			id: 'when-ankle-sprain-treatment-is-not-next',
 			eyebrow: 'Honest advice',
 			h2: 'When podiatry is not the first step for an ankle sprain',
-			intro: 'It is not the first step when you cannot put weight on the ankle or it looks out of shape. Healthdirect says to see a doctor in either case.',
+			intro: 'It is not the first step when you cannot put weight on the ankle or it looks out of shape. See a doctor in either case.',
 			yes: {
 				title: 'Book a podiatry assessment when',
 				items: [
@@ -153,9 +153,9 @@ const page: DesignedPage = {
 			h2: 'Ankle sprain facts worth knowing before you book',
 			intro: 'Ankle sprain facts worth knowing before you book show how long recovery can take, and your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'clock', visual: 'steps', value: '4 to 6 weeks', label: 'Usual healing', text: 'Healthdirect says most ankle sprains take 4 to 6 weeks to heal.' },
-				{ icon: 'calendar', visual: 'range', range: { from: 0, to: 12, max: 12, unit: ' months' }, value: 'Up to 12 months', label: 'Lingering discomfort', text: 'Healthdirect says some people continue to feel discomfort in the ankle for up to 12 months.' },
-				{ icon: 'cross', visual: 'check', value: 'First 48 hours', label: 'Anti-inflammatories', text: 'Healthdirect says medicines such as ibuprofen should only be taken in the first 48 hours after the injury.' },
+				{ icon: 'clock', visual: 'steps', value: '4 to 6 weeks', label: 'Usual healing', text: 'Most ankle sprains take 4 to 6 weeks to heal.' },
+				{ icon: 'calendar', visual: 'range', range: { from: 0, to: 12, max: 12, unit: ' months' }, value: 'Up to 12 months', label: 'Lingering discomfort', text: 'Some people continue to feel discomfort in the ankle for up to 12 months.' },
+				{ icon: 'cross', visual: 'check', value: 'First 48 hours', label: 'Anti-inflammatories', text: 'Medicines such as ibuprofen should only be taken in the first 48 hours after the injury.' },
 			],
 		},
 		{
@@ -169,7 +169,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry, braces and orthotics, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether ankle care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

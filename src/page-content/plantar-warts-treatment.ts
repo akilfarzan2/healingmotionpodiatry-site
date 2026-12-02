@@ -32,8 +32,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What are plantar warts?',
 			paragraphs: [
-				'Plantar warts are warts on the sole of the foot. Better Health Channel says warts are infections in the skin caused by the human papillomavirus, and that there are more than 100 types. Plantar warts are common in childhood, and some estimates suggest up to one in five children have warts.',
-				'On the sole, pressure pushes a wart inwards, so it can feel like walking on a stone, and it can look like a corn. Healthdirect says warts are usually harmless and most do not cause pain, but a painful plantar wart is worth assessing, and so is any growth you are unsure about.',
+				'Plantar warts are warts on the sole of the foot. Warts are infections in the skin caused by the human papillomavirus, and there are more than 100 types. Plantar warts are common in childhood, and some estimates suggest up to one in five children have warts.',
+				'On the sole, pressure pushes a wart inwards, so it can feel like walking on a stone, and it can look like a corn. Warts are usually harmless and most do not cause pain, but a painful plantar wart is worth assessing, and so is any growth you are unsure about.',
 				'A podiatrist examines the wart, sole of the foot and skin, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
 			aside: {
@@ -79,7 +79,7 @@ const page: DesignedPage = {
 				{ label: 'Care', left: 'Wart treatment options', right: 'Removal and pressure relief' },
 				{ label: 'Referral', left: 'Not needed to book', right: 'Not needed to book' },
 			],
-			note: 'General information only. Better Health Channel says warts are skin infections caused by HPV, and that without medical treatment many go away by themselves.',
+			note: 'General information only. Warts are skin infections caused by HPV, and without medical treatment many go away by themselves.',
 		},
 		{
 			type: 'band',
@@ -148,8 +148,8 @@ const page: DesignedPage = {
 			h2: 'Plantar wart facts worth knowing before you book',
 			intro: 'Plantar wart facts worth knowing before you book show how common warts are and what the evidence says about treatment, and your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'people', visual: 'range', range: { from: 0, to: 20, max: 100, unit: '%' }, value: '1 in 5', label: 'Children with warts', text: 'Better Health Channel says some estimates suggest up to one in five children have warts.' },
-				{ icon: 'search', visual: 'check', value: '100 plus types', label: 'Of HPV', text: 'Better Health Channel says more than 100 types of HPV cause the different kinds of warts.' },
+				{ icon: 'people', visual: 'range', range: { from: 0, to: 20, max: 100, unit: '%' }, value: '1 in 5', label: 'Children with warts', text: 'Some estimates suggest up to one in five children have warts.' },
+				{ icon: 'search', visual: 'check', value: '100 plus types', label: 'Of HPV', text: 'More than 100 types of HPV cause the different kinds of warts.' },
 				{ icon: 'shield', visual: 'steps', value: 'No single treatment', label: 'Works for everyone', text: 'A 2021 systematic review says none of the treatments for plantar warts has been shown to be effective in all patients.' },
 			],
 		},
@@ -164,7 +164,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and dressings, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether wart care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

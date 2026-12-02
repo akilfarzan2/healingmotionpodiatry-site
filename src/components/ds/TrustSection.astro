@@ -1,0 +1,24 @@
+---
+// Trust strip under the home hero: short badges, plain text, visible without scripts.
+import DsIcon from './DsIcon.astro';
+import type { TrustSection } from '../../lib/sections';
+
+interface Props {
+	section: TrustSection;
+}
+
+const { section } = Astro.props;
+---
+
+<section class="hts" aria-label="Why people book with us">
+	<div class="ds-container ds-container--20">
+		<ul class="hts__list">
+			{section.items.map((item) => (
+				<li class="hts__item">
+					<span class="hts__icon"><DsIcon name={item.icon} /></span>
+					<span class="hts__copy"><strong>{item.title}</strong><span>{item.text}</span></span>
+				</li>
+			))}
+		</ul>
+	</div>
+</section>

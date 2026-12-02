@@ -67,9 +67,9 @@ const page: DesignedPage = {
 			h2: 'Which sources does the clinic rely on?',
 			intro: 'Funding facts come from government sources, and clinical facts come from published research and public health bodies.',
 			tiles: [
-				{ icon: 'card', visual: 'check', value: 'Services Australia', label: 'Funding facts', text: 'Medicare, bulk billing and the Medicare Benefits Schedule item numbers.' },
+				{ icon: 'card', visual: 'check', value: 'Funding rules', label: 'Funding facts', text: 'Medicare, bulk billing and the Medicare Benefits Schedule item numbers.' },
 				{ icon: 'search', visual: 'check', value: 'Published research', label: 'Clinical facts', text: 'Journal articles and clinical guidelines, quoted for what they say.' },
-				{ icon: 'heart', visual: 'check', value: 'healthdirect', label: 'Public advice', text: 'Australian public health information, used to check plain-language advice.' },
+				{ icon: 'heart', visual: 'check', value: 'Public health', label: 'Public advice', text: 'Australian public health information, used to check plain-language advice.' },
 			],
 		},
 		{

@@ -33,7 +33,7 @@ const page: DesignedPage = {
 			h2: 'What is a corn?',
 			paragraphs: [
 				'A corn is a small area of thick, hard skin with a dense core that presses inwards and can be painful. Corns form where the skin is under repeated pressure or rubbing, and they commonly appear on the tops of toes, between the toes and under the ball of the foot.',
-				'A 1989 survey of 96 people aged 80 and over found corns or callus were among the most common foot problems. NHS says a podiatrist may cut away the corn and fit soft pads or insoles. The corn is only one part of the problem, so the pressure behind it is assessed too.',
+				'A 1989 survey of 96 people aged 80 and over found corns or callus were among the most common foot problems. A podiatrist may cut away the corn and fit soft pads or insoles. The corn is only one part of the problem, so the pressure behind it is assessed too.',
 				'A podiatrist examines the corn, toe and foot pressure, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
 			aside: {
@@ -57,7 +57,7 @@ const page: DesignedPage = {
 			cards: [
 				{ icon: 'scissors', title: 'Safe removal', text: 'The hard skin and core are carefully removed, which takes pressure off the sore spot.' },
 				{ icon: 'heart', title: 'Soft padding', text: 'Pads and cushions spread pressure away from the corn and protect the skin.' },
-				{ icon: 'insole', title: 'Insoles and orthotics', text: 'NHS lists specially made soft insoles to take pressure off the painful area.', href: '/custom-orthotics' },
+				{ icon: 'insole', title: 'Insoles and orthotics', text: 'Specially made soft insoles take pressure off the painful area.', href: '/custom-orthotics' },
 				{ icon: 'shoe', title: 'Footwear advice', text: 'Shoes with room for the toes stop the corn being pressed and rubbed.' },
 				{ icon: 'drop', title: 'Skin care', text: 'Softening creams and moisturising keep the skin supple between visits.' },
 				{ icon: 'search', title: 'Cause check', text: 'Toe shape, bony areas and the way you walk are assessed.', href: '/hammer-toes-treatment' },
@@ -79,7 +79,7 @@ const page: DesignedPage = {
 				{ label: 'Care', left: 'Removal and pressure relief', right: 'Callus is reduced, a wart is treated' },
 				{ label: 'Referral', left: 'Not needed to book', right: 'Not needed to book' },
 			],
-			note: 'General information only. NHS covers corns and calluses together, saying a podiatrist may cut away the corn or callus, use patches or creams, and fit soft pads or insoles.',
+			note: 'General information only. A podiatrist may cut away the corn or callus, use patches or creams, and fit soft pads or insoles.',
 		},
 		{
 			type: 'band',
@@ -114,7 +114,7 @@ const page: DesignedPage = {
 			id: 'when-corn-removal-treatment-is-not-next',
 			eyebrow: 'Honest advice',
 			h2: 'When corn removal is not the next step',
-			intro: 'It is not the next step when the corn is hot, red, swollen or oozing, or you have a fever. NHS says a GP can give antibiotics if a corn is infected.',
+			intro: 'It is not the next step when the corn is hot, red, swollen or oozing, or you have a fever. A GP can give antibiotics if a corn is infected.',
 			yes: {
 				title: 'Book a podiatry assessment when',
 				items: [
@@ -150,7 +150,7 @@ const page: DesignedPage = {
 			tiles: [
 				{ icon: 'foot', visual: 'check', value: 'Among the most common', label: 'Foot problems at 80 plus', text: 'A 1989 survey of 96 people aged 80 and over found corns or callus among the commonest foot problems.' },
 				{ icon: 'people', visual: 'steps', value: '292 people', label: 'Pressure study', text: 'A 2007 study of 292 older people found plantar pressures were higher under callused regions of the foot.' },
-				{ icon: 'insole', visual: 'check', value: 'Soft insoles', label: 'Pressure relief', text: 'NHS lists specially made soft pads or insoles to take pressure off the painful area.' },
+				{ icon: 'insole', visual: 'check', value: 'Soft insoles', label: 'Pressure relief', text: 'Specially made soft pads or insoles take pressure off the painful area.' },
 			],
 		},
 		{
@@ -164,7 +164,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and insoles, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether corn care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

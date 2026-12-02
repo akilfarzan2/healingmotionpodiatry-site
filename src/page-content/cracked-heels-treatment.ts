@@ -33,7 +33,7 @@ const page: DesignedPage = {
 			h2: 'What are cracked heels?',
 			paragraphs: [
 				'Cracked heels, also called heel fissures, are splits in the thick, dry skin around the edge of the heel. A 2017 systematic review says xerosis, or dryness of the skin of the foot, is common and can lead to discomfort and predispose to infection. Deep cracks can be painful and may bleed.',
-				'DermNet says dry skin lacks moisture in the outer layer of the skin, which results in cracks, and that nearly everyone older than 60 has dry skin. The thick hard skin around the heel splits when it is dry and under load, so care involves both the skin and the pressure on the heel.',
+				'Dry skin lacks moisture in the outer layer of the skin, which results in cracks, and nearly everyone older than 60 has dry skin. The thick hard skin around the heel splits when it is dry and under load, so care involves both the skin and the pressure on the heel.',
 				'A podiatrist examines the heels, skin and foot pressure, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
 			aside: {
@@ -79,7 +79,7 @@ const page: DesignedPage = {
 				{ label: 'Infection', left: 'No redness or discharge', right: 'Checked and referred if needed' },
 				{ label: 'Referral', left: 'Not applicable', right: 'Not needed to book' },
 			],
-			note: 'General information only. Diabetes Australia recommends regular foot checks, and cracks that are deep, red, hot or draining need prompt attention.',
+			note: 'General information only. Regular foot checks are recommended, and cracks that are deep, red, hot or draining need prompt attention.',
 		},
 		{
 			type: 'band',
@@ -148,7 +148,7 @@ const page: DesignedPage = {
 			h2: 'Cracked heel facts worth knowing before you book',
 			intro: 'Cracked heel facts worth knowing before you book show how common dry skin is and what the evidence says, and your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'people', visual: 'check', value: 'Over 60', label: 'Nearly everyone', text: 'DermNet says nearly everyone older than 60 has dry skin.' },
+				{ icon: 'people', visual: 'check', value: 'Over 60', label: 'Nearly everyone', text: 'Nearly everyone older than 60 has dry skin.' },
 				{ icon: 'drop', visual: 'check', value: 'No set formulation', label: 'Evidence', text: 'A 2017 systematic review found no evidence-based recommendations on which moisturiser formulation suits foot xerosis.' },
 				{ icon: 'people', visual: 'steps', value: '70 patients', label: 'Ointment trial', text: 'A 1998 trial of 70 patients compared a salicylic acid and urea ointment with ammonium lactate lotion for dry feet.' },
 			],
@@ -164,7 +164,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and heel products, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether heel care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

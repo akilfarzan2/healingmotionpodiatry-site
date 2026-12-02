@@ -35,8 +35,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is a heel spur?',
 			paragraphs: [
-				'A heel spur, also called a calcaneal spur, is a bony growth on the underside of the heel bone. Cleveland Clinic notes most people do not know they have one until they see someone about heel pain. Heel spur treatment therefore starts with working out whether the spur is the problem.',
-				'The spur itself is not usually what hurts. Better Health Channel says pain may come from inflammation in the area, and Cleveland Clinic says pain blamed on a spur is usually caused by plantar fasciitis. That is why treating the tissue around the heel matters more than the bone growth.',
+				'A heel spur, also called a calcaneal spur, is a bony growth on the underside of the heel bone. Most people do not know they have one until they see someone about heel pain. Heel spur treatment therefore starts with working out whether the spur is the problem.',
+				'The spur itself is not usually what hurts. Pain may come from inflammation in the area, and pain blamed on a spur is usually caused by plantar fasciitis. That is why treating the tissue around the heel matters more than the bone growth.',
 				'A podiatrist for heel spur pain examines your heel and foot, reviews your shoes and activity, and refers for X-ray when it will change the plan.',
 			],
 			aside: {
@@ -66,7 +66,7 @@ const page: DesignedPage = {
 				{ label: 'Treatment focus', left: 'The cause of the pain, not the bone', right: 'Footwear, taping, stretching, strengthening, orthotics' },
 				{ label: 'Surgery', left: 'Rarely done to remove a spur', right: 'A last resort after other care has not helped' },
 			],
-			note: 'General information only. Better Health Channel and Cleveland Clinic say the spur itself is not usually the source of pain, while a 2009 systematic review of imaging found spur formation strongly associated with pain beneath the heel. An association is not a cause, so your assessment decides.',
+			note: 'General information only. The spur itself is not usually the source of pain, while a 2009 systematic review of imaging found spur formation strongly associated with pain beneath the heel. An association is not a cause, so your assessment decides.',
 		},
 		{
 			type: 'band',
@@ -152,9 +152,9 @@ const page: DesignedPage = {
 			h2: 'Heel spur facts worth knowing before you book',
 			intro: 'Treatment focuses on the tissue around the bone because most spurs cause no pain, and these three published points show why. Your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'bone', visual: 'range', range: { from: 0, to: 10, max: 100, unit: '%' }, value: 'About 1 in 10', label: 'No symptoms', text: 'Better Health Channel estimates about 1 in 10 Australians have heel spurs without any symptoms.' },
-				{ icon: 'scan', visual: 'check', value: 'X-ray', label: 'How a spur is found', text: 'A spur can only be seen on X-ray, and Cleveland Clinic names X-ray as one of the most common tests used to diagnose one.' },
-				{ icon: 'cross', visual: 'steps', value: 'Rarely', label: 'Surgery', text: 'Cleveland Clinic says healthcare providers rarely perform surgery to remove heel spurs. Treating the cause of the pain is the usual approach.' },
+				{ icon: 'bone', visual: 'range', range: { from: 0, to: 10, max: 100, unit: '%' }, value: 'About 1 in 10', label: 'No symptoms', text: 'About 1 in 10 Australians have heel spurs without any symptoms.' },
+				{ icon: 'scan', visual: 'check', value: 'X-ray', label: 'How a spur is found', text: 'A spur can only be seen on X-ray, and X-ray is one of the most common tests used to diagnose one.' },
+				{ icon: 'cross', visual: 'steps', value: 'Rarely', label: 'Surgery', text: 'Healthcare providers rarely perform surgery to remove heel spurs. Treating the cause of the pain is the usual approach.' },
 			],
 		},
 		{
@@ -168,7 +168,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras cover includes podiatry and orthotics, and how much of your annual limit remains. Cover and limits differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether care fits within your plan. DVA and compensable patients should ask about referral requirements first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

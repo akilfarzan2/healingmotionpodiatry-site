@@ -322,3 +322,23 @@
 .hl__areas .hl__chip svg:last-child { margin-left: auto; }
 @media (max-width: 1199px) { .hl__areas .hl__chips { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 56px; } }
 @media (max-width: 809px) { .hl__areas .hl__chips { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 50px; gap: 10px; } .hl__areas .hl__chip { padding: 0 10px; font-size: 14.5px; gap: 6px; } .hl__areas .hl__chip svg { display: none; } }
+
+/* ---------- Trust strip (under the hero) ---------- */
+.hts { padding: 8px 0 28px; }
+.hts__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+.hts__item { display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: #fff; border: 1px solid var(--ds-border-card-soft); border-radius: 18px; box-shadow: 0 14px 30px -22px rgba(19,24,47,.35); }
+.hts__icon { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 50%; background: var(--ds-color-icon-tint); color: var(--ds-color-accent); }
+.hts__icon svg { width: 22px; height: 22px; }
+.hts__copy { display: flex; flex-direction: column; min-width: 0; font-size: 14px; line-height: 1.3; color: var(--ds-text-muted); }
+.hts__copy strong { font-size: 15.5px; line-height: 1.25; color: var(--ds-heading); }
+.hts__item:first-child { background: var(--ds-color-icon-tint); border-color: transparent; }
+@media (max-width: 1199px) { .hts__list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 809px) { .hts { padding-bottom: 20px; } .hts__list { grid-template-columns: minmax(0, 1fr); gap: 10px; } .hts__item { padding: 12px 14px; } }
+
+/* ---------- Phone tap targets and small text (mobile pass) ---------- */
+@media (max-width: 809px) {
+	.hmp-card__link { min-height: 44px; }
+	.hl a[href^="tel:"] { display: inline-flex; align-items: center; min-height: 44px; }
+	.hh__float { font-size: 13px; }
+	.hh__float strong { font-size: 14px; }
+}

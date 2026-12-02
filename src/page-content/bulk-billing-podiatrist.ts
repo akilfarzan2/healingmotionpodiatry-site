@@ -43,7 +43,7 @@ const page: DesignedPage = {
 			cols: [
 				{ icon: 'doctor', title: 'A GP care plan', text: 'Your GP prepares a chronic condition management plan for a condition lasting six months or more, and refers you to podiatry.' },
 				{ icon: 'card', title: 'Medicare rebate', text: 'Medicare rebates up to 5 allied health visits a year under the plan. The rebate covers the consultation, not devices such as orthotics.' },
-				{ icon: 'people', title: 'The clinic’s billing', text: '{{bulk_billing}}. We confirm whether your visit is bulk billed or has a gap before you come in.' },
+				{ icon: 'people', title: 'The clinic’s billing', text: 'Consultations are bulk billed with a valid GP care plan. We confirm your fee before you come in.' },
 			],
 			guides: {
 				title: 'General price guides',
@@ -52,7 +52,7 @@ const page: DesignedPage = {
 					{ value: 'Up to 5', label: 'Visits a year', text: 'The plan covers up to 5 allied health visits in a calendar year, shared across allied health types.', range: { from: 0, to: 5, max: 10 } },
 				],
 			},
-			note: 'General guides only, not a quote. Fees are confirmed when you book. Sources, read November 2026: Services Australia, Medicare Benefits Schedule item 10962.',
+			note: 'General guides only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'compare',
@@ -70,7 +70,7 @@ const page: DesignedPage = {
 				{ label: 'Devices', left: 'Not covered by Medicare', right: 'May be rebated by extras cover' },
 				{ label: 'Availability', left: 'Only where the clinic chooses to', right: 'Every clinic offers it' },
 			],
-			note: 'General information only. Services Australia says you can be bulk billed only if you are enrolled in Medicare and your health professional chooses to bulk bill, and not all do.',
+			note: 'General information only. You can be bulk billed only if you are enrolled in Medicare and your health professional chooses to bulk bill, and not all do.',
 		},
 		{
 			type: 'steps',
@@ -124,7 +124,7 @@ const page: DesignedPage = {
 			h2: 'Medicare podiatry facts worth knowing before you book',
 			intro: 'Medicare podiatry facts worth knowing before you book explain how the rebate works, and your own eligibility depends on your GP and your plan.',
 			tiles: [
-				{ icon: 'card', visual: 'check', value: 'Full payment', label: 'Bulk billing', text: 'Services Australia says bulk billing means the provider accepts the Medicare benefit as full payment.' },
+				{ icon: 'card', visual: 'check', value: 'Full payment', label: 'Bulk billing', text: 'Bulk billing means the provider accepts the Medicare benefit as full payment.' },
 				{ icon: 'calendar', visual: 'steps', value: 'Up to 5', label: 'Visits a year', text: 'Medicare items for chronic condition management cover up to 5 allied health services a calendar year.' },
 				{ icon: 'doctor', visual: 'range', range: { from: 0, to: 6, max: 12, unit: ' mo' }, value: '6 months', label: 'Condition length', text: 'A chronic condition is one that has lasted, or is likely to last, six months or longer.' },
 			],

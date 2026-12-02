@@ -35,8 +35,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What does pain on top of the foot mean?',
 			paragraphs: [
-				'Pain on top of the foot, also called dorsal foot pain, is pain on the upper surface of the foot between the toes and the ankle, and it is a location, not a diagnosis. Cleveland Clinic says the first step with any foot pain is to identify the underlying cause.',
-				'NHS lists a fracture, a sprain or strain, tendonitis or osteoarthritis, gout and sciatica as possible causes of pain in the top of the foot. Hospital for Special Surgery adds a stress fracture near the ankle, a midfoot ligament injury and arthritis of the big toe joint.',
+				'Pain on top of the foot, also called dorsal foot pain, is pain on the upper surface of the foot between the toes and the ankle, and it is a location, not a diagnosis. The first step with any foot pain is to identify the underlying cause.',
+				'A fracture, a sprain or strain, tendonitis or osteoarthritis, gout and sciatica are possible causes of pain in the top of the foot. A stress fracture near the ankle, a midfoot ligament injury and arthritis of the big toe joint.',
 				'A podiatrist examines the foot, checks your shoes and how you walk, and refers for imaging or medical care when the pattern needs it.',
 			],
 			aside: {
@@ -56,7 +56,7 @@ const page: DesignedPage = {
 			tone: 'soft',
 			eyebrow: 'Common causes',
 			h2: 'What causes pain on top of the foot?',
-			intro: 'Pain on top of the foot is caused by tendon irritation, tight shoes, a stress fracture, midfoot arthritis, gout or a nerve problem, according to NHS and Hospital for Special Surgery, and an examination separates them.',
+			intro: 'Pain on top of the foot is caused by tendon irritation, tight shoes, a stress fracture, midfoot arthritis, gout or a nerve problem, and an examination separates them.',
 			cards: [
 				{ icon: 'pulse', title: 'Tendon irritation', text: 'Tendonitis causes long-lasting pain, swelling and stiffness, sometimes a lump along the tendon.' },
 				{ icon: 'shoe', title: 'Shoes and laces', text: 'Tight laces and narrow shoes press on the top of the foot and make arthritis pain worse.' },
@@ -81,7 +81,7 @@ const page: DesignedPage = {
 				{ label: 'Where', left: 'Along the top of the foot', right: 'Usually near the base of the big toe' },
 				{ label: 'First step', left: 'Footwear, load and rest', right: 'See a GP promptly' },
 			],
-			note: 'General information only. NHS describes both patterns, and says to ask for medical advice first if you are unsure how serious a foot injury is.',
+			note: 'General information only. Ask for medical advice first if you are unsure how serious a foot injury is.',
 		},
 		{
 			type: 'band',
@@ -116,7 +116,7 @@ const page: DesignedPage = {
 			id: 'when-top-of-foot-pain-treatment-is-not-next',
 			eyebrow: 'Honest advice',
 			h2: 'When top of foot pain treatment is not the next step',
-			intro: 'It is not the next step when pain is severe or you cannot walk. NHS says contact urgent care for severe pain, a changed foot shape, or a snap, grinding or popping at the time of injury.',
+			intro: 'It is not the next step when pain is severe or you cannot walk. Contact urgent care for severe pain, a changed foot shape, or a snap, grinding or popping at the time of injury.',
 			yes: {
 				title: 'Book a podiatry assessment when',
 				items: [
@@ -150,9 +150,9 @@ const page: DesignedPage = {
 			h2: 'Pain on top of the foot: facts worth knowing before you book',
 			intro: 'Pain on top of the foot has three published facts worth knowing before an appointment, and your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'clock', visual: 'steps', value: '2 weeks', label: 'Home care window', text: 'NHS advises seeing a GP if the pain has not improved after two weeks of treating it at home.' },
-				{ icon: 'heat', visual: 'range', range: { from: 0, to: 20, max: 60, unit: ' min' }, value: '20 minutes', label: 'Ice, then rest', text: 'NHS suggests an ice pack for up to 20 minutes every 2 to 3 hours, wrapped so it does not touch skin.' },
-				{ icon: 'bone', visual: 'check', value: 'Navicular', label: 'Stress fracture', text: 'Hospital for Special Surgery says a navicular stress fracture causes pain near the ankle, more often in athletes.' },
+				{ icon: 'clock', visual: 'steps', value: '2 weeks', label: 'Home care window', text: 'Seeing a GP if the pain has not improved after two weeks of treating it at home.' },
+				{ icon: 'heat', visual: 'range', range: { from: 0, to: 20, max: 60, unit: ' min' }, value: '20 minutes', label: 'Ice, then rest', text: 'An ice pack for up to 20 minutes every 2 to 3 hours, wrapped so it does not touch skin.' },
+				{ icon: 'bone', visual: 'check', value: 'Navicular', label: 'Stress fracture', text: 'A navicular stress fracture causes pain near the ankle, more often in athletes.' },
 			],
 		},
 		{
@@ -166,7 +166,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Look at whether your extras policy includes podiatry and orthotics, and how much of the yearly limit is left. Funds differ on cover and caps.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether foot care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

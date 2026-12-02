@@ -33,7 +33,7 @@ const page: DesignedPage = {
 			h2: 'What is a toenail injury?',
 			paragraphs: [
 				'A toenail injury is damage to the nail plate or the nail bed beneath it, from a sudden knock, a dropped object, a crush, stubbing the toe or repeated pressure in tight shoes. Blood may collect under the nail, the nail may crack, lift or tear, or it may come away altogether.',
-				'MedlinePlus says more serious nail injuries need urgent care, where bleeding is stopped, the wound cleaned and the nail sometimes numbed and treated. Minor injuries often settle with protection and time, and a podiatrist can check the toe, protect the nail and advise on healing.',
+				'More serious nail injuries need urgent care, where bleeding is stopped, the wound cleaned and the nail sometimes numbed and treated. Minor injuries often settle with protection and time, and a podiatrist can check the toe, protect the nail and advise on healing.',
 				'A podiatrist examines the nail, nail bed and toe, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
 			aside: {
@@ -56,7 +56,7 @@ const page: DesignedPage = {
 			intro: 'Toenail injury treatment starts with checking for a broken toe or deep wound, then protecting the nail and skin while it heals, and your podiatrist matches the care to how badly the nail is hurt.',
 			cards: [
 				{ icon: 'search', title: 'Injury check', text: 'The toe is examined for a break, a deep cut or a nail bed injury, with referral if needed.' },
-				{ icon: 'drop', title: 'Bruise under the nail', text: 'A larger bruise may need pressure relieved, which MedlinePlus says is done by a small hole in the nail.' },
+				{ icon: 'drop', title: 'Bruise under the nail', text: 'A larger bruise may need pressure relieved, which is done by a small hole in the nail.' },
 				{ icon: 'scissors', title: 'Nail care', text: 'A lifted, jagged or loose nail edge is trimmed so it does not catch.', href: '/toenail-cutting' },
 				{ icon: 'heart', title: 'Protection and dressing', text: 'The area is cleaned and covered, with advice on dressings and padding.' },
 				{ icon: 'shoe', title: 'Footwear advice', text: 'Roomy shoes stop the toe being pressed while it recovers.' },
@@ -79,7 +79,7 @@ const page: DesignedPage = {
 				{ label: 'Nail', left: 'Bruised, cracked or lifting', right: 'Most of the nail torn off with bleeding' },
 				{ label: 'Where to go', left: 'Book a podiatrist', right: 'Doctor, urgent care or emergency' },
 			],
-			note: 'General information only. NHS says to go to the emergency department if you think you have broken your big toe, it is pointing at an odd angle, bone is sticking out, or it is numb or tingling.',
+			note: 'General information only. Go to the emergency department if you think you have broken your big toe, it is pointing at an odd angle, bone is sticking out, or it is numb or tingling.',
 		},
 		{
 			type: 'band',
@@ -114,7 +114,7 @@ const page: DesignedPage = {
 			id: 'when-toenail-injury-treatment-is-not-next',
 			eyebrow: 'Honest advice',
 			h2: 'When toenail injury treatment is not the next step',
-			intro: 'It is not the next step when the toe may be broken, has a bad cut, is numb or tingling, or points at an odd angle. NHS says those signs need urgent care.',
+			intro: 'It is not the next step when the toe may be broken, has a bad cut, is numb or tingling, or points at an odd angle. Those signs need urgent care.',
 			yes: {
 				title: 'Book a podiatry assessment when',
 				items: [
@@ -148,8 +148,8 @@ const page: DesignedPage = {
 			h2: 'Toenail injury facts worth knowing before you book',
 			intro: 'Toenail injury facts worth knowing before you book show when a toenail injury needs urgent care and what care involves, and your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'cross', visual: 'check', value: 'Urgent care', label: 'Odd angle or numb', text: 'NHS says to go to the emergency department if the toe points at an odd angle, bone shows, or it feels numb.' },
-				{ icon: 'drop', visual: 'steps', value: 'Drained bruise', label: 'Large bruise', text: 'MedlinePlus says a larger bruise under the nail may be drained by a small hole to relieve pressure.' },
+				{ icon: 'cross', visual: 'check', value: 'Urgent care', label: 'Odd angle or numb', text: 'Go to the emergency department if the toe points at an odd angle, bone shows, or it feels numb.' },
+				{ icon: 'drop', visual: 'steps', value: 'Drained bruise', label: 'Large bruise', text: 'A larger bruise under the nail may be drained by a small hole to relieve pressure.' },
 				{ icon: 'people', visual: 'check', value: '48 patients', label: 'Trephination study', text: 'A 1991 study of 48 patients found nail trephination relieved pain from simple bruises under the nail.' },
 			],
 		},
@@ -164,7 +164,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and dressings, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether nail injury care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

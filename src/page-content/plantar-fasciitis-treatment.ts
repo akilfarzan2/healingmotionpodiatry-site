@@ -150,8 +150,8 @@ const page: DesignedPage = {
 			h2: 'How long does plantar fasciitis take to settle?',
 			intro: 'Most cases improve, but plantar fasciitis treatment time varies from person to person, and a year is a long time to walk in pain. These are the published figures, and your own timeline depends on your load, footwear and how long the heel has been sore.',
 			tiles: [
-				{ icon: 'clock', visual: 'steps', value: 'Within a year', label: 'Most cases improve', text: 'Sports Medicine Australia reports most people improve within a year. Treatment aims to ease the pain meanwhile.' },
-				{ icon: 'calendar', visual: 'check', value: '8 weeks', label: 'When to get it checked', text: 'Healthdirect advises seeing your doctor if plantar fasciitis symptoms last longer than 8 weeks.' },
+				{ icon: 'clock', visual: 'steps', value: 'Within a year', label: 'Most cases improve', text: 'Most people improve within a year. Treatment aims to ease the pain meanwhile.' },
+				{ icon: 'calendar', visual: 'check', value: '8 weeks', label: 'When to get it checked', text: 'Seeing your doctor if plantar fasciitis symptoms last longer than 8 weeks.' },
 				{ icon: 'shield', visual: 'range', range: { from: 0, to: 95, max: 100, unit: '%' }, value: 'About 95%', label: 'Avoid surgery', text: 'A US orthopaedic hospital guide says about 95% of people with plantar fasciitis do not need surgery.' },
 			],
 		},
@@ -166,7 +166,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Extras cover may rebate consultations and orthotics, depending on your fund and level of cover. Check your annual limit before you book.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'We are an NDIS-friendly clinic, so ask whether treatment sits within your plan. DVA and compensable patients should ask us about referral requirements first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

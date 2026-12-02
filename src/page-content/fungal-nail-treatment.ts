@@ -32,7 +32,7 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is a fungal nail infection?',
 			paragraphs: [
-				'A fungal nail infection, called onychomycosis, happens when a fungus grows on or in a nail. Healthdirect says toenail infections are common, especially in older people. DermNet says fungal infection accounts for over 50% of all nail disease, and Podiatry Australia says dermatophytes cause yellow or brownish discolouration.',
+				'A fungal nail infection, called onychomycosis, happens when a fungus grows on or in a nail. Toenail infections are common, especially in older people. Fungal infection accounts for over 50% of all nail disease, and dermatophytes cause yellow or brownish discolouration.',
 				'The nail may thicken, lift and stay crumbly when cut, and the skin underneath can become sore. Other conditions such as psoriasis can look the same, so confirming the cause is the first step. Treatment is slow because toenails grow slowly.',
 				'A podiatrist examines the nails, skin and feet, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
@@ -164,7 +164,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and nail treatments, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether nail care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

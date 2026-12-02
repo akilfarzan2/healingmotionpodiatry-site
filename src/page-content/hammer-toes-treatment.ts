@@ -32,8 +32,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What are hammer toes?',
 			paragraphs: [
-				'Hammer toes are changes in the toe joints that make a toe bend upwards at the middle joint instead of lying flat. Cleveland Clinic says they are one of the most common foot issues, and that they develop when something pushes the toes out of their natural position for a long time.',
-				'OrthoInfo lists the symptoms as pain when moving the toe or wearing shoes, swelling or redness, difficulty straightening the toe, and a corn or callus on top of the joint or at the tip of the toe. Whether the joint is still flexible or has become rigid decides the treatment.',
+				'Hammer toes are changes in the toe joints that make a toe bend upwards at the middle joint instead of lying flat. They are one of the most common foot issues, and they develop when something pushes the toes out of their natural position for a long time.',
+				'Symptoms are pain when moving the toe or wearing shoes, swelling or redness, difficulty straightening the toe, and a corn or callus on top of the joint or at the tip of the toe. Whether the joint is still flexible or has become rigid decides the treatment.',
 				'A podiatrist examines the toes, foot and walking pattern, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
 			aside: {
@@ -56,9 +56,9 @@ const page: DesignedPage = {
 			intro: 'Hammer toes treatment before surgery relieves pressure and gives the toes room through footwear, padding, spacers, orthotics and exercises, and it suits a joint that is still flexible.',
 			cards: [
 				{ icon: 'shoe', title: 'Roomy footwear', text: 'A wide, deep toe box takes pressure off the toes, and a shoe repair shop may be able to stretch shoes you own.' },
-				{ icon: 'heart', title: 'Pads and taping', text: 'Cleveland Clinic lists toe pads to cushion the area, and medical tape to hold a toe in position.' },
+				{ icon: 'heart', title: 'Pads and taping', text: 'Toe pads cushion the area, and medical tape holds a toe in position.' },
 				{ icon: 'insole', title: 'Orthotics and spacers', text: 'Inserts and a spacer between toes can support the foot and keep the toes aligned.', href: '/custom-orthotics' },
-				{ icon: 'prints', title: 'Toe exercises', text: 'OrthoInfo describes toe stretches and towel curls to strengthen the toes and restore muscle balance.' },
+				{ icon: 'prints', title: 'Toe exercises', text: 'Toe stretches and towel curls strengthen the toes and restore muscle balance.' },
 				{ icon: 'scissors', title: 'Corn care', text: 'A corn or callus over the joint can be reduced to ease pressure and pain.', href: '/corn-removal' },
 				{ icon: 'cross', title: 'Surgical referral', text: 'If the joint is rigid or pain continues, a surgeon can discuss surgery with you.' },
 			],
@@ -79,7 +79,7 @@ const page: DesignedPage = {
 				{ label: 'Surgery', left: 'Not the first step', right: 'May be recommended' },
 				{ label: 'Referral', left: 'Not needed to book', right: 'A surgeon can be involved' },
 			],
-			note: 'General information only. OrthoInfo says treatment in the early stage, while the joint is still flexible, usually consists of simple measures, and that surgery may be considered if the joint is rigid or other treatment has not helped.',
+			note: 'General information only. Treatment in the early stage, while the joint is still flexible, usually consists of simple measures, and surgery may be considered if the joint is rigid or other treatment has not helped.',
 		},
 		{
 			type: 'band',
@@ -148,8 +148,8 @@ const page: DesignedPage = {
 			h2: 'Hammer toe facts worth knowing before you book',
 			intro: 'Hammer toe facts worth knowing before you book show how common the problem is and what early care involves, and your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'foot', visual: 'check', value: 'One of the most common', label: 'Foot issues', text: 'Cleveland Clinic says hammertoes are one of the most common foot issues.' },
-				{ icon: 'shoe', visual: 'steps', value: 'Half an inch', label: 'Shoe length', text: 'OrthoInfo says shoes should be one-half inch longer than your longest toe, with a soft, roomy toe box.' },
+				{ icon: 'foot', visual: 'check', value: 'One of the most common', label: 'Foot issues', text: 'Hammertoes are one of the most common foot issues.' },
+				{ icon: 'shoe', visual: 'steps', value: 'Half an inch', label: 'Shoe length', text: 'Shoes should be one-half inch longer than your longest toe, with a soft, roomy toe box.' },
 				{ icon: 'people', visual: 'check', value: '312 adults', label: 'Falls study', text: 'A 2009 study of 312 people aged 60 to 90 found toe weakness and deformity increased the risk of falls.' },
 			],
 		},
@@ -164,7 +164,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and orthotics, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether hammer toe care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

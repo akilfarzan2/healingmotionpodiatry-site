@@ -32,8 +32,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is an ingrown toenail?',
 			paragraphs: [
-				'An ingrown toenail is when the side of the nail curls down and grows into the skin around it. Healthdirect says any toe can be affected but it most commonly happens to the big toe, at any age. The toe can become painful, red, swollen and surrounded by hardened skin.',
-				'Sometimes the nail edge gets infected, and healthdirect says untreated infection can spread. A 2019 review lists trauma, weight changes, poor nail-cutting technique and excessive sweating as risk factors. Early treatment is easier, so a nail that is starting to hurt is worth having looked at.',
+				'An ingrown toenail is when the side of the nail curls down and grows into the skin around it. Any toe can be affected but it most commonly happens to the big toe, at any age. The toe can become painful, red, swollen and surrounded by hardened skin.',
+				'Sometimes the nail edge gets infected, and untreated infection can spread. A 2019 review lists trauma, weight changes, poor nail-cutting technique and excessive sweating as risk factors. Early treatment is easier, so a nail that is starting to hurt is worth having looked at.',
 				'A podiatrist examines the toe, nail edge and surrounding skin, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
 			aside: {
@@ -57,7 +57,7 @@ const page: DesignedPage = {
 			cards: [
 				{ icon: 'scissors', title: 'Careful nail cutting', text: 'Nails cut straight across, not too short, keep the corners clear of the skin.', href: '/toenail-cutting' },
 				{ icon: 'heart', title: 'Relieving pressure', text: 'Lifting the nail edge or protecting the skin takes pressure off the sore side.' },
-				{ icon: 'toenail', title: 'Treating the nail edge', text: 'NHS says a podiatrist may cut away part of the nail or remove the whole nail.' },
+				{ icon: 'toenail', title: 'Treating the nail edge', text: 'A podiatrist may cut away part of the nail or remove the whole nail.' },
 				{ icon: 'shoe', title: 'Footwear advice', text: 'Roomy shoes stop the toe being squeezed against the nail.' },
 				{ icon: 'drop', title: 'Infection check', text: 'Redness, pus and swelling are assessed, with referral to a doctor if antibiotics are needed.' },
 				{ icon: 'check', title: 'Prevention plan', text: 'Cutting technique and nail care to help stop it coming back.' },
@@ -79,7 +79,7 @@ const page: DesignedPage = {
 				{ label: 'Fever or spreading redness', left: 'Refers you to a doctor', right: 'See a doctor first' },
 				{ label: 'Referral', left: 'Not needed to book', right: 'Not needed to book' },
 			],
-			note: 'General information only. NHS says a GP can check the toe and give antibiotics if infected, and that a podiatrist may offer treatments such as cutting away part of the nail or removing the whole nail.',
+			note: 'General information only. A GP can check the toe and give antibiotics if infected, and a podiatrist may offer treatments such as cutting away part of the nail or removing the whole nail.',
 		},
 		{
 			type: 'band',
@@ -114,7 +114,7 @@ const page: DesignedPage = {
 			id: 'when-ingrown-toenail-treatment-is-not-next',
 			eyebrow: 'Honest advice',
 			h2: 'When ingrown toenail treatment is not the next step',
-			intro: 'It is not the next step when the toe is hot with spreading redness, has pus, or you have a fever. Those signs need a doctor first, and healthdirect says untreated infection could spread.',
+			intro: 'It is not the next step when the toe is hot with spreading redness, has pus, or you have a fever. Those signs need a doctor first, and untreated infection could spread.',
 			yes: {
 				title: 'Book a podiatry assessment when',
 				items: [
@@ -148,9 +148,9 @@ const page: DesignedPage = {
 			h2: 'Ingrown toenail facts worth knowing before you book',
 			intro: 'Ingrown toenail facts worth knowing before you book show who gets ingrown toenails and what care involves, and your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'toenail', visual: 'check', value: 'Big toe', label: 'Most affected', text: 'Healthdirect says any toe can be affected but it most commonly happens to the big toe.' },
+				{ icon: 'toenail', visual: 'check', value: 'Big toe', label: 'Most affected', text: 'Any toe can be affected but it most commonly happens to the big toe.' },
 				{ icon: 'people', visual: 'steps', value: 'Second and fifth decades', label: 'Peak ages', text: 'A 2019 review says ingrown toenails are most common in the second and fifth decades of life.' },
-				{ icon: 'scissors', visual: 'check', value: 'Straight across', label: 'Cutting', text: 'Healthdirect says to cut toenails straight across and not too short.' },
+				{ icon: 'scissors', visual: 'check', value: 'Straight across', label: 'Cutting', text: 'Cut toenails straight across and not too short.' },
 			],
 		},
 		{
@@ -164,7 +164,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and nail treatments, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether nail care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

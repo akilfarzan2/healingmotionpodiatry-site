@@ -17,7 +17,7 @@ const page: DesignedPage = {
 			eyebrow: 'Craigieburn podiatry',
 			art: 'generic',
 			artSrc: '/images/hero/gait-analysis-craigieburn.webp',
-			artAlt: "Gait analysis podiatrist in Craigieburn: walking shoes on a boardwalk during a gait check",
+			artAlt: "Gait analysis podiatrist in Craigieburn: podiatrist assessing walking gait on a foot pressure plate",
 			chips: [
 				{ icon: 'prints', text: 'Walking and running assessed' },
 				{ icon: 'clock', text: 'Open Monday to Saturday, 9 to 5' },
@@ -35,7 +35,7 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is gait analysis?',
 			paragraphs: [
-				'Gait is the way you walk. Gait analysis is an assessment in which your movement is observed, measured and recorded, so a cause can be found for pain that keeps coming back. The Australian Podiatry Association describes it as a system podiatrists use to study how the body moves and the effects on the feet, hips, lower back and limbs.',
+				'Gait is the way you walk. Gait analysis is an assessment in which your movement is observed, measured and recorded, so a cause can be found for pain that keeps coming back. It is a system podiatrists use to study how the body moves and the effects on the feet, hips, lower back and limbs.',
 				'A podiatrist does not study the feet alone. Hip pain can be linked to how you walk, such as turning your feet inwards or outwards, and the muscles that compensate can then be overloaded. Gait abnormalities can come from one or more parts of the body underperforming, and a biomechanical gait assessment looks for those patterns.',
 				'Healing Motion Podiatry in Craigieburn offers podiatrist gait analysis for walking, and for running where it matters to your problem.',
 			],
@@ -152,7 +152,7 @@ const page: DesignedPage = {
 			h2: 'Facts worth knowing before you book',
 			intro: 'These three points explain what an assessment can and cannot tell you. Your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'leg', visual: 'check', value: 'Feet to hips', label: 'What is assessed', text: 'The Australian Podiatry Association says it studies how the body moves and its effects on the feet, hips, lower back and limbs.' },
+				{ icon: 'leg', visual: 'check', value: 'Feet to hips', label: 'What is assessed', text: 'It studies how the body moves and its effects on the feet, hips, lower back and limbs.' },
 				{ icon: 'search', visual: 'range', range: { from: 0, to: 5, max: 10, unit: 'degrees' }, value: 'Under 5 degrees', label: 'Measurement error', text: 'In a 2009 review of 3D gait measurement, most studies reported errors under 5 degrees, except for hip and knee rotation.' },
 				{ icon: 'clipboard', visual: 'steps', value: 'Plan and review', label: 'After the analysis', text: 'Findings become a plan, and a review checks how your pain and movement respond.' },
 			],
@@ -176,7 +176,7 @@ const page: DesignedPage = {
 					{ label: 'Our fee', value: '{{fee_gait}}', text: 'Confirmed when you book, before anything starts.' },
 				],
 			},
-			note: 'Guide only, not a quote or a fixed price: the cost depends on the session, what it includes and your funding. Sources, read November 2026: fees published by Australian podiatry and physiotherapy clinics, and the Medicare Benefits Schedule, item 10962.',
+			note: 'Guide only, not a quote or a fixed price: the cost depends on the session, what it includes and your funding.',
 		},
 		{
 			type: 'profile',

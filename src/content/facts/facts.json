@@ -15,8 +15,8 @@
     {
       "key": "bulk_billing",
       "label": "Bulk billing wording",
-      "value": "Bulk billing available",
-      "confirm": true
+      "value": "consultations are bulk billed with a valid GP care plan",
+      "confirm": false
     },
     {
       "key": "medicare_epc",

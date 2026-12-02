@@ -32,7 +32,7 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is athlete\'s foot?',
 			paragraphs: [
-				'Athlete\'s foot, or tinea pedis, is a common fungal infection of the skin of the feet. Cleveland Clinic says it causes an itchy, stinging, burning rash on one or both feet, most often between the toes, with red, cracked or peeling skin. It thrives in warm, damp, enclosed shoes.',
+				'Athlete\'s foot, or tinea pedis, is a common fungal infection of the skin of the feet. It causes an itchy, stinging, burning rash on one or both feet, most often between the toes, with red, cracked or peeling skin. It thrives in warm, damp, enclosed shoes.',
 				'A 2016 review says superficial fungal infections affect 20 to 25% of people worldwide. The infection can spread to the nails and to other people, and other skin conditions look similar, so a rash that does not settle is worth having examined.',
 				'Looking for a podiatrist for athlete\'s foot? A podiatrist examines the skin, toes and feet, reviews your shoes, and refers for imaging or medical care when the problem needs it.',
 			],
@@ -79,7 +79,7 @@ const page: DesignedPage = {
 				{ label: 'Test', left: 'Skin scraping can confirm', right: 'Examination, sometimes patch tests' },
 				{ label: 'Referral', left: 'Not needed to book', right: 'Not needed to book' },
 			],
-			note: 'General information only. Cleveland Clinic describes athlete\'s foot as a common fungal infection, and a 2016 review says diagnosis is essentially clinical but should be confirmed by laboratory investigations.',
+			note: 'General information only. Athlete\'s foot is a common fungal infection, and a 2016 review says diagnosis is essentially clinical but should be confirmed by laboratory investigations.',
 		},
 		{
 			type: 'band',
@@ -150,7 +150,7 @@ const page: DesignedPage = {
 			tiles: [
 				{ icon: 'people', visual: 'range', range: { from: 0, to: 25, max: 100, unit: '%' }, value: '20 to 25%', label: 'Superficial fungal infection', text: 'A 2016 review says the prevalence of superficial fungal infection worldwide is 20 to 25%.' },
 				{ icon: 'search', visual: 'check', value: 'Confirm the cause', label: 'Before treating', text: 'The same review says diagnosis should be confirmed by laboratory-based investigations.' },
-				{ icon: 'shield', visual: 'steps', value: 'No referral', label: 'To see a podiatrist', text: 'Healthdirect says you do not need a referral from a doctor to see a podiatrist.' },
+				{ icon: 'shield', visual: 'steps', value: 'No referral', label: 'To see a podiatrist', text: 'You do not need a referral from a doctor to see a podiatrist.' },
 			],
 		},
 		{
@@ -164,7 +164,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and treatment products, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether foot skin care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',

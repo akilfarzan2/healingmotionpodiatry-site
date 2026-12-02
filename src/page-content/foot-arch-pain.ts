@@ -35,8 +35,8 @@ const page: DesignedPage = {
 			eyebrow: 'What it is',
 			h2: 'What is foot arch pain?',
 			paragraphs: [
-				'Foot arch pain is pain anywhere along the curve on the inside of the foot between the heel and the ball, and Cleveland Clinic lists it among the most common symptoms of plantar fasciitis, along with heel pain and stiffness.',
-				'Flat feet are another source. Mayo Clinic says most people with flat feet feel nothing, but some have pain in the arch area or along the inside of the foot and ankle, often worse in unsupportive footwear or barefoot. Tendon strain and thin-soled shoes add to the load.',
+				'Foot arch pain is pain anywhere along the curve on the inside of the foot between the heel and the ball, and it is among the most common symptoms of plantar fasciitis, along with heel pain and stiffness.',
+				'Flat feet are another source. Most people with flat feet feel nothing, but some have pain in the arch area or along the inside of the foot and ankle, often worse in unsupportive footwear or barefoot. Tendon strain and thin-soled shoes add to the load.',
 				'A podiatrist for arch pain examines the foot, ankle and walking pattern, reviews your shoes, and refers for imaging when it will change the plan.',
 			],
 			aside: {
@@ -61,7 +61,7 @@ const page: DesignedPage = {
 				{ icon: 'heel', title: 'Plantar fasciitis', text: 'The band under the foot is irritated, with heel and arch pain on the first steps of the day.', href: '/plantar-fasciitis-treatment' },
 				{ icon: 'flat', title: 'Flat feet', text: 'A low arch can strain the tissues along the inside of the foot, though many flat feet hurt not at all.' },
 				{ icon: 'pulse', title: 'Tendon strain', text: 'The tibialis posterior tendon holds the arch up, and when it is overloaded, the inside of the foot aches.' },
-				{ icon: 'arch', title: 'High arches', text: 'Cleveland Clinic lists high arches as a risk factor for plantar fasciitis, as they load the heel and ball.' },
+				{ icon: 'arch', title: 'High arches', text: 'High arches are a risk factor for plantar fasciitis, as they load the heel and ball.' },
 				{ icon: 'shoe', title: 'Unsupportive shoes', text: 'Flip flops and flat, flexible sneakers, or walking barefoot at home, can irritate the arch.' },
 				{ icon: 'people', title: 'Time on your feet', text: 'Standing all day, hard floors and a sudden rise in exercise all add load to the arch.' },
 			],
@@ -82,7 +82,7 @@ const page: DesignedPage = {
 				{ label: 'Often linked to', left: 'Hard floors, thin shoes, tight calves', right: 'Flat feet and overload' },
 				{ label: 'Care starts with', left: 'Footwear, stretching, orthotics', right: 'Orthotics, stretching, strengthening' },
 			],
-			note: 'General information only. Cleveland Clinic describes the plantar fasciitis pattern and Mayo Clinic describes pain and swelling along the inside of the foot and ankle in flat feet. Many people have both, so your assessment decides.',
+			note: 'General information only. The plantar fasciitis pattern is described above, and flat feet can bring pain and swelling along the inside of the foot and ankle. Many people have both, so your assessment decides.',
 		},
 		{
 			type: 'band',
@@ -117,7 +117,7 @@ const page: DesignedPage = {
 			id: 'when-foot-arch-pain-treatment-is-not-next',
 			eyebrow: 'Honest advice',
 			h2: 'When foot arch pain treatment is not the next step',
-			intro: 'It is not the next step when the pain follows a fall or you cannot put weight on the foot. Flat feet without pain need no treatment, as Mayo Clinic says.',
+			intro: 'It is not the next step when the pain follows a fall or you cannot put weight on the foot. Flat feet without pain need no treatments.',
 			yes: {
 				title: 'Book a podiatry assessment when',
 				items: [
@@ -151,9 +151,9 @@ const page: DesignedPage = {
 			h2: 'Foot arch pain facts worth knowing before you book',
 			intro: 'Foot arch pain facts worth knowing before you book show what to expect from care, and your own plan depends on your assessment.',
 			tiles: [
-				{ icon: 'flat', visual: 'check', value: 'Often painless', label: 'Flat feet', text: 'Mayo Clinic says most people with flat feet have no symptoms, and without pain, no treatment is necessary.' },
+				{ icon: 'flat', visual: 'check', value: 'Often painless', label: 'Flat feet', text: 'Most people with flat feet have no symptoms, and without pain, no treatment is necessary.' },
 				{ icon: 'insole', visual: 'steps', value: '12 weeks', label: 'Trial length', text: 'In a randomised trial of 36 adults, 12 weeks of orthoses and stretching reduced tendon-related foot pain.' },
-				{ icon: 'cross', visual: 'range', range: { from: 0, to: 10, max: 100, unit: '%' }, value: 'Rarely', label: 'Surgery', text: 'NHS says surgery for flat feet is rarely needed, and is considered when other treatments have not worked.' },
+				{ icon: 'cross', visual: 'range', range: { from: 0, to: 10, max: 100, unit: '%' }, value: 'Rarely', label: 'Surgery', text: 'Surgery for flat feet is rarely needed, and is considered when other treatments have not worked.' },
 			],
 		},
 		{
@@ -167,7 +167,7 @@ const page: DesignedPage = {
 				{ icon: 'shield', title: 'Private health', text: 'Check whether your extras policy covers podiatry and orthotics, and how much of the annual limit remains. Cover and caps differ between funds.' },
 				{ icon: 'people', title: 'NDIS and DVA', text: 'NDIS-friendly service: ask whether arch care fits within your plan. DVA and compensable patients should ask about referral rules first.' },
 			],
-			note: 'General information only, not a quote. Fees are confirmed when you book. Source, read November 2026: the Medicare Benefits Schedule, item 10962.',
+			note: 'General information only, not a quote. Fees are confirmed when you book.',
 		},
 		{
 			type: 'profile',
